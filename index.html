@@ -544,8 +544,7 @@
         <!-- CTA Vencedor R$ 17,00 -->
         <a
           id="btnClaimPrize17"
-          href="https://pay.cakto.com.br/35vpa66"
-          data-checkout-url="https://pay.cakto.com.br/35vpa66"
+          href="#"
           data-plan="Pacote Completo Roleta 17"
           data-price="17.00"
           class="cakto-checkout-btn pulse-cta w-full block text-center bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-4 px-5 rounded-2xl shadow-lg border-b-4 border-emerald-800 text-sm sm:text-base transition mb-3"
@@ -573,11 +572,13 @@
   <script>
     (function () {
       // =========================================================================
-      // LINKS DE CHECKOUT DA CAKTO CONFIGURADOS
+      // CONFIGURAÇÃO DOS LINKS DE CHECKOUT DA CAKTO
       // =========================================================================
       const LINK_PACOTE_BASICO_10   = "https://pay.cakto.com.br/386c9ne";
       const LINK_PACOTE_COMPLETO_27 = "https://pay.cakto.com.br/5be3hd5_1404035";
-      const LINK_PACOTE_COMPLETO_17 = "https://pay.cakto.com.br/35vpa66";
+
+      // ⬇️ COLE AQUI O LINK DO CHECKOUT DE R$ 17,00 QUANDO CRIAR A OFERTA NA CAKTO ⬇️
+      const LINK_PACOTE_COMPLETO_17 = "https://pay.cakto.com.br/5be3hd5_1404035";
       // =========================================================================
 
       // 1. Repasse automático de UTMs e parâmetros de rastreamento
@@ -603,6 +604,7 @@
         return url.toString();
       }
 
+      // Aplica os links com UTM nos botões
       const btnClaimPrize17 = document.getElementById('btnClaimPrize17');
       const btnContinueBasic10 = document.getElementById('btnContinueBasic10');
 
@@ -646,6 +648,7 @@
       const canvas = document.getElementById('wheelCanvas');
       const ctx = canvas.getContext('2d');
 
+      // Fatias da roleta (o índice 0 é o prêmio vencedor)
       const segments = [
         { label: 'COMPLETO R$ 17', color: '#F59E0B', textColor: '#450A0A' },
         { label: '5% DE DESCONTO', color: '#B91C1C', textColor: '#FFFFFF' },
@@ -672,6 +675,7 @@
           const startAngle = rotationAngle + i * sliceAngle;
           const endAngle = startAngle + sliceAngle;
 
+          // Fatia
           ctx.beginPath();
           ctx.moveTo(cx, cy);
           ctx.arc(cx, cy, radius, startAngle, endAngle);
@@ -682,6 +686,7 @@
           ctx.strokeStyle = '#FFFDF7';
           ctx.stroke();
 
+          // Texto da fatia
           ctx.save();
           ctx.translate(cx, cy);
           ctx.rotate(startAngle + sliceAngle / 2);
@@ -724,18 +729,20 @@
         btnSpinWheel.textContent = 'GIRANDO A ROLETA... 🍀';
         btnSpinWheel.classList.remove('pulse-cta');
 
+        // Calcula o ângulo exato para o ponteiro superior (-90° / 270°) parar no centro da fatia 0
         const targetSliceCenter = 0.5 * sliceAngle;
         const rawTarget = -Math.PI / 2 - targetSliceCenter;
         const normalizedTarget = ((rawTarget % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI);
-        const totalSpins = 6 * 2 * Math.PI;
+        const totalSpins = 6 * 2 * Math.PI; // 6 voltas completas
         const finalRotation = totalSpins + normalizedTarget;
 
-        const duration = 3800;
+        const duration = 3800; // 3.8 segundos
         const startTime = performance.now();
 
         function animate(now) {
           const elapsed = now - startTime;
           const progress = Math.min(elapsed / duration, 1);
+          // Desaceleração suave (easeOutQuart)
           const easeOut = 1 - Math.pow(1 - progress, 4);
 
           currentRotation = finalRotation * easeOut;
