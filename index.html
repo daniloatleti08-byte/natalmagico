@@ -66,6 +66,13 @@
       0%, 100% { transform: scale(1); }
       50% { transform: scale(1.03); }
     }
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.9); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    .animate-pop-in {
+      animation: popIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
   </style>
 </head>
 <body class="bg-natal-cream text-slate-800 font-sans antialiased selection:bg-red-600 selection:text-white">
@@ -252,7 +259,7 @@
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
 
-        <!-- PACOTE BÁSICO - R$ 10,00 -->
+        <!-- PACOTE BÁSICO - R$ 10,00 (ABRE A ROLETA MÁGICA) -->
         <div class="bg-white text-slate-800 rounded-3xl p-7 shadow-xl flex flex-col justify-between border-2 border-white/60">
           <div>
             <div class="flex items-center justify-between mb-3">
@@ -302,15 +309,13 @@
             </ul>
           </div>
 
-          <a
-            href="https://pay.cakto.com.br/386c9ne"
-            data-checkout-url="https://pay.cakto.com.br/386c9ne"
-            data-plan="Pacote Basico"
-            data-price="10.00"
-            class="cakto-checkout-btn w-full block text-center bg-slate-800 hover:bg-slate-700 text-white font-bold py-4 px-6 rounded-2xl transition shadow-md text-sm sm:text-base"
+          <button
+            type="button"
+            id="btnPacoteBasico"
+            class="w-full block text-center bg-slate-800 hover:bg-slate-700 text-white font-bold py-4 px-6 rounded-2xl transition shadow-md text-sm sm:text-base cursor-pointer"
           >
             QUERO O PACOTE BÁSICO (R$ 10)
-          </a>
+          </button>
         </div>
 
         <!-- PACOTE COMPLETO - MAIS VENDIDO -->
@@ -329,7 +334,6 @@
             <h3 class="font-display text-2xl font-bold text-red-700">Pacote Completo + Bônus</h3>
             <p class="text-xs text-slate-500 mt-1 mb-5">A experiência completa para transformar todo o seu Natal.</p>
 
-            <!-- AJUSTE O VALOR EXIBIDO ABAIXO CASO O PREÇO DO CHECKOUT COMPLETO SEJA DIFERENTE -->
             <div class="mb-6 pb-6 border-b border-slate-100">
               <span class="text-xs text-slate-400 line-through block">De R$ 97,00 por apenas</span>
               <div class="flex items-baseline gap-1 mt-1">
@@ -458,9 +462,125 @@
     </div>
   </footer>
 
-  <!-- SCRIPT DE REPASSE AUTOMÁTICO DE UTMs + EVENTO INITIATECHECKOUT DO PIXEL META -->
+  <!-- =====================================================================
+       MODAL DA ROLETA MÁGICA DE NATAL (DISPARADO AO CLICAR NO PACOTE BÁSICO)
+  ====================================================================== -->
+  <div id="roletaModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4 overflow-y-auto">
+    <div class="animate-pop-in bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 text-center relative shadow-2xl border-4 border-amber-400 my-auto">
+
+      <!-- Botão Fechar -->
+      <button id="closeRoletaModal" type="button" aria-label="Fechar" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-500 font-bold flex items-center justify-center text-sm cursor-pointer">
+        ✕
+      </button>
+
+      <!-- Etapa 1: Antes/Durante o Giro -->
+      <div id="roletaStageSpin">
+        <span class="inline-block bg-red-100 text-red-700 text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full mb-2">
+          🎁 PRESENTE SURPRESA LIBERADO!
+        </span>
+        <h3 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 leading-tight">
+          Gire a Roleta Mágica Antes de Finalizar!
+        </h3>
+        <p class="text-xs sm:text-sm text-slate-600 mt-1.5 mb-5">
+          Você ganhou <strong>1 giro grátis</strong> para tentar desbloquear um super desconto no <strong>Pacote Completo + 4 Bônus</strong>!
+        </p>
+
+        <!-- Container da Roleta -->
+        <div class="relative w-[260px] h-[260px] sm:w-[280px] sm:h-[280px] mx-auto mb-5 select-none">
+          <!-- Ponteiro Superior -->
+          <div class="absolute -top-3 left-1/2 -translate-x-1/2 z-20 drop-shadow-md">
+            <svg width="34" height="36" viewBox="0 0 34 36" fill="none">
+              <path d="M17 35L2 6C0.8 3.6 2.5 1 5.2 1H28.8C31.5 1 33.2 3.6 32 6L17 35Z" fill="#F59E0B" stroke="#7F1D1D" stroke-width="2.5"/>
+            </svg>
+          </div>
+
+          <!-- Canvas da Roleta -->
+          <canvas id="wheelCanvas" width="560" height="560" class="w-full h-full rounded-full shadow-xl border-4 border-amber-400"></canvas>
+
+          <!-- Botão Central -->
+          <button
+            type="button"
+            id="centerSpinTrigger"
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-16 rounded-full bg-amber-400 hover:bg-amber-300 text-red-950 font-display font-bold text-xs shadow-lg border-4 border-white flex items-center justify-center cursor-pointer transition active:scale-95"
+          >
+            GIRAR
+          </button>
+        </div>
+
+        <button
+          type="button"
+          id="btnSpinWheel"
+          class="pulse-cta w-full bg-red-600 hover:bg-red-500 text-white font-extrabold py-3.5 px-6 rounded-2xl shadow-lg border-b-4 border-red-800 text-sm sm:text-base transition cursor-pointer"
+        >
+          🎡 GIRAR ROLETA MÁGICA AGORA
+        </button>
+      </div>
+
+      <!-- Etapa 2: Resultado Premiado (Pacote Completo por R$ 17,00) -->
+      <div id="roletaStageWin" class="hidden animate-pop-in">
+        <div class="text-4xl mb-2">🎉🎄✨</div>
+        <span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full mb-2">
+          PARABÉNS! VOCÊ TIROU O PRÊMIO MÁXIMO!
+        </span>
+
+        <h3 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 leading-tight">
+          Pacote Completo + 4 Bônus por Apenas <span class="text-emerald-600">R$ 17,00!</span>
+        </h3>
+
+        <p class="text-xs sm:text-sm text-slate-600 mt-2 mb-4 leading-relaxed">
+          Por apenas <strong>R$ 7,00 a mais</strong> que o Básico, você leva o <strong>Acesso Vitalício + Kit Ceia & Topos de Bolo + Tags VIP + Figurinhas</strong>!
+        </p>
+
+        <div class="bg-amber-50 border-2 border-dashed border-amber-400 rounded-2xl p-4 mb-5">
+          <span class="text-xs text-slate-500 line-through block">De R$ 27,00 por apenas</span>
+          <div class="flex items-baseline justify-center gap-1">
+            <span class="text-base font-bold text-emerald-700">R$</span>
+            <span class="font-display text-4xl sm:text-5xl font-bold text-emerald-600">17</span>
+            <span class="text-base font-bold text-emerald-700">,00</span>
+          </div>
+          <span class="text-[11px] font-bold text-amber-800 block mt-1">⏳ Desconto válido somente nesta tela!</span>
+        </div>
+
+        <!-- CTA Vencedor R$ 17,00 -->
+        <a
+          id="btnClaimPrize17"
+          href="https://pay.cakto.com.br/35vpa66"
+          data-checkout-url="https://pay.cakto.com.br/35vpa66"
+          data-plan="Pacote Completo Roleta 17"
+          data-price="17.00"
+          class="cakto-checkout-btn pulse-cta w-full block text-center bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-4 px-5 rounded-2xl shadow-lg border-b-4 border-emerald-800 text-sm sm:text-base transition mb-3"
+        >
+          QUERO O COMPLETO POR R$ 17 🎁
+        </a>
+
+        <!-- Fallback para o Pacote Básico de R$ 10,00 -->
+        <a
+          id="btnContinueBasic10"
+          href="https://pay.cakto.com.br/386c9ne"
+          data-checkout-url="https://pay.cakto.com.br/386c9ne"
+          data-plan="Pacote Basico"
+          data-price="10.00"
+          class="cakto-checkout-btn inline-block text-xs text-slate-400 hover:text-slate-600 underline transition"
+        >
+          Não obrigado, quero continuar apenas com o Pacote Básico de R$ 10,00
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SCRIPT PRINCIPAL: ROLETA MÁGICA + REPASSE DE UTMs + PIXEL META -->
   <script>
     (function () {
+      // =========================================================================
+      // LINKS DE CHECKOUT DA CAKTO CONFIGURADOS
+      // =========================================================================
+      const LINK_PACOTE_BASICO_10   = "https://pay.cakto.com.br/386c9ne";
+      const LINK_PACOTE_COMPLETO_27 = "https://pay.cakto.com.br/5be3hd5_1404035";
+      const LINK_PACOTE_COMPLETO_17 = "https://pay.cakto.com.br/35vpa66";
+      // =========================================================================
+
+      // 1. Repasse automático de UTMs e parâmetros de rastreamento
       const currentParams = new URLSearchParams(window.location.search);
       const trackingKeys = [
         'utm_source',
@@ -483,12 +603,23 @@
         return url.toString();
       }
 
-      const checkoutButtons = document.querySelectorAll('.cakto-checkout-btn');
+      const btnClaimPrize17 = document.getElementById('btnClaimPrize17');
+      const btnContinueBasic10 = document.getElementById('btnContinueBasic10');
 
-      checkoutButtons.forEach(function (btn) {
+      if (btnClaimPrize17) {
+        btnClaimPrize17.setAttribute('data-checkout-url', LINK_PACOTE_COMPLETO_17);
+        btnClaimPrize17.setAttribute('href', buildCheckoutUrl(LINK_PACOTE_COMPLETO_17));
+      }
+      if (btnContinueBasic10) {
+        btnContinueBasic10.setAttribute('data-checkout-url', LINK_PACOTE_BASICO_10);
+        btnContinueBasic10.setAttribute('href', buildCheckoutUrl(LINK_PACOTE_BASICO_10));
+      }
+
+      document.querySelectorAll('.cakto-checkout-btn').forEach(function (btn) {
         const baseUrl = btn.getAttribute('data-checkout-url');
-        const finalUrl = buildCheckoutUrl(baseUrl);
-        btn.setAttribute('href', finalUrl);
+        if (baseUrl) {
+          btn.setAttribute('href', buildCheckoutUrl(baseUrl));
+        }
 
         btn.addEventListener('click', function () {
           const planName = btn.getAttribute('data-plan') || 'Pack Natal em Familia';
@@ -503,6 +634,135 @@
           }
         });
       });
+
+      // 2. Lógica do Modal e Desenho da Roleta Mágica
+      const modal = document.getElementById('roletaModal');
+      const btnOpenBasico = document.getElementById('btnPacoteBasico');
+      const btnCloseModal = document.getElementById('closeRoletaModal');
+      const btnSpinWheel = document.getElementById('btnSpinWheel');
+      const centerSpinTrigger = document.getElementById('centerSpinTrigger');
+      const stageSpin = document.getElementById('roletaStageSpin');
+      const stageWin = document.getElementById('roletaStageWin');
+      const canvas = document.getElementById('wheelCanvas');
+      const ctx = canvas.getContext('2d');
+
+      const segments = [
+        { label: 'COMPLETO R$ 17', color: '#F59E0B', textColor: '#450A0A' },
+        { label: '5% DE DESCONTO', color: '#B91C1C', textColor: '#FFFFFF' },
+        { label: 'BÔNUS SURPRESA', color: '#059669', textColor: '#FFFFFF' },
+        { label: 'QUASE LÁ!',      color: '#991B1B', textColor: '#FDE68A' },
+        { label: '10% DE DESCONTO',color: '#047857', textColor: '#FFFFFF' },
+        { label: 'GIRE DE NOVO',   color: '#DC2626', textColor: '#FFFFFF' }
+      ];
+
+      const numSlices = segments.length;
+      const sliceAngle = (2 * Math.PI) / numSlices;
+      let currentRotation = 0;
+      let isSpinning = false;
+      let hasSpun = false;
+
+      function drawWheel(rotationAngle) {
+        const cx = canvas.width / 2;
+        const cy = canvas.height / 2;
+        const radius = cx - 8;
+
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        for (let i = 0; i < numSlices; i++) {
+          const startAngle = rotationAngle + i * sliceAngle;
+          const endAngle = startAngle + sliceAngle;
+
+          ctx.beginPath();
+          ctx.moveTo(cx, cy);
+          ctx.arc(cx, cy, radius, startAngle, endAngle);
+          ctx.closePath();
+          ctx.fillStyle = segments[i].color;
+          ctx.fill();
+          ctx.lineWidth = 4;
+          ctx.strokeStyle = '#FFFDF7';
+          ctx.stroke();
+
+          ctx.save();
+          ctx.translate(cx, cy);
+          ctx.rotate(startAngle + sliceAngle / 2);
+          ctx.textAlign = 'right';
+          ctx.fillStyle = segments[i].textColor;
+          ctx.font = '800 22px "Plus Jakarta Sans", sans-serif';
+          ctx.fillText(segments[i].label, radius - 26, 8);
+          ctx.restore();
+        }
+      }
+
+      drawWheel(currentRotation);
+
+      function openModal() {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+
+        if (typeof fbq === 'function') {
+          fbq('trackCustom', 'AbriuRoletaNatal');
+        }
+      }
+
+      function closeModal() {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      btnOpenBasico.addEventListener('click', openModal);
+      btnCloseModal.addEventListener('click', closeModal);
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) closeModal();
+      });
+
+      function spinWheel() {
+        if (isSpinning || hasSpun) return;
+        isSpinning = true;
+        btnSpinWheel.disabled = true;
+        btnSpinWheel.textContent = 'GIRANDO A ROLETA... 🍀';
+        btnSpinWheel.classList.remove('pulse-cta');
+
+        const targetSliceCenter = 0.5 * sliceAngle;
+        const rawTarget = -Math.PI / 2 - targetSliceCenter;
+        const normalizedTarget = ((rawTarget % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI);
+        const totalSpins = 6 * 2 * Math.PI;
+        const finalRotation = totalSpins + normalizedTarget;
+
+        const duration = 3800;
+        const startTime = performance.now();
+
+        function animate(now) {
+          const elapsed = now - startTime;
+          const progress = Math.min(elapsed / duration, 1);
+          const easeOut = 1 - Math.pow(1 - progress, 4);
+
+          currentRotation = finalRotation * easeOut;
+          drawWheel(currentRotation);
+
+          if (progress < 1) {
+            requestAnimationFrame(animate);
+          } else {
+            isSpinning = false;
+            hasSpun = true;
+
+            if (typeof fbq === 'function') {
+              fbq('trackCustom', 'GanhouRoleta17');
+            }
+
+            setTimeout(function () {
+              stageSpin.classList.add('hidden');
+              stageWin.classList.remove('hidden');
+            }, 550);
+          }
+        }
+
+        requestAnimationFrame(animate);
+      }
+
+      btnSpinWheel.addEventListener('click', spinWheel);
+      centerSpinTrigger.addEventListener('click', spinWheel);
     })();
   </script>
 </body>
