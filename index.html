@@ -25,10 +25,10 @@
             natal: {
               red: '#B91C1C',
               dark: '#7F1D1D',
+              deep: '#5C0F0F',
               green: '#059669',
               greenDark: '#047857',
               gold: '#F59E0B',
-              cream: '#FFFDF7',
             }
           }
         }
@@ -57,7 +57,10 @@
 
   <style>
     .bg-festive {
-      background: radial-gradient(circle at top, #DC2626 0%, #991B1B 60%, #7F1D1D 100%);
+      background: radial-gradient(circle at top, #DC2626 0%, #991B1B 55%, #7F1D1D 100%);
+    }
+    .bg-festive-alt {
+      background: linear-gradient(180deg, #7F1D1D 0%, #681212 100%);
     }
     .pulse-cta {
       animation: pulseScale 2.2s infinite;
@@ -75,7 +78,7 @@
     }
   </style>
 </head>
-<body class="bg-natal-cream text-slate-800 font-sans antialiased selection:bg-red-600 selection:text-white">
+<body class="bg-red-900 text-white font-sans antialiased selection:bg-amber-400 selection:text-red-950">
 
   <!-- Barra de Urgência Superior -->
   <div class="bg-amber-400 text-red-950 text-center py-2.5 px-4 text-xs sm:text-sm font-extrabold tracking-wide shadow-sm">
@@ -83,130 +86,172 @@
   </div>
 
   <!-- HERO SECTION -->
-  <header class="bg-festive text-white relative overflow-hidden pt-8 pb-16 px-4">
+  <header class="bg-festive text-white relative overflow-hidden pt-8 pb-16 px-4 border-b border-red-700/60">
     <div class="max-w-4xl mx-auto text-center relative z-10">
       <span class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm border border-white/25 text-amber-200 text-xs sm:text-sm font-bold px-4 py-1.5 rounded-full mb-5">
         ✨ 100% EDITÁVEL NO CANVA GRATUITO PELO CELULAR
       </span>
 
-      <h1 class="font-display text-3xl sm:text-5xl font-bold leading-tight mb-4 drop-shadow">
+      <h1 class="font-display text-3xl sm:text-5xl font-bold leading-tight mb-4 drop-shadow text-white">
         Transforme as Fotos da Sua Família em <span class="text-amber-300">Personagens Mágicos de Natal</span> em Menos de 2 Minutos!
       </h1>
 
-      <p class="text-red-100 text-base sm:text-xl max-w-2xl mx-auto mb-8 leading-relaxed">
-        Receba acesso imediato a <strong>+100 moldes prontos no Canva</strong> (Duendes, Papai Noel, Renas, Tags de Presentes, Cartões e Topos de Bolo) para encantar todos na ceia sem precisar saber design.
+      <p class="text-white/90 text-base sm:text-xl max-w-2xl mx-auto mb-8 leading-relaxed">
+        Receba acesso imediato a <strong class="text-amber-300">+100 moldes prontos no Canva</strong> (Duendes, Papai Noel, Renas, Tags de Presentes, Cartões e Topos de Bolo) para encantar todos na ceia sem precisar saber design.
       </p>
 
-      <!-- Container VSL Vertical (9:16) -->
-      <div class="max-w-[310px] sm:max-w-[340px] mx-auto mb-8">
-        <div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-amber-300/80 bg-black aspect-[9/16] flex flex-col items-center justify-center">
-          <!-- SUBSTITUA ESTE BLOCO PELO SEU IFRAME / PLAYER DE VÍDEO VSL -->
-          <div class="p-6 text-center">
-            <div class="w-16 h-16 rounded-full bg-amber-400 text-red-900 flex items-center justify-center mx-auto mb-4 shadow-lg">
-              <svg class="w-8 h-8 ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-            </div>
-            <p class="font-display text-lg text-white mb-1">Veja Como Funciona na Prática</p>
-            <p class="text-xs text-red-200">Insira aqui o embed do seu vídeo vertical (9:16)</p>
+      <!-- VITRINE DE IMAGENS DO PRODUTO (SUBSTITUI O VÍDEO DE VENDAS) -->
+      <div class="max-w-xl mx-auto mb-8">
+        <div class="bg-red-950/60 backdrop-blur-sm p-3 sm:p-4 rounded-3xl border-2 border-amber-300/80 shadow-2xl">
+          <!-- Imagem Principal em Destaque -->
+          <div class="relative rounded-2xl overflow-hidden bg-red-950">
+            <img
+              id="heroMainImg"
+              src="capa-pack-natal.jpg"
+              alt="Pack Natal em Família - 100+ Moldes no Canva"
+              class="w-full h-auto object-cover rounded-2xl transition-all duration-300"
+            />
+            <span id="heroImgCaption" class="absolute bottom-3 left-3 bg-black/75 backdrop-blur-sm text-amber-300 text-[11px] sm:text-xs font-bold px-3 py-1 rounded-full border border-amber-400/40">
+              🎄 Personagens Prontos para Colocar o Rosto da Família
+            </span>
+          </div>
+
+          <!-- Miniaturas para Alternar Entre as Imagens -->
+          <div class="grid grid-cols-2 gap-3 mt-3">
+            <button
+              type="button"
+              onclick="trocarImagemHero('capa-pack-natal.jpg', '🎄 Personagens Prontos para Colocar o Rosto da Família', this)"
+              class="hero-thumb active-thumb flex items-center gap-2.5 bg-red-900/90 hover:bg-red-800 p-2 rounded-xl border-2 border-amber-400 text-left transition cursor-pointer"
+            >
+              <img src="capa-pack-natal.jpg" alt="Capa Pack Natal" class="w-12 h-12 rounded-lg object-cover shrink-0 border border-white/20" />
+              <div>
+                <span class="block text-xs font-extrabold text-white">Capa Oficial</span>
+                <span class="block text-[10px] text-amber-200">+100 Moldes Canva</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              onclick="trocarImagemHero('banner-pack-natal.jpg', '⚡ Acesso Imediato: Duendes, Papai Noel, Renas e Boneco de Neve', this)"
+              class="hero-thumb flex items-center gap-2.5 bg-red-900/60 hover:bg-red-800 p-2 rounded-xl border-2 border-white/20 text-left transition cursor-pointer"
+            >
+              <img src="banner-pack-natal.jpg" alt="Banner Pack Natal" class="w-12 h-12 rounded-lg object-cover shrink-0 border border-white/20" />
+              <div>
+                <span class="block text-xs font-extrabold text-white">Kit Completo</span>
+                <span class="block text-[10px] text-white/80">Edição em 2 Minutos</span>
+              </div>
+            </button>
           </div>
         </div>
       </div>
 
       <!-- CTA Principal Hero -->
-      <a href="#oferta" class="pulse-cta inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-white font-extrabold text-base sm:text-xl px-8 py-4 rounded-2xl shadow-xl shadow-black/30 border-b-4 border-emerald-700 transition">
+      <a href="#oferta" class="pulse-cta inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-white font-extrabold text-base sm:text-xl px-8 py-4 rounded-2xl shadow-xl shadow-black/40 border-b-4 border-emerald-700 transition">
         QUERO MEU PACK DE NATAL AGORA 🎁
       </a>
-      <p class="text-xs text-red-200 mt-3 flex items-center justify-center gap-2">
+      <p class="text-xs text-white/90 mt-3 flex items-center justify-center gap-2">
         <span>🔒 Compra 100% Segura</span> • <span>⚡ Entrega Automática no E-mail e WhatsApp</span>
       </p>
     </div>
   </header>
 
   <!-- COMO FUNCIONA EM 3 PASSOS -->
-  <section class="py-14 px-4 max-w-5xl mx-auto">
-    <div class="text-center mb-10">
-      <span class="text-xs font-extrabold uppercase tracking-widest text-red-600">Simples, Rápido e Divertido</span>
-      <h2 class="font-display text-2xl sm:text-4xl font-bold text-slate-900 mt-1">
-        Pronto em 3 Passos Direto pelo Celular
-      </h2>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-      <div class="bg-white rounded-2xl p-6 shadow-md border border-amber-100 text-center">
-        <div class="w-12 h-12 rounded-xl bg-red-100 text-red-700 font-display font-bold text-xl flex items-center justify-center mx-auto mb-4">1</div>
-        <h3 class="font-display text-xl font-bold text-slate-900 mb-2">Abra o Molde no Canva</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">Clique no link do catálogo organizado e abra o modelo escolhido direto no aplicativo gratuito do Canva.</p>
+  <section class="bg-festive-alt py-14 px-4 border-b border-red-800/70">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-10">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-amber-300">Simples, Rápido e Divertido</span>
+        <h2 class="font-display text-2xl sm:text-4xl font-bold text-white mt-1">
+          Pronto em 3 Passos Direto pelo Celular
+        </h2>
       </div>
 
-      <div class="bg-white rounded-2xl p-6 shadow-md border border-amber-100 text-center">
-        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 font-display font-bold text-xl flex items-center justify-center mx-auto mb-4">2</div>
-        <h3 class="font-display text-xl font-bold text-slate-900 mb-2">Arraste a Foto do Rosto</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">Coloque a foto do seu filho, marido, esposa, avós ou até do pet dentro da moldura inteligente com 1 toque.</p>
-      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-red-900/70 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-red-700/70 text-center">
+          <div class="w-12 h-12 rounded-xl bg-amber-400 text-red-950 font-display font-bold text-xl flex items-center justify-center mx-auto mb-4 shadow">1</div>
+          <h3 class="font-display text-xl font-bold text-white mb-2">Abra o Molde no Canva</h3>
+          <p class="text-sm text-white/90 leading-relaxed">Clique no link do catálogo organizado e abra o modelo escolhido direto no aplicativo gratuito do Canva.</p>
+        </div>
 
-      <div class="bg-white rounded-2xl p-6 shadow-md border border-amber-100 text-center">
-        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 font-display font-bold text-xl flex items-center justify-center mx-auto mb-4">3</div>
-        <h3 class="font-display text-xl font-bold text-slate-900 mb-2">Imprima ou Compartilhe</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">Baixe em alta resolução para imprimir em casa, na gráfica ou enviar nos grupos da família no WhatsApp.</p>
+        <div class="bg-red-900/70 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-red-700/70 text-center">
+          <div class="w-12 h-12 rounded-xl bg-amber-400 text-red-950 font-display font-bold text-xl flex items-center justify-center mx-auto mb-4 shadow">2</div>
+          <h3 class="font-display text-xl font-bold text-white mb-2">Arraste a Foto do Rosto</h3>
+          <p class="text-sm text-white/90 leading-relaxed">Coloque a foto do seu filho, marido, esposa, avós ou até do pet dentro da moldura inteligente com 1 toque.</p>
+        </div>
+
+        <div class="bg-red-900/70 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-red-700/70 text-center">
+          <div class="w-12 h-12 rounded-xl bg-emerald-500 text-white font-display font-bold text-xl flex items-center justify-center mx-auto mb-4 shadow">3</div>
+          <h3 class="font-display text-xl font-bold text-white mb-2">Imprima ou Compartilhe</h3>
+          <p class="text-sm text-white/90 leading-relaxed">Baixe em alta resolução para imprimir em casa, na gráfica ou enviar nos grupos da família no WhatsApp.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- O QUE VOCÊ VAI RECEBER -->
-  <section class="bg-red-50/70 border-y border-red-100 py-14 px-4">
+  <section class="bg-festive border-b border-red-700/70 py-14 px-4">
     <div class="max-w-5xl mx-auto">
-      <div class="text-center mb-10">
-        <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-700">Conteúdo Completo do Pacote</span>
-        <h2 class="font-display text-2xl sm:text-4xl font-bold text-slate-900 mt-1">
+      <div class="text-center mb-8">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-amber-300">Conteúdo Completo do Pacote</span>
+        <h2 class="font-display text-2xl sm:text-4xl font-bold text-white mt-1">
           O Que Você Recebe no Pack Natal em Família™
         </h2>
       </div>
 
+      <!-- Banner Visual do Pack -->
+      <div class="max-w-3xl mx-auto mb-10 rounded-2xl overflow-hidden border-2 border-amber-300/80 shadow-2xl">
+        <img
+          src="banner-pack-natal.jpg"
+          alt="Banner Pack Natal em Família - Acesso Imediato 100+ Moldes no Canva"
+          class="w-full h-auto object-cover"
+        />
+      </div>
+
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-        <div class="bg-white p-5 rounded-2xl shadow-sm border border-red-100 flex items-start gap-4">
+        <div class="bg-red-950/65 p-5 rounded-2xl shadow-md border border-red-700/70 flex items-start gap-4">
           <span class="text-3xl">🧝</span>
           <div>
-            <h3 class="font-bold text-slate-900 text-base">Personagens com Rosto</h3>
-            <p class="text-xs text-slate-600 mt-1">Duendes, Papai Noel, Mamãe Noel, Renas e Bonecos de Neve com encaixe perfeito para rostos.</p>
+            <h3 class="font-bold text-white text-base">Personagens com Rosto</h3>
+            <p class="text-xs text-white/85 mt-1">Duendes, Papai Noel, Mamãe Noel, Renas e Bonecos de Neve com encaixe perfeito para rostos.</p>
           </div>
         </div>
 
-        <div class="bg-white p-5 rounded-2xl shadow-sm border border-red-100 flex items-start gap-4">
+        <div class="bg-red-950/65 p-5 rounded-2xl shadow-md border border-red-700/70 flex items-start gap-4">
           <span class="text-3xl">🏷️</span>
           <div>
-            <h3 class="font-bold text-slate-900 text-base">Tags & Etiquetas de Presentes</h3>
-            <p class="text-xs text-slate-600 mt-1">Etiquetas "De / Para" personalizadas com a carinha de quem está presenteando.</p>
+            <h3 class="font-bold text-white text-base">Tags & Etiquetas de Presentes</h3>
+            <p class="text-xs text-white/85 mt-1">Etiquetas "De / Para" personalizadas com a carinha de quem está presenteando.</p>
           </div>
         </div>
 
-        <div class="bg-white p-5 rounded-2xl shadow-sm border border-red-100 flex items-start gap-4">
+        <div class="bg-red-950/65 p-5 rounded-2xl shadow-md border border-red-700/70 flex items-start gap-4">
           <span class="text-3xl">💌</span>
           <div>
-            <h3 class="font-bold text-slate-900 text-base">Cartões & Convites de Ceia</h3>
-            <p class="text-xs text-slate-600 mt-1">Modelos prontos para imprimir ou enviar pelo celular desejando Feliz Natal.</p>
+            <h3 class="font-bold text-white text-base">Cartões & Convites de Ceia</h3>
+            <p class="text-xs text-white/85 mt-1">Modelos prontos para imprimir ou enviar pelo celular desejando Feliz Natal.</p>
           </div>
         </div>
 
-        <div class="bg-white p-5 rounded-2xl shadow-sm border border-red-100 flex items-start gap-4">
+        <div class="bg-red-950/65 p-5 rounded-2xl shadow-md border border-red-700/70 flex items-start gap-4">
           <span class="text-3xl">🎂</span>
           <div>
-            <h3 class="font-bold text-slate-900 text-base">Topos de Bolo & Docinhos</h3>
-            <p class="text-xs text-slate-600 mt-1">Toppers divertidos para decorar panetones, bolos, cupcakes e a mesa da ceia.</p>
+            <h3 class="font-bold text-white text-base">Topos de Bolo & Docinhos</h3>
+            <p class="text-xs text-white/85 mt-1">Toppers divertidos para decorar panetones, bolos, cupcakes e a mesa da ceia.</p>
           </div>
         </div>
 
-        <div class="bg-white p-5 rounded-2xl shadow-sm border border-red-100 flex items-start gap-4">
+        <div class="bg-red-950/65 p-5 rounded-2xl shadow-md border border-red-700/70 flex items-start gap-4">
           <span class="text-3xl">📸</span>
           <div>
-            <h3 class="font-bold text-slate-900 text-base">Plaquinhas para Fotos</h3>
-            <p class="text-xs text-slate-600 mt-1">Frases engraçadas e temáticas para animar as fotos em família na noite de Natal.</p>
+            <h3 class="font-bold text-white text-base">Plaquinhas para Fotos</h3>
+            <p class="text-xs text-white/85 mt-1">Frases engraçadas e temáticas para animar as fotos em família na noite de Natal.</p>
           </div>
         </div>
 
-        <div class="bg-white p-5 rounded-2xl shadow-sm border border-red-100 flex items-start gap-4">
+        <div class="bg-red-950/65 p-5 rounded-2xl shadow-md border border-red-700/70 flex items-start gap-4">
           <span class="text-3xl">📱</span>
           <div>
-            <h3 class="font-bold text-slate-900 text-base">Posts & Stories Natalinos</h3>
-            <p class="text-xs text-slate-600 mt-1">Artes prontas no formato vertical e quadrado para postar nas redes sociais.</p>
+            <h3 class="font-bold text-white text-base">Posts & Stories Natalinos</h3>
+            <p class="text-xs text-white/85 mt-1">Artes prontas no formato vertical e quadrado para postar nas redes sociais.</p>
           </div>
         </div>
       </div>
@@ -214,45 +259,47 @@
   </section>
 
   <!-- PROVA SOCIAL -->
-  <section class="py-14 px-4 max-w-5xl mx-auto">
-    <div class="text-center mb-10">
-      <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900">
-        Famílias Que Já Garantiram o Pack ❤️
-      </h2>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
-        <div class="text-amber-400 text-sm mb-2">★★★★★</div>
-        <p class="text-sm text-slate-600 italic mb-4">"Fiz as tags dos presentes com o rostinho dos meus filhos vestidos de duende, a família inteira deu risada e amou!"</p>
-        <p class="text-xs font-bold text-slate-900">Camila Rodrigues • São Paulo, SP</p>
+  <section class="bg-festive-alt py-14 px-4 border-b border-red-800/70">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-10">
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">
+          Famílias Que Já Garantiram o Pack ❤️
+        </h2>
       </div>
 
-      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
-        <div class="text-amber-400 text-sm mb-2">★★★★★</div>
-        <p class="text-sm text-slate-600 italic mb-4">"Achei que fosse difícil mexer no Canva, mas em 5 minutos já tinha montado o cartão da nossa família pelo celular."</p>
-        <p class="text-xs font-bold text-slate-900">Fernanda Lima • Curitiba, PR</p>
-      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-red-900/70 p-6 rounded-2xl shadow-md border border-red-700/70">
+          <div class="text-amber-300 text-sm mb-2">★★★★★</div>
+          <p class="text-sm text-white/90 italic mb-4">"Fiz as tags dos presentes com o rostinho dos meus filhos vestidos de duende, a família inteira deu risada e amou!"</p>
+          <p class="text-xs font-bold text-amber-200">Camila Rodrigues • São Paulo, SP</p>
+        </div>
 
-      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
-        <div class="text-amber-400 text-sm mb-2">★★★★★</div>
-        <p class="text-sm text-slate-600 italic mb-4">"Peguei o pacote completo e usei até os topos de bolo na ceia. Vale cada centavo pela praticidade!"</p>
-        <p class="text-xs font-bold text-slate-900">Juliana Mendes • Belo Horizonte, MG</p>
+        <div class="bg-red-900/70 p-6 rounded-2xl shadow-md border border-red-700/70">
+          <div class="text-amber-300 text-sm mb-2">★★★★★</div>
+          <p class="text-sm text-white/90 italic mb-4">"Achei que fosse difícil mexer no Canva, mas em 5 minutos já tinha montado o cartão da nossa família pelo celular."</p>
+          <p class="text-xs font-bold text-amber-200">Fernanda Lima • Curitiba, PR</p>
+        </div>
+
+        <div class="bg-red-900/70 p-6 rounded-2xl shadow-md border border-red-700/70">
+          <div class="text-amber-300 text-sm mb-2">★★★★★</div>
+          <p class="text-sm text-white/90 italic mb-4">"Peguei o pacote completo e usei até os topos de bolo na ceia. Vale cada centavo pela praticidade!"</p>
+          <p class="text-xs font-bold text-amber-200">Juliana Mendes • Belo Horizonte, MG</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- SEÇÃO DE OFERTA / COMPARATIVO DE PACOTES -->
-  <section id="oferta" class="bg-festive py-16 px-4 text-white">
+  <section id="oferta" class="bg-festive py-16 px-4 text-white border-b border-red-700/70">
     <div class="max-w-4xl mx-auto">
       <div class="text-center mb-10">
         <span class="inline-block bg-amber-400 text-red-950 text-xs font-extrabold uppercase px-3 py-1 rounded-full mb-2">
           Escolha Sua Opção Abaixo
         </span>
-        <h2 class="font-display text-3xl sm:text-4xl font-bold">
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white">
           Garanta Seu Acesso Imediato Agora
         </h2>
-        <p class="text-red-100 text-sm sm:text-base mt-2">
+        <p class="text-white/90 text-sm sm:text-base mt-2">
           Pagamento único, sem mensalidades. Receba na hora no seu e-mail!
         </p>
       </div>
@@ -260,49 +307,49 @@
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
 
         <!-- PACOTE BÁSICO - R$ 10,00 (ABRE A ROLETA MÁGICA) -->
-        <div class="bg-white text-slate-800 rounded-3xl p-7 shadow-xl flex flex-col justify-between border-2 border-white/60">
+        <div class="bg-red-950/85 text-white rounded-3xl p-7 shadow-xl flex flex-col justify-between border-2 border-white/25">
           <div>
             <div class="flex items-center justify-between mb-3">
-              <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500 bg-slate-100 px-3 py-1 rounded-full">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-white bg-white/15 px-3 py-1 rounded-full">
                 Opção Econômica
               </span>
             </div>
 
-            <h3 class="font-display text-2xl font-bold text-slate-900">Pacote Básico</h3>
-            <p class="text-xs text-slate-500 mt-1 mb-5">Ideal para quem quer apenas os moldes essenciais.</p>
+            <h3 class="font-display text-2xl font-bold text-white">Pacote Básico</h3>
+            <p class="text-xs text-white/80 mt-1 mb-5">Ideal para quem quer apenas os moldes essenciais.</p>
 
-            <div class="mb-6 pb-6 border-b border-slate-100">
-              <span class="text-xs text-slate-400 line-through block">De R$ 47,00 por apenas</span>
+            <div class="mb-6 pb-6 border-b border-white/15">
+              <span class="text-xs text-white/60 line-through block">De R$ 47,00 por apenas</span>
               <div class="flex items-baseline gap-1 mt-1">
-                <span class="text-lg font-bold text-slate-700">R$</span>
-                <span class="font-display text-5xl font-bold text-slate-900">10</span>
-                <span class="text-lg font-bold text-slate-700">,00</span>
+                <span class="text-lg font-bold text-white/90">R$</span>
+                <span class="font-display text-5xl font-bold text-white">10</span>
+                <span class="text-lg font-bold text-white/90">,00</span>
               </div>
-              <span class="text-xs text-slate-500">Pagamento único (Pix ou Cartão)</span>
+              <span class="text-xs text-white/75">Pagamento único (Pix ou Cartão)</span>
             </div>
 
-            <ul class="space-y-3 text-sm text-slate-700 mb-8">
+            <ul class="space-y-3 text-sm text-white/95 mb-8">
               <li class="flex items-start gap-2.5">
-                <span class="text-emerald-600 font-bold">✓</span>
+                <span class="text-emerald-400 font-bold">✓</span>
                 <span><strong>+100 Moldes Principais</strong> de Natal no Canva</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <span class="text-emerald-600 font-bold">✓</span>
+                <span class="text-emerald-400 font-bold">✓</span>
                 <span>Personagens natalinos para colocar rosto</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <span class="text-emerald-600 font-bold">✓</span>
+                <span class="text-emerald-400 font-bold">✓</span>
                 <span>Funciona no Canva Gratuito (celular e PC)</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <span class="text-emerald-600 font-bold">✓</span>
+                <span class="text-emerald-400 font-bold">✓</span>
                 <span>Acesso por 1 ano</span>
               </li>
-              <li class="flex items-start gap-2.5 text-slate-400">
+              <li class="flex items-start gap-2.5 text-white/45">
                 <span>✕</span>
                 <span class="line-through">Kit Festa, Topos de Bolo e Tags Extras</span>
               </li>
-              <li class="flex items-start gap-2.5 text-slate-400">
+              <li class="flex items-start gap-2.5 text-white/45">
                 <span>✕</span>
                 <span class="line-through">Acesso Vitalício + Bônus Exclusivos</span>
               </li>
@@ -312,61 +359,66 @@
           <button
             type="button"
             id="btnPacoteBasico"
-            class="w-full block text-center bg-slate-800 hover:bg-slate-700 text-white font-bold py-4 px-6 rounded-2xl transition shadow-md text-sm sm:text-base cursor-pointer"
+            class="w-full block text-center bg-white/15 hover:bg-white/25 border border-white/30 text-white font-bold py-4 px-6 rounded-2xl transition shadow-md text-sm sm:text-base cursor-pointer"
           >
             QUERO O PACOTE BÁSICO (R$ 10)
           </button>
         </div>
 
         <!-- PACOTE COMPLETO - MAIS VENDIDO -->
-        <div class="bg-white text-slate-800 rounded-3xl p-7 shadow-2xl flex flex-col justify-between border-4 border-amber-400 relative">
+        <div class="bg-red-950 text-white rounded-3xl p-7 shadow-2xl flex flex-col justify-between border-4 border-amber-400 relative">
           <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-amber-400 text-red-950 text-xs font-extrabold uppercase tracking-wider px-4 py-1.5 rounded-full shadow-md whitespace-nowrap">
             ⭐ MAIS ESCOLHIDO PELAS FAMÍLIAS
           </div>
 
           <div>
             <div class="flex items-center justify-between mb-3 mt-1">
-              <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-amber-300 bg-amber-400/15 border border-amber-400/30 px-3 py-1 rounded-full">
                 Acesso Total + 4 Bônus
               </span>
             </div>
 
-            <h3 class="font-display text-2xl font-bold text-red-700">Pacote Completo + Bônus</h3>
-            <p class="text-xs text-slate-500 mt-1 mb-5">A experiência completa para transformar todo o seu Natal.</p>
+            <h3 class="font-display text-2xl font-bold text-amber-300">Pacote Completo + Bônus</h3>
+            <p class="text-xs text-white/80 mt-1 mb-5">A experiência completa para transformar todo o seu Natal.</p>
 
-            <div class="mb-6 pb-6 border-b border-slate-100">
-              <span class="text-xs text-slate-400 line-through block">De R$ 97,00 por apenas</span>
-              <div class="flex items-baseline gap-1 mt-1">
-                <span class="text-lg font-bold text-emerald-700">R$</span>
-                <span class="font-display text-5xl font-bold text-emerald-600">27</span>
-                <span class="text-lg font-bold text-emerald-700">,00</span>
-              </div>
-              <span class="text-xs text-emerald-700 font-semibold">Pagamento único • Acesso Vitalício</span>
+            <!-- Mini Capa dentro do Card Completo -->
+            <div class="mb-5 rounded-2xl overflow-hidden border border-amber-400/40">
+              <img src="capa-pack-natal.jpg" alt="Pacote Completo Natal em Família" class="w-full h-44 object-cover" />
             </div>
 
-            <ul class="space-y-3 text-sm text-slate-700 mb-8">
+            <div class="mb-6 pb-6 border-b border-white/15">
+              <span class="text-xs text-white/60 line-through block">De R$ 97,00 por apenas</span>
+              <div class="flex items-baseline gap-1 mt-1">
+                <span class="text-lg font-bold text-emerald-300">R$</span>
+                <span class="font-display text-5xl font-bold text-emerald-400">27</span>
+                <span class="text-lg font-bold text-emerald-300">,00</span>
+              </div>
+              <span class="text-xs text-amber-200 font-semibold">Pagamento único • Acesso Vitalício</span>
+            </div>
+
+            <ul class="space-y-3 text-sm text-white/95 mb-8">
               <li class="flex items-start gap-2.5">
-                <span class="text-emerald-600 font-bold">✓</span>
+                <span class="text-emerald-400 font-bold">✓</span>
                 <span><strong>TUDO do Pacote Básico</strong> (+100 Moldes no Canva)</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <span class="text-emerald-600 font-bold">✓</span>
+                <span class="text-emerald-400 font-bold">✓</span>
                 <span><strong>BÔNUS 1:</strong> Kit Ceia & Festa (Topos de Bolo, Porta-Guardanapos e Plaquinhas)</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <span class="text-emerald-600 font-bold">✓</span>
+                <span class="text-emerald-400 font-bold">✓</span>
                 <span><strong>BÔNUS 2:</strong> +50 Tags de Presentes & Cartões VIP</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <span class="text-emerald-600 font-bold">✓</span>
+                <span class="text-emerald-400 font-bold">✓</span>
                 <span><strong>BÔNUS 3:</strong> Tutorial Rápido em Vídeo no Celular</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <span class="text-emerald-600 font-bold">✓</span>
+                <span class="text-emerald-400 font-bold">✓</span>
                 <span><strong>BÔNUS 4:</strong> Pack Figurinhas & Stories de Natal</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <span class="text-emerald-600 font-bold">✓</span>
+                <span class="text-emerald-400 font-bold">✓</span>
                 <span><strong>Acesso Vitalício</strong> + Atualizações Gratuitas</span>
               </li>
             </ul>
@@ -377,7 +429,7 @@
             data-checkout-url="https://pay.cakto.com.br/5be3hd5_1404035"
             data-plan="Pacote Completo"
             data-price="27.00"
-            class="cakto-checkout-btn pulse-cta w-full block text-center bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-4 px-6 rounded-2xl transition shadow-lg border-b-4 border-emerald-800 text-sm sm:text-base"
+            class="cakto-checkout-btn pulse-cta w-full block text-center bg-emerald-500 hover:bg-emerald-400 text-white font-extrabold py-4 px-6 rounded-2xl transition shadow-lg border-b-4 border-emerald-700 text-sm sm:text-base"
           >
             QUERO O PACOTE COMPLETO AGORA 🎄
           </a>
@@ -388,76 +440,80 @@
   </section>
 
   <!-- GARANTIA DE 7 DIAS -->
-  <section class="py-12 px-4 max-w-3xl mx-auto">
-    <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-md border border-amber-200 flex flex-col sm:flex-row items-center gap-6 text-center sm:text-left">
-      <div class="w-20 h-20 rounded-2xl bg-amber-100 text-amber-600 flex flex-col items-center justify-center shrink-0 border-2 border-amber-300">
-        <span class="font-display text-3xl font-bold leading-none">7</span>
-        <span class="text-[10px] font-extrabold uppercase tracking-wider">Dias</span>
-      </div>
-      <div>
-        <h3 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-2">
-          Garantia Incondicional de 7 Dias
-        </h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Se você acessar os moldes e achar que não são fáceis de editar ou não gostar do material por qualquer motivo, devolvemos 100% do seu dinheiro sem burocracia. Risco zero para você!
-        </p>
+  <section class="bg-festive-alt py-12 px-4 border-b border-red-800/70">
+    <div class="max-w-3xl mx-auto">
+      <div class="bg-red-900/75 rounded-3xl p-6 sm:p-8 shadow-lg border-2 border-amber-400/60 flex flex-col sm:flex-row items-center gap-6 text-center sm:text-left">
+        <div class="w-20 h-20 rounded-2xl bg-amber-400 text-red-950 flex flex-col items-center justify-center shrink-0 border-2 border-amber-200 shadow">
+          <span class="font-display text-3xl font-bold leading-none">7</span>
+          <span class="text-[10px] font-extrabold uppercase tracking-wider">Dias</span>
+        </div>
+        <div>
+          <h3 class="font-display text-xl sm:text-2xl font-bold text-white mb-2">
+            Garantia Incondicional de 7 Dias
+          </h3>
+          <p class="text-sm text-white/90 leading-relaxed">
+            Se você acessar os moldes e achar que não são fáceis de editar ou não gostar do material por qualquer motivo, devolvemos 100% do seu dinheiro sem burocracia. Risco zero para você!
+          </p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- PERGUNTAS FREQUENTES (FAQ) -->
-  <section class="py-12 px-4 max-w-3xl mx-auto">
-    <h2 class="font-display text-2xl sm:text-3xl font-bold text-center text-slate-900 mb-8">
-      Dúvidas Frequentes
-    </h2>
+  <section class="bg-festive py-12 px-4">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-center text-white mb-8">
+        Dúvidas Frequentes
+      </h2>
 
-    <div class="space-y-3">
-      <details class="bg-white rounded-2xl p-5 shadow-sm border border-slate-100 group" open>
-        <summary class="font-bold text-slate-900 cursor-pointer flex items-center justify-between text-sm sm:text-base">
-          Preciso pagar o Canva Pro para usar os moldes?
-          <span class="text-red-600 font-bold">+</span>
-        </summary>
-        <p class="text-sm text-slate-600 mt-3 leading-relaxed">
-          Não! Todos os moldes foram criados para funcionar 100% na versão gratuita do Canva, tanto pelo celular quanto pelo computador.
-        </p>
-      </details>
+      <div class="space-y-3">
+        <details class="bg-red-950/70 rounded-2xl p-5 shadow-md border border-red-700/70 group" open>
+          <summary class="font-bold text-white cursor-pointer flex items-center justify-between text-sm sm:text-base">
+            Preciso pagar o Canva Pro para usar os moldes?
+            <span class="text-amber-300 font-bold">+</span>
+          </summary>
+          <p class="text-sm text-white/85 mt-3 leading-relaxed">
+            Não! Todos os moldes foram criados para funcionar 100% na versão gratuita do Canva, tanto pelo celular quanto pelo computador.
+          </p>
+        </details>
 
-      <details class="bg-white rounded-2xl p-5 shadow-sm border border-slate-100 group">
-        <summary class="font-bold text-slate-900 cursor-pointer flex items-center justify-between text-sm sm:text-base">
-          Como recebo o acesso após o pagamento?
-          <span class="text-red-600 font-bold">+</span>
-        </summary>
-        <p class="text-sm text-slate-600 mt-3 leading-relaxed">
-          Assim que o pagamento for confirmado (no Pix ou Cartão é na hora), você recebe automaticamente o link de acesso no seu e-mail cadastrado.
-        </p>
-      </details>
+        <details class="bg-red-950/70 rounded-2xl p-5 shadow-md border border-red-700/70 group">
+          <summary class="font-bold text-white cursor-pointer flex items-center justify-between text-sm sm:text-base">
+            Como recebo o acesso após o pagamento?
+            <span class="text-amber-300 font-bold">+</span>
+          </summary>
+          <p class="text-sm text-white/85 mt-3 leading-relaxed">
+            Assim que o pagamento for confirmado (no Pix ou Cartão é na hora), você recebe automaticamente o link de acesso no seu e-mail cadastrado.
+          </p>
+        </details>
 
-      <details class="bg-white rounded-2xl p-5 shadow-sm border border-slate-100 group">
-        <summary class="font-bold text-slate-900 cursor-pointer flex items-center justify-between text-sm sm:text-base">
-          Posso imprimir em casa ou na gráfica?
-          <span class="text-red-600 font-bold">+</span>
-        </summary>
-        <p class="text-sm text-slate-600 mt-3 leading-relaxed">
-          Sim! Você pode baixar os arquivos em PDF de alta qualidade para imprimir em qualquer impressora comum em casa ou levar em uma gráfica rápida.
-        </p>
-      </details>
+        <details class="bg-red-950/70 rounded-2xl p-5 shadow-md border border-red-700/70 group">
+          <summary class="font-bold text-white cursor-pointer flex items-center justify-between text-sm sm:text-base">
+            Posso imprimir em casa ou na gráfica?
+            <span class="text-amber-300 font-bold">+</span>
+          </summary>
+          <p class="text-sm text-white/85 mt-3 leading-relaxed">
+            Sim! Você pode baixar os arquivos em PDF de alta qualidade para imprimir em qualquer impressora comum em casa ou levar em uma gráfica rápida.
+          </p>
+        </details>
 
-      <details class="bg-white rounded-2xl p-5 shadow-sm border border-slate-100 group">
-        <summary class="font-bold text-slate-900 cursor-pointer flex items-center justify-between text-sm sm:text-base">
-          Qual a diferença entre o Pacote Básico e o Completo?
-          <span class="text-red-600 font-bold">+</span>
-        </summary>
-        <p class="text-sm text-slate-600 mt-3 leading-relaxed">
-          O Pacote Básico libera os +100 moldes principais por 1 ano. O Pacote Completo libera acesso vitalício + todos os kits extras de festa, topos de bolo, tags VIP, figurinhas e tutorial em vídeo.
-        </p>
-      </details>
+        <details class="bg-red-950/70 rounded-2xl p-5 shadow-md border border-red-700/70 group">
+          <summary class="font-bold text-white cursor-pointer flex items-center justify-between text-sm sm:text-base">
+            Qual a diferença entre o Pacote Básico e o Completo?
+            <span class="text-amber-300 font-bold">+</span>
+          </summary>
+          <p class="text-sm text-white/85 mt-3 leading-relaxed">
+            O Pacote Básico libera os +100 moldes principais por 1 ano. O Pacote Completo libera acesso vitalício + todos os kits extras de festa, topos de bolo, tags VIP, figurinhas e tutorial em vídeo.
+          </p>
+        </details>
+      </div>
     </div>
   </section>
 
   <!-- FOOTER -->
-  <footer class="bg-slate-900 text-slate-400 text-center py-8 px-4 text-xs mt-8">
+  <footer class="bg-red-950 text-white/75 text-center py-8 px-4 text-xs border-t border-red-800">
     <div class="max-w-4xl mx-auto space-y-2">
-      <p class="font-bold text-slate-300">Pack Natal em Família™ — Todos os direitos reservados.</p>
+      <p class="font-bold text-white">Pack Natal em Família™ — Todos os direitos reservados.</p>
       <p>Este site não possui vínculo com o Facebook, Meta Platforms Inc. ou Canva Pty Ltd.</p>
     </div>
   </footer>
@@ -466,23 +522,23 @@
        MODAL DA ROLETA MÁGICA DE NATAL (DISPARADO AO CLICAR NO PACOTE BÁSICO)
   ====================================================================== -->
   <div id="roletaModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4 overflow-y-auto">
-    <div class="animate-pop-in bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 text-center relative shadow-2xl border-4 border-amber-400 my-auto">
+    <div class="animate-pop-in bg-festive text-white rounded-3xl max-w-md w-full p-6 sm:p-7 text-center relative shadow-2xl border-4 border-amber-400 my-auto">
 
       <!-- Botão Fechar -->
-      <button id="closeRoletaModal" type="button" aria-label="Fechar" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-500 font-bold flex items-center justify-center text-sm cursor-pointer">
+      <button id="closeRoletaModal" type="button" aria-label="Fechar" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 text-white font-bold flex items-center justify-center text-sm cursor-pointer">
         ✕
       </button>
 
       <!-- Etapa 1: Antes/Durante o Giro -->
       <div id="roletaStageSpin">
-        <span class="inline-block bg-red-100 text-red-700 text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full mb-2">
+        <span class="inline-block bg-amber-400 text-red-950 text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full mb-2">
           🎁 PRESENTE SURPRESA LIBERADO!
         </span>
-        <h3 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 leading-tight">
+        <h3 class="font-display text-2xl sm:text-3xl font-bold text-white leading-tight">
           Gire a Roleta Mágica Antes de Finalizar!
         </h3>
-        <p class="text-xs sm:text-sm text-slate-600 mt-1.5 mb-5">
-          Você ganhou <strong>1 giro grátis</strong> para tentar desbloquear um super desconto no <strong>Pacote Completo + 4 Bônus</strong>!
+        <p class="text-xs sm:text-sm text-white/90 mt-1.5 mb-5">
+          Você ganhou <strong class="text-amber-300">1 giro grátis</strong> para tentar desbloquear um super desconto no <strong class="text-amber-300">Pacote Completo + 4 Bônus</strong>!
         </p>
 
         <!-- Container da Roleta -->
@@ -510,7 +566,7 @@
         <button
           type="button"
           id="btnSpinWheel"
-          class="pulse-cta w-full bg-red-600 hover:bg-red-500 text-white font-extrabold py-3.5 px-6 rounded-2xl shadow-lg border-b-4 border-red-800 text-sm sm:text-base transition cursor-pointer"
+          class="pulse-cta w-full bg-amber-400 hover:bg-amber-300 text-red-950 font-extrabold py-3.5 px-6 rounded-2xl shadow-lg border-b-4 border-amber-600 text-sm sm:text-base transition cursor-pointer"
         >
           🎡 GIRAR ROLETA MÁGICA AGORA
         </button>
@@ -519,35 +575,36 @@
       <!-- Etapa 2: Resultado Premiado (Pacote Completo por R$ 17,00) -->
       <div id="roletaStageWin" class="hidden animate-pop-in">
         <div class="text-4xl mb-2">🎉🎄✨</div>
-        <span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full mb-2">
+        <span class="inline-block bg-emerald-500 text-white text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full mb-2">
           PARABÉNS! VOCÊ TIROU O PRÊMIO MÁXIMO!
         </span>
 
-        <h3 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 leading-tight">
-          Pacote Completo + 4 Bônus por Apenas <span class="text-emerald-600">R$ 17,00!</span>
+        <h3 class="font-display text-2xl sm:text-3xl font-bold text-white leading-tight">
+          Pacote Completo + 4 Bônus por Apenas <span class="text-amber-300">R$ 17,00!</span>
         </h3>
 
-        <p class="text-xs sm:text-sm text-slate-600 mt-2 mb-4 leading-relaxed">
-          Por apenas <strong>R$ 7,00 a mais</strong> que o Básico, você leva o <strong>Acesso Vitalício + Kit Ceia & Topos de Bolo + Tags VIP + Figurinhas</strong>!
+        <p class="text-xs sm:text-sm text-white/90 mt-2 mb-4 leading-relaxed">
+          Por apenas <strong class="text-amber-300">R$ 7,00 a mais</strong> que o Básico, você leva o <strong class="text-white">Acesso Vitalício + Kit Ceia & Topos de Bolo + Tags VIP + Figurinhas</strong>!
         </p>
 
-        <div class="bg-amber-50 border-2 border-dashed border-amber-400 rounded-2xl p-4 mb-5">
-          <span class="text-xs text-slate-500 line-through block">De R$ 27,00 por apenas</span>
+        <div class="bg-red-950/75 border-2 border-dashed border-amber-400 rounded-2xl p-4 mb-5">
+          <span class="text-xs text-white/65 line-through block">De R$ 27,00 por apenas</span>
           <div class="flex items-baseline justify-center gap-1">
-            <span class="text-base font-bold text-emerald-700">R$</span>
-            <span class="font-display text-4xl sm:text-5xl font-bold text-emerald-600">17</span>
-            <span class="text-base font-bold text-emerald-700">,00</span>
+            <span class="text-base font-bold text-emerald-300">R$</span>
+            <span class="font-display text-4xl sm:text-5xl font-bold text-emerald-400">17</span>
+            <span class="text-base font-bold text-emerald-300">,00</span>
           </div>
-          <span class="text-[11px] font-bold text-amber-800 block mt-1">⏳ Desconto válido somente nesta tela!</span>
+          <span class="text-[11px] font-bold text-amber-300 block mt-1">⏳ Desconto válido somente nesta tela!</span>
         </div>
 
         <!-- CTA Vencedor R$ 17,00 -->
         <a
           id="btnClaimPrize17"
-          href="#"
+          href="https://pay.cakto.com.br/35vpa66"
+          data-checkout-url="https://pay.cakto.com.br/35vpa66"
           data-plan="Pacote Completo Roleta 17"
           data-price="17.00"
-          class="cakto-checkout-btn pulse-cta w-full block text-center bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-4 px-5 rounded-2xl shadow-lg border-b-4 border-emerald-800 text-sm sm:text-base transition mb-3"
+          class="cakto-checkout-btn pulse-cta w-full block text-center bg-emerald-500 hover:bg-emerald-400 text-white font-extrabold py-4 px-5 rounded-2xl shadow-lg border-b-4 border-emerald-700 text-sm sm:text-base transition mb-3"
         >
           QUERO O COMPLETO POR R$ 17 🎁
         </a>
@@ -559,7 +616,7 @@
           data-checkout-url="https://pay.cakto.com.br/386c9ne"
           data-plan="Pacote Basico"
           data-price="10.00"
-          class="cakto-checkout-btn inline-block text-xs text-slate-400 hover:text-slate-600 underline transition"
+          class="cakto-checkout-btn inline-block text-xs text-white/70 hover:text-white underline transition"
         >
           Não obrigado, quero continuar apenas com o Pacote Básico de R$ 10,00
         </a>
@@ -568,17 +625,32 @@
     </div>
   </div>
 
-  <!-- SCRIPT PRINCIPAL: ROLETA MÁGICA + REPASSE DE UTMs + PIXEL META -->
+  <!-- SCRIPT PRINCIPAL: VITRINE DE IMAGENS + ROLETA MÁGICA + REPASSE DE UTMs + PIXEL META -->
   <script>
+    // Troca a imagem principal na vitrine do Hero
+    function trocarImagemHero(src, caption, btnEl) {
+      const mainImg = document.getElementById('heroMainImg');
+      const mainCaption = document.getElementById('heroImgCaption');
+      if (mainImg) mainImg.src = src;
+      if (mainCaption) mainCaption.textContent = caption;
+
+      document.querySelectorAll('.hero-thumb').forEach(function (el) {
+        el.classList.remove('border-amber-400', 'bg-red-900/90');
+        el.classList.add('border-white/20', 'bg-red-900/60');
+      });
+      if (btnEl) {
+        btnEl.classList.remove('border-white/20', 'bg-red-900/60');
+        btnEl.classList.add('border-amber-400', 'bg-red-900/90');
+      }
+    }
+
     (function () {
       // =========================================================================
-      // CONFIGURAÇÃO DOS LINKS DE CHECKOUT DA CAKTO
+      // LINKS DE CHECKOUT DA CAKTO CONFIGURADOS
       // =========================================================================
       const LINK_PACOTE_BASICO_10   = "https://pay.cakto.com.br/386c9ne";
       const LINK_PACOTE_COMPLETO_27 = "https://pay.cakto.com.br/5be3hd5_1404035";
-
-      // ⬇️ COLE AQUI O LINK DO CHECKOUT DE R$ 17,00 QUANDO CRIAR A OFERTA NA CAKTO ⬇️
-      const LINK_PACOTE_COMPLETO_17 = "https://pay.cakto.com.br/5be3hd5_1404035";
+      const LINK_PACOTE_COMPLETO_17 = "https://pay.cakto.com.br/35vpa66";
       // =========================================================================
 
       // 1. Repasse automático de UTMs e parâmetros de rastreamento
@@ -604,7 +676,6 @@
         return url.toString();
       }
 
-      // Aplica os links com UTM nos botões
       const btnClaimPrize17 = document.getElementById('btnClaimPrize17');
       const btnContinueBasic10 = document.getElementById('btnContinueBasic10');
 
@@ -648,7 +719,6 @@
       const canvas = document.getElementById('wheelCanvas');
       const ctx = canvas.getContext('2d');
 
-      // Fatias da roleta (o índice 0 é o prêmio vencedor)
       const segments = [
         { label: 'COMPLETO R$ 17', color: '#F59E0B', textColor: '#450A0A' },
         { label: '5% DE DESCONTO', color: '#B91C1C', textColor: '#FFFFFF' },
@@ -675,7 +745,6 @@
           const startAngle = rotationAngle + i * sliceAngle;
           const endAngle = startAngle + sliceAngle;
 
-          // Fatia
           ctx.beginPath();
           ctx.moveTo(cx, cy);
           ctx.arc(cx, cy, radius, startAngle, endAngle);
@@ -686,7 +755,6 @@
           ctx.strokeStyle = '#FFFDF7';
           ctx.stroke();
 
-          // Texto da fatia
           ctx.save();
           ctx.translate(cx, cy);
           ctx.rotate(startAngle + sliceAngle / 2);
@@ -729,20 +797,18 @@
         btnSpinWheel.textContent = 'GIRANDO A ROLETA... 🍀';
         btnSpinWheel.classList.remove('pulse-cta');
 
-        // Calcula o ângulo exato para o ponteiro superior (-90° / 270°) parar no centro da fatia 0
         const targetSliceCenter = 0.5 * sliceAngle;
         const rawTarget = -Math.PI / 2 - targetSliceCenter;
         const normalizedTarget = ((rawTarget % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI);
-        const totalSpins = 6 * 2 * Math.PI; // 6 voltas completas
+        const totalSpins = 6 * 2 * Math.PI;
         const finalRotation = totalSpins + normalizedTarget;
 
-        const duration = 3800; // 3.8 segundos
+        const duration = 3800;
         const startTime = performance.now();
 
         function animate(now) {
           const elapsed = now - startTime;
           const progress = Math.min(elapsed / duration, 1);
-          // Desaceleração suave (easeOutQuart)
           const easeOut = 1 - Math.pow(1 - progress, 4);
 
           currentRotation = finalRotation * easeOut;
