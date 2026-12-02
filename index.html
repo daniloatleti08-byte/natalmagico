@@ -3,42 +3,42 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Kit Natal Mágico™ — +200 Moldes de Figurinhas de Natal no Canva</title>
-  <meta name="description" content="Você só coloca a foto e pronto: +200 moldes editáveis no Canva gratuito para transformar família e amigos em personagens de Natal. Acesso imediato." />
-  <meta property="og:title" content="Kit Natal Mágico™ — Figurinhas de Natal com o Rosto de Quem Você Quiser" />
-  <meta property="og:description" content="+200 moldes de Papai Noel, duendes, renas e bonecos de neve para editar no Canva e imprimir em minutos." />
+  <title>Pack Natal em Família™ — +100 Moldes de Figurinhas de Natal no Canva</title>
+  <meta name="description" content="Encaixe a foto e pronto: +100 moldes editáveis no Canva gratuito para transformar filhos, familiares e amigos em personagens divertidos de Natal." />
+  <meta property="og:title" content="Pack Natal em Família™ — Figurinhas de Natal com o Rosto da Sua Família" />
+  <meta property="og:description" content="+100 moldes de Papai Noel, duendes, renas e bonecos de neve para editar no celular pelo Canva e imprimir em minutos." />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            display: ['Fredoka', 'sans-serif'],
-            sans: ['Inter', 'sans-serif'],
+            display: ['"Baloo 2"', 'cursive', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
           },
           colors: {
             brand: {
-              red: '#D62828',
-              deep: '#9B1B1B',
-              blush: '#FFF5F5',
-              cream: '#FFFDF9',
-              ink: '#18181B',
-              cta: '#16A34A',
-              ctaStrong: '#15803D',
+              red: '#C81D25',
+              deep: '#8C1117',
+              blush: '#FFF4F4',
+              cream: '#FDFBF7',
+              ink: '#14181F',
+              cta: '#15803D',
+              ctaHover: '#166534',
               goldBg: '#FFFBEB',
-              goldBorder: '#F59E0B',
-              star: '#FACC15',
+              goldBorder: '#D97706',
+              star: '#F59E0B',
             }
           },
           boxShadow: {
-            card: '0 8px 24px -6px rgba(24, 24, 27, 0.08)',
-            plan: '0 20px 45px -12px rgba(24, 24, 27, 0.18)',
-            cta: '0 12px 28px -6px rgba(22, 163, 74, 0.45)',
+            card: '0 10px 26px -8px rgba(20, 24, 31, 0.08)',
+            plan: '0 22px 48px -14px rgba(20, 24, 31, 0.20)',
+            cta: '0 14px 30px -6px rgba(21, 128, 61, 0.48)',
           }
         }
       }
@@ -46,18 +46,31 @@
   </script>
   <style>
     body {
-      font-family: 'Inter', sans-serif;
-      background-color: #FFFDF9;
-      color: #18181B;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FDFBF7;
+      color: #14181F;
     }
     .bg-gradient-red {
-      background: linear-gradient(135deg, #D62828 0%, #A61C1C 100%);
+      background: linear-gradient(135deg, #C81D25 0%, #961218 100%);
     }
     .bg-gradient-hero {
-      background: radial-gradient(circle at top, #FFE8E8 0%, #FFF7ED 52%, #FFFDF9 100%);
+      background: radial-gradient(circle at top, #FFE5E5 0%, #FFF6EB 55%, #FDFBF7 100%);
     }
     .bg-gradient-ink {
-      background: linear-gradient(180deg, #1F242D 0%, #14171D 100%);
+      background: linear-gradient(180deg, #1B2029 0%, #11141A 100%);
+    }
+    .btn-3d {
+      background: linear-gradient(180deg, #22C55E 0%, #15803D 100%);
+      border-bottom: 4px solid #0F5132;
+      transition: transform 0.15s ease, filter 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn-3d:hover {
+      filter: brightness(1.05);
+      transform: translateY(-1px);
+    }
+    .btn-3d:active {
+      transform: translateY(2px);
+      border-bottom-width: 2px;
     }
     .no-scrollbar::-webkit-scrollbar {
       display: none;
@@ -66,57 +79,57 @@
       -ms-overflow-style: none;
       scrollbar-width: none;
     }
-    @keyframes ctaPulse {
+    @keyframes ctaBounceSoft {
       0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.025); }
+      50% { transform: scale(1.02); }
     }
     .animate-cta-pulse {
-      animation: ctaPulse 2.2s ease-in-out infinite;
+      animation: ctaBounceSoft 2.4s ease-in-out infinite;
     }
-    @keyframes floatSoft {
+    @keyframes floatSlow {
       0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-10px); }
+      50% { transform: translateY(-9px); }
     }
     .animate-float-soft {
-      animation: floatSoft 4.5s ease-in-out infinite;
+      animation: floatSlow 4.8s ease-in-out infinite;
     }
   </style>
 </head>
 <body class="overflow-x-hidden antialiased selection:bg-brand-red selection:text-white">
 
-  <!-- BARRA SUPERIOR FIXA DE URGÊNCIA -->
+  <!-- BARRA SUPERIOR FIXA -->
   <div class="sticky top-0 z-50 bg-gradient-red text-white shadow-card">
-    <div class="flex h-12 items-center justify-center gap-2 whitespace-nowrap px-3 text-xs font-bold uppercase tracking-wide sm:gap-3 sm:text-sm">
-      <span aria-hidden="true">🔥</span>
-      <span>Últimos minutos com até 66% OFF</span>
-      <span id="top-timer" class="rounded-full bg-white px-2.5 py-0.5 font-display tabular-nums text-brand-red shadow-sm">25:00</span>
+    <div class="flex h-12 items-center justify-center gap-2 whitespace-nowrap px-3 text-xs font-extrabold uppercase tracking-wider sm:gap-3 sm:text-sm">
       <span aria-hidden="true">🎄</span>
+      <span>Oferta relâmpago com 66% OFF expira em</span>
+      <span id="top-timer" class="rounded-lg bg-white px-2.5 py-0.5 font-display text-sm font-extrabold tabular-nums text-brand-red shadow-sm sm:text-base">25:00</span>
+      <span aria-hidden="true">✨</span>
     </div>
   </div>
 
   <!-- HERO SECTION -->
   <header class="relative bg-gradient-hero pb-20 pt-10 md:pt-14">
-    <span aria-hidden="true" class="pointer-events-none absolute left-[6%] top-10 hidden animate-float-soft text-5xl opacity-35 md:block">🎄</span>
-    <span aria-hidden="true" class="pointer-events-none absolute right-[8%] top-56 hidden animate-float-soft text-5xl opacity-35 md:block">🎅</span>
+    <span aria-hidden="true" class="pointer-events-none absolute left-[6%] top-10 hidden animate-float-soft text-5xl opacity-30 md:block">🎄</span>
+    <span aria-hidden="true" class="pointer-events-none absolute right-[8%] top-56 hidden animate-float-soft text-5xl opacity-30 md:block">🎅</span>
     <span aria-hidden="true" class="pointer-events-none absolute bottom-40 left-[9%] hidden animate-float-soft text-4xl opacity-25 md:block">⛄</span>
-    <span aria-hidden="true" class="pointer-events-none absolute right-[12%] top-[30rem] hidden animate-float-soft text-4xl opacity-25 md:block">❄️</span>
+    <span aria-hidden="true" class="pointer-events-none absolute right-[12%] top-[30rem] hidden animate-float-soft text-4xl opacity-25 md:block">🎁</span>
 
     <div class="relative mx-auto w-full max-w-5xl px-5 text-center">
-      <!-- Prova Social / Selo -->
-      <div class="inline-flex items-center gap-2.5 rounded-full border border-red-100 bg-white px-4 py-2 shadow-card">
-        <span class="flex text-brand-star" aria-label="5 estrelas">
+      <!-- Selo de Prova Social -->
+      <div class="inline-flex items-center gap-2.5 rounded-xl border border-red-200/80 bg-white px-4 py-2 shadow-card">
+        <span class="flex text-brand-star" aria-label="Avaliação 5 estrelas">
           <svg class="size-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
           <svg class="size-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
           <svg class="size-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
           <svg class="size-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
           <svg class="size-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
         </span>
-        <span class="text-xs font-bold text-zinc-800 sm:text-sm">+200 moldes editáveis no Canva gratuito</span>
+        <span class="text-xs font-bold text-zinc-800 sm:text-sm">+100 moldes prontos para editar no Canva grátis</span>
       </div>
 
       <!-- Headline Principal -->
-      <h1 class="mx-auto mt-6 max-w-4xl font-display text-4xl font-bold leading-[1.1] tracking-tight text-zinc-900 md:text-6xl">
-        Você Só Coloca a <span class="text-brand-red">FOTO</span> e Pronto: <span class="text-brand-red">+200 Moldes</span> Para Criar Bonequinhos de Natal! 🎄
+      <h1 class="mx-auto mt-6 max-w-4xl font-display text-4xl font-extrabold leading-[1.08] tracking-tight text-zinc-900 md:text-6xl">
+        Encaixou a <span class="text-brand-red">FOTO</span>, Tá Pronto: <span class="text-brand-red">+100 Moldes</span> para Transformar Sua Família em Bonequinhos de Natal! 🎅
       </h1>
 
       <!-- Carrossel Visual 4:5 -->
@@ -124,146 +137,146 @@
         <div class="mx-auto w-full max-w-[420px]">
           <div class="relative overflow-hidden rounded-3xl border-4 border-white bg-white shadow-plan">
             <div id="hero-carousel" class="no-scrollbar flex snap-x snap-mandatory overflow-x-auto scroll-smooth">
-              <img src="/assets/natal-hero.jpg" alt="Figurinhas de Natal com rostos de família" width="896" height="1120" loading="eager" class="aspect-[4/5] w-full shrink-0 snap-center object-cover" draggable="false" />
-              <img src="/assets/natal-antes-depois.jpg" alt="Antes e depois: foto da família virando personagens de Natal" width="896" height="1120" loading="lazy" class="aspect-[4/5] w-full shrink-0 snap-center object-cover" draggable="false" />
-              <img src="/assets/natal-modelos.jpg" alt="Moldes de personagens de Natal para colocar o rosto" width="896" height="1120" loading="lazy" class="aspect-[4/5] w-full shrink-0 snap-center object-cover" draggable="false" />
-              <img src="/assets/natal-exemplo1.jpg" alt="Parede decorada com figurinhas de Natal personalizadas" width="896" height="1120" loading="lazy" class="aspect-[4/5] w-full shrink-0 snap-center object-cover" draggable="false" />
-              <img src="/assets/natal-exemplo2.jpg" alt="Figurinhas de Natal impressas e recortadas" width="896" height="1120" loading="lazy" class="aspect-[4/5] w-full shrink-0 snap-center object-cover" draggable="false" />
-              <img src="/assets/natal-exemplo3.jpg" alt="Porta de vidro decorada com personagens de Natal" width="896" height="1120" loading="lazy" class="aspect-[4/5] w-full shrink-0 snap-center object-cover" draggable="false" />
+              <img src="./assets/natal-hero.jpg" alt="Figurinhas de Natal personalizadas com rostos reais" width="896" height="1120" loading="eager" class="aspect-[4/5] w-full shrink-0 snap-center object-cover" draggable="false" />
+              <img src="./assets/natal-antes-depois.jpg" alt="Antes e depois da foto virando personagem natalino" width="896" height="1120" loading="lazy" class="aspect-[4/5] w-full shrink-0 snap-center object-cover" draggable="false" />
+              <img src="./assets/natal-modelos.jpg" alt="Modelos de personagens de Natal editáveis no Canva" width="896" height="1120" loading="lazy" class="aspect-[4/5] w-full shrink-0 snap-center object-cover" draggable="false" />
+              <img src="./assets/natal-exemplo1.jpg" alt="Decoração natalina na parede com figurinhas da família" width="896" height="1120" loading="lazy" class="aspect-[4/5] w-full shrink-0 snap-center object-cover" draggable="false" />
+              <img src="./assets/natal-exemplo2.jpg" alt="Bonequinhos de Natal impressos e recortados" width="896" height="1120" loading="lazy" class="aspect-[4/5] w-full shrink-0 snap-center object-cover" draggable="false" />
+              <img src="./assets/natal-exemplo3.jpg" alt="Porta de vidro enfeitada com personagens personalizados" width="896" height="1120" loading="lazy" class="aspect-[4/5] w-full shrink-0 snap-center object-cover" draggable="false" />
             </div>
 
-            <!-- Controles Laterais Desktop/Mobile -->
-            <button type="button" id="carousel-prev" aria-label="Imagem anterior" class="absolute left-3 top-1/2 grid size-9 -translate-y-1/2 place-items-center rounded-full bg-white/90 text-zinc-900 shadow-md transition hover:bg-white">
+            <!-- Setas de Navegação -->
+            <button type="button" id="carousel-prev" aria-label="Foto anterior" class="absolute left-3 top-1/2 grid size-9 -translate-y-1/2 place-items-center rounded-xl bg-white/95 text-zinc-900 shadow-md transition hover:bg-white">
               <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
             </button>
-            <button type="button" id="carousel-next" aria-label="Próxima imagem" class="absolute right-3 top-1/2 grid size-9 -translate-y-1/2 place-items-center rounded-full bg-white/90 text-zinc-900 shadow-md transition hover:bg-white">
+            <button type="button" id="carousel-next" aria-label="Próxima foto" class="absolute right-3 top-1/2 grid size-9 -translate-y-1/2 place-items-center rounded-xl bg-white/95 text-zinc-900 shadow-md transition hover:bg-white">
               <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
             </button>
 
-            <!-- Indicadores (Dots) -->
+            <!-- Indicadores -->
             <div id="carousel-dots" class="absolute inset-x-0 bottom-3 flex justify-center gap-1.5">
-              <button type="button" data-slide="0" aria-label="Ver imagem 1" class="h-2 w-6 rounded-full bg-white shadow transition-all"></button>
-              <button type="button" data-slide="1" aria-label="Ver imagem 2" class="h-2 w-2 rounded-full bg-white/70 shadow transition-all"></button>
-              <button type="button" data-slide="2" aria-label="Ver imagem 3" class="h-2 w-2 rounded-full bg-white/70 shadow transition-all"></button>
-              <button type="button" data-slide="3" aria-label="Ver imagem 4" class="h-2 w-2 rounded-full bg-white/70 shadow transition-all"></button>
-              <button type="button" data-slide="4" aria-label="Ver imagem 5" class="h-2 w-2 rounded-full bg-white/70 shadow transition-all"></button>
-              <button type="button" data-slide="5" aria-label="Ver imagem 6" class="h-2 w-2 rounded-full bg-white/70 shadow transition-all"></button>
+              <button type="button" data-slide="0" aria-label="Slide 1" class="h-2 w-6 rounded-md bg-white shadow transition-all"></button>
+              <button type="button" data-slide="1" aria-label="Slide 2" class="h-2 w-2 rounded-md bg-white/70 shadow transition-all"></button>
+              <button type="button" data-slide="2" aria-label="Slide 3" class="h-2 w-2 rounded-md bg-white/70 shadow transition-all"></button>
+              <button type="button" data-slide="3" aria-label="Slide 4" class="h-2 w-2 rounded-md bg-white/70 shadow transition-all"></button>
+              <button type="button" data-slide="4" aria-label="Slide 5" class="h-2 w-2 rounded-md bg-white/70 shadow transition-all"></button>
+              <button type="button" data-slide="5" aria-label="Slide 6" class="h-2 w-2 rounded-md bg-white/70 shadow transition-all"></button>
             </div>
           </div>
-          <p class="mt-3 text-center text-sm font-medium text-zinc-500">Arraste para o lado e veja como funciona.</p>
+          <p class="mt-3 text-center text-sm font-medium text-zinc-500">Deslize para o lado e veja os resultados reais.</p>
         </div>
       </div>
 
       <!-- CTA Principal Hero -->
       <div class="mt-8 flex justify-center">
-        <a href="#oferta" class="group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-full border-2 border-emerald-400/60 bg-brand-cta px-6 py-4 text-center font-display text-base font-bold uppercase tracking-wide text-white shadow-cta transition-colors hover:bg-brand-ctaStrong md:text-lg animate-cta-pulse">
-          <span>🎄 Quero acessar os 200 modelos</span>
-          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
+        <a href="#oferta" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-2xl px-7 py-4 text-center font-display text-lg font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse md:text-xl">
+          <span>🎄 Liberar meus 100 moldes agora</span>
+          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
       </div>
 
       <p class="mx-auto mt-8 max-w-2xl text-base leading-relaxed text-zinc-600 md:text-lg">
-        Coloque o rosto dos filhos, marido, amigos, familiares ou até dos colegas de trabalho em Papais Noéis, duendes, renas, bonecos de neve e muito mais!
+        Coloque o rosto das crianças, do marido, dos avós, dos amigos ou até dos colegas do trabalho em duendes, Papais Noéis, renas, bonecos de neve e muito mais!
       </p>
-      <p class="mt-3 text-base font-bold text-zinc-900 md:text-lg">
-        É só escolher o personagem, colocar o rosto, baixar e imprimir!
+      <p class="mt-3 text-base font-extrabold text-zinc-900 md:text-lg">
+        Escolheu o personagem, encaixou a foto, baixou e imprimiu. Simples assim!
       </p>
     </div>
   </header>
 
-  <!-- SEÇÃO DE IDENTIFICAÇÃO DE DORES -->
+  <!-- SEÇÃO DE IDENTIFICAÇÃO -->
   <section class="py-16 md:py-20">
     <div class="mx-auto w-full max-w-5xl px-5">
-      <h2 class="text-center font-display text-3xl font-bold leading-tight tracking-tight text-zinc-900 md:text-[2.6rem]">
-        Se você está aqui, provavelmente já percebeu que:
+      <h2 class="text-center font-display text-3xl font-extrabold leading-tight tracking-tight text-zinc-900 md:text-[2.6rem]">
+        Se você chegou até aqui, provavelmente já sentiu que:
       </h2>
 
       <ul class="mt-10 grid gap-4 md:grid-cols-2">
-        <li class="flex items-start gap-3.5 rounded-2xl border border-zinc-200/80 bg-white p-4 text-[0.95rem] leading-relaxed shadow-card">
-          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red">
+        <li class="flex items-start gap-3.5 rounded-2xl border border-zinc-200/90 bg-white p-4 text-[0.95rem] leading-relaxed shadow-card">
+          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red">
             <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
           </span>
-          <span>Todo ano, o Natal acaba sendo sempre a mesma coisa.</span>
+          <span>Todo fim de ano a festa acaba seguindo sempre o mesmo roteiro.</span>
         </li>
-        <li class="flex items-start gap-3.5 rounded-2xl border border-zinc-200/80 bg-white p-4 text-[0.95rem] leading-relaxed shadow-card">
-          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red">
+        <li class="flex items-start gap-3.5 rounded-2xl border border-zinc-200/90 bg-white p-4 text-[0.95rem] leading-relaxed shadow-card">
+          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red">
             <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
           </span>
-          <span>Você quer fazer algo diferente, mas não tem ideias criativas.</span>
+          <span>Você quer preparar uma surpresa criativa, mas falta inspiração na hora.</span>
         </li>
-        <li class="flex items-start gap-3.5 rounded-2xl border border-zinc-200/80 bg-white p-4 text-[0.95rem] leading-relaxed shadow-card">
-          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red">
+        <li class="flex items-start gap-3.5 rounded-2xl border border-zinc-200/90 bg-white p-4 text-[0.95rem] leading-relaxed shadow-card">
+          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red">
             <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
           </span>
-          <span>As crianças adoram Natal, mas nem sempre encontram algo divertido para fazer.</span>
+          <span>As crianças ficam ansiosas pelo Natal, mas logo enjoam das brincadeiras comuns.</span>
         </li>
-        <li class="flex items-start gap-3.5 rounded-2xl border border-zinc-200/80 bg-white p-4 text-[0.95rem] leading-relaxed shadow-card">
-          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red">
+        <li class="flex items-start gap-3.5 rounded-2xl border border-zinc-200/90 bg-white p-4 text-[0.95rem] leading-relaxed shadow-card">
+          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red">
             <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
           </span>
-          <span>Você gostaria de surpreender sua família ou seus amigos com algo personalizado.</span>
+          <span>Você adoraria arrancar gargalhadas da família com algo feito sob medida.</span>
         </li>
-        <li class="flex items-start gap-3.5 rounded-2xl border border-zinc-200/80 bg-white p-4 text-[0.95rem] leading-relaxed shadow-card">
-          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red">
+        <li class="flex items-start gap-3.5 rounded-2xl border border-zinc-200/90 bg-white p-4 text-[0.95rem] leading-relaxed shadow-card">
+          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red">
             <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
           </span>
-          <span>As decorações prontas são sempre iguais e não têm a cara de ninguém.</span>
+          <span>Os enfeites vendidos em loja são genéricos e não têm nenhuma ligação com a família.</span>
         </li>
-        <li class="flex items-start gap-3.5 rounded-2xl border border-zinc-200/80 bg-white p-4 text-[0.95rem] leading-relaxed shadow-card">
-          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red">
+        <li class="flex items-start gap-3.5 rounded-2xl border border-zinc-200/90 bg-white p-4 text-[0.95rem] leading-relaxed shadow-card">
+          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red">
             <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
           </span>
-          <span>E quando encontra alguma ideia legal na internet, parece difícil, cara ou trabalhosa.</span>
+          <span>E as ideias bonitas da internet costumam dar muito trabalho ou custar caro.</span>
         </li>
       </ul>
 
       <div class="mt-10 grid gap-6 md:grid-cols-2">
         <div class="rounded-3xl border border-red-100 bg-gradient-to-b from-white to-brand-blush p-7 shadow-card">
-          <h3 class="font-display text-2xl font-bold text-zinc-900">E o pior de tudo...</h3>
-          <p class="mt-3 leading-relaxed text-zinc-700">Você até queria preparar algo lindo, criativo, engraçado e cheio de surpresas...</p>
-          <p class="mt-4 font-bold text-zinc-900">Mas:</p>
+          <h3 class="font-display text-2xl font-extrabold text-zinc-900">E o maior desafio é que...</h3>
+          <p class="mt-3 leading-relaxed text-zinc-700">Vontade de montar algo divertido, criativo e cheio de personalidade não falta...</p>
+          <p class="mt-4 font-bold text-zinc-900">O problema é que você:</p>
           <ul class="mt-3 space-y-3">
-            <li class="flex items-start gap-3 rounded-xl border border-zinc-200/70 bg-white p-3.5 text-[0.95rem] shadow-sm">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red">
+            <li class="flex items-start gap-3 rounded-xl border border-zinc-200/80 bg-white p-3.5 text-[0.95rem] shadow-sm">
+              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red">
                 <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
               </span>
-              <span>Não sabe criar essas figurinhas do zero.</span>
+              <span>Não sabe desenhar ou montar figurinhas do zero.</span>
             </li>
-            <li class="flex items-start gap-3 rounded-xl border border-zinc-200/70 bg-white p-3.5 text-[0.95rem] shadow-sm">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red">
+            <li class="flex items-start gap-3 rounded-xl border border-zinc-200/80 bg-white p-3.5 text-[0.95rem] shadow-sm">
+              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red">
                 <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
               </span>
-              <span>Não tem habilidade com programas de edição.</span>
+              <span>Não domina ferramentas complexas de design.</span>
             </li>
-            <li class="flex items-start gap-3 rounded-xl border border-zinc-200/70 bg-white p-3.5 text-[0.95rem] shadow-sm">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red">
+            <li class="flex items-start gap-3 rounded-xl border border-zinc-200/80 bg-white p-3.5 text-[0.95rem] shadow-sm">
+              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red">
                 <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
               </span>
-              <span>Não quer perder horas procurando imagens.</span>
+              <span>Não quer gastar horas recortando fundo de foto.</span>
             </li>
-            <li class="flex items-start gap-3 rounded-xl border border-zinc-200/70 bg-white p-3.5 text-[0.95rem] shadow-sm">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red">
+            <li class="flex items-start gap-3 rounded-xl border border-zinc-200/80 bg-white p-3.5 text-[0.95rem] shadow-sm">
+              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red">
                 <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
               </span>
-              <span>E não tem tempo para preparar algo complicado.</span>
+              <span>Tem a rotina corrida e precisa de algo rápido de fazer.</span>
             </li>
           </ul>
         </div>
 
         <div class="flex flex-col justify-center rounded-3xl border border-red-100 bg-gradient-to-b from-white to-brand-blush p-7 shadow-card">
-          <h3 class="font-display text-2xl font-bold text-zinc-900">E ainda tem aquela preocupação...</h3>
-          <p class="mt-4 font-display text-2xl font-bold text-brand-red">O orçamento está apertado.</p>
+          <h3 class="font-display text-2xl font-extrabold text-zinc-900">Sem falar no bolso...</h3>
+          <p class="mt-4 font-display text-2xl font-extrabold text-brand-red">Encomendar personalizados sai caro.</p>
           <p class="mt-3 text-base leading-relaxed text-zinc-700">
-            Você queria surpreender todo mundo neste Natal, mas não quer gastar uma fortuna em lojas de decoração ou encomendar lembrancinhas personalizadas caras.
+            Você quer fazer uma noite especial para todo mundo lembrar, mas não faz sentido gastar centenas de reais em lembrancinhas e painéis prontos.
           </p>
-          <div class="mt-6 rounded-2xl border border-red-200/70 bg-white p-4 text-sm font-medium text-zinc-700">
-            💡 Imprimindo em casa (ou na papelaria do bairro) por centavos a folha, você cria dezenas de enfeites e lembranças únicas com a cara da família.
+          <div class="mt-6 rounded-2xl border border-red-200/80 bg-white p-4 text-sm font-semibold text-zinc-700">
+            💡 Imprimindo em casa ou na gráfica rápida por poucos centavos a folha, você cria dezenas de enfeites exclusivos com o rosto de cada convidado.
           </div>
         </div>
       </div>
 
-      <div class="mt-10 rounded-2xl bg-gradient-ink px-6 py-7 text-center font-display text-xl font-bold text-white shadow-plan md:text-2xl">
-        Só que existe uma maneira <span class="text-amber-400">MUITO mais fácil</span> de deixar tudo personalizado!
+      <div class="mt-10 rounded-2xl bg-gradient-ink px-6 py-7 text-center font-display text-xl font-extrabold text-white shadow-plan md:text-2xl">
+        A boa notícia é que agora existe um jeito <span class="text-amber-400">RÁPIDO e BARATO</span> de personalizar tudo!
       </div>
     </div>
   </section>
@@ -271,13 +284,13 @@
   <!-- FAIXA VERMELHA DE QUEBRA -->
   <section class="bg-gradient-red py-14 text-white">
     <div class="mx-auto w-full max-w-5xl px-5">
-      <h2 class="text-center font-display text-3xl font-bold leading-tight tracking-tight md:text-4xl">
-        Aqui está o SEGREDO para transformar QUALQUER PESSOA em um personagem de NATAL!
+      <h2 class="text-center font-display text-3xl font-extrabold leading-tight tracking-tight md:text-4xl">
+        Descubra o ATALHO para transformar QUALQUER PESSOA em um personagem de NATAL em 2 minutos!
       </h2>
       <div class="mt-8 flex justify-center">
-        <a href="#oferta" class="group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-full border-2 border-emerald-400/60 bg-brand-cta px-6 py-4 text-center font-display text-base font-bold uppercase tracking-wide text-white shadow-cta transition-colors hover:bg-brand-ctaStrong md:text-lg animate-cta-pulse">
-          <span>🎄 Quero meu Kit Natal Mágico</span>
-          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
+        <a href="#oferta" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-2xl px-7 py-4 text-center font-display text-lg font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse md:text-xl">
+          <span>🎄 Quero o Pack Natal em Família</span>
+          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
       </div>
     </div>
@@ -286,165 +299,165 @@
   <!-- REVELAÇÃO DO PRODUTO + CONTRASTE -->
   <section class="bg-white py-20">
     <div class="mx-auto w-full max-w-3xl px-5">
-      <h2 class="text-center font-display text-3xl font-bold leading-tight tracking-tight text-zinc-900 md:text-[2.6rem]">
-        O QUE É O <span class="text-brand-red">KIT NATAL MÁGICO™?</span>
+      <h2 class="text-center font-display text-3xl font-extrabold leading-tight tracking-tight text-zinc-900 md:text-[2.6rem]">
+        CONHEÇA O <span class="text-brand-red">PACK NATAL EM FAMÍLIA™</span>
       </h2>
 
       <div class="mt-8 space-y-4 text-center text-base leading-relaxed text-zinc-700 md:text-lg">
-        <p>Um <strong>PACK COMPLETO com +200 modelos de personagens de Natal EDITÁVEIS NO CANVA GRATUITO</strong>, pensado para mães, famílias, professores e pessoas que querem criar figurinhas personalizadas, divertidas e inesquecíveis, sem precisar saber nada de edição.</p>
-        <p>Imagine colocar o rosto do seu filho em um duendinho, do seu marido em um Papai Noel, da sua mãe em uma Mamãe Noel ou até do seu chefe em um boneco de neve engraçado!</p>
-        <p>Você escolhe quem quiser, coloca a foto no personagem, personaliza e imprime.</p>
-        <p class="font-bold text-brand-red">E o melhor: você mesma consegue fazer tudo pelo celular no Canva gratuito, de um jeito simples e rápido!</p>
+        <p>Uma <strong>COLEÇÃO COMPLETA com +100 moldes de personagens de Natal EDITÁVEIS NO CANVA GRATUITO</strong>, criada para mães, famílias, professores e anfitriões que desejam montar figurinhas divertidas e memoráveis sem experiência com edição.</p>
+        <p>Pense na cena: seu filho vestido de duende, seu marido de Papai Noel, sua mãe de Mamãe Noel ou aquele amigo sério transformado em um boneco de neve simpático!</p>
+        <p>Você escolhe o molde, encaixa a foto no espaço indicado, salva e imprime.</p>
+        <p class="font-extrabold text-brand-red">Tudo direto pelo celular no Canva gratuito, em poucos toques!</p>
       </div>
 
-      <img src="/assets/natal-antes-depois.jpg" alt="Antes e depois da foto virando personagem de Natal" width="1200" height="800" loading="lazy" class="mt-10 w-full rounded-3xl border border-zinc-100 shadow-plan" />
+      <img src="./assets/natal-antes-depois.jpg" alt="Exemplo de foto real transformada em figurinha de Natal" width="1200" height="800" loading="lazy" class="mt-10 w-full rounded-3xl border border-zinc-100 shadow-plan" />
 
       <div class="mt-14 grid gap-6 md:grid-cols-2">
-        <!-- Coluna Problemas -->
+        <!-- Coluna Elimina -->
         <div class="rounded-3xl border border-red-100 bg-brand-blush p-7">
-          <h3 class="font-display text-xl font-bold text-zinc-900">Ele foi feito para você acabar com esses problemas:</h3>
+          <h3 class="font-display text-xl font-extrabold text-zinc-900">Criado para eliminar de vez:</h3>
           <ul class="mt-5 space-y-2.5">
             <li class="flex items-start gap-3 rounded-xl border border-red-100 bg-white p-3 text-[0.95rem]">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
-              <span>Natal sempre igual.</span>
+              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
+              <span>Ceias sem novidades.</span>
             </li>
             <li class="flex items-start gap-3 rounded-xl border border-red-100 bg-white p-3 text-[0.95rem]">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
-              <span>Falta de criatividade.</span>
+              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
+              <span>Bloqueio na hora de inventar algo diferente.</span>
             </li>
             <li class="flex items-start gap-3 rounded-xl border border-red-100 bg-white p-3 text-[0.95rem]">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
-              <span>Decorações sem personalidade.</span>
+              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
+              <span>Enfeites impessoais de loja.</span>
             </li>
             <li class="flex items-start gap-3 rounded-xl border border-red-100 bg-white p-3 text-[0.95rem]">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
-              <span>Crianças sem atividades diferentes.</span>
+              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
+              <span>Crianças entediadas esperando a ceia.</span>
             </li>
             <li class="flex items-start gap-3 rounded-xl border border-red-100 bg-white p-3 text-[0.95rem]">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
-              <span>Falta de tempo.</span>
+              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
+              <span>Horas perdidas tentando editar imagens.</span>
             </li>
             <li class="flex items-start gap-3 rounded-xl border border-red-100 bg-white p-3 text-[0.95rem]">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
-              <span>Dificuldade com edição.</span>
+              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
+              <span>Dificuldade com aplicativos complicados.</span>
             </li>
             <li class="flex items-start gap-3 rounded-xl border border-red-100 bg-white p-3 text-[0.95rem]">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
-              <span>Lembrancinhas caras.</span>
+              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
+              <span>Gastos altos com papelaria personalizada.</span>
             </li>
             <li class="flex items-start gap-3 rounded-xl border border-red-100 bg-white p-3 text-[0.95rem]">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-red-100 text-brand-red"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
-              <span>Falta de ideias para surpreender.</span>
+              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-100 text-brand-red"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
+              <span>Falta de ideias para o amigo secreto.</span>
             </li>
           </ul>
         </div>
 
-        <!-- Coluna Transformação -->
+        <!-- Coluna Entrega -->
         <div class="rounded-3xl bg-gradient-ink p-7 text-white shadow-plan">
-          <h3 class="font-display text-xl font-bold">E transformar o seu Natal em um momento cheio de:</h3>
+          <h3 class="font-display text-xl font-extrabold">E encher a sua noite de Natal de:</h3>
           <ul class="mt-5 space-y-3">
-            <li class="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3"><span class="text-xl">🎄</span><span class="font-medium">Risadas</span></li>
-            <li class="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3"><span class="text-xl">🎅</span><span class="font-medium">Surpresas divertidas</span></li>
-            <li class="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3"><span class="text-xl">🧑‍🎄</span><span class="font-medium">Criatividade</span></li>
-            <li class="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3"><span class="text-xl">🧡</span><span class="font-medium">Momentos especiais com os filhos</span></li>
-            <li class="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3"><span class="text-xl">⛄</span><span class="font-medium">Lembranças personalizadas</span></li>
-            <li class="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3"><span class="text-xl">📸</span><span class="font-medium">Fotos inesquecíveis</span></li>
-            <li class="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3"><span class="text-xl">🍬</span><span class="font-medium">Diversão com amigos e familiares</span></li>
-            <li class="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3"><span class="text-xl">✨</span><span class="font-medium">Recordações que todo mundo guarda!</span></li>
+            <li class="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3"><span class="text-xl">😂</span><span class="font-semibold">Boas gargalhadas em família</span></li>
+            <li class="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3"><span class="text-xl">🎅</span><span class="font-semibold">Surpresas criativas na decoração</span></li>
+            <li class="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3"><span class="text-xl">🎨</span><span class="font-semibold">Personalização feita por você</span></li>
+            <li class="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3"><span class="text-xl">🧡</span><span class="font-semibold">Conexão e diversão com os filhos</span></li>
+            <li class="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3"><span class="text-xl">🎁</span><span class="font-semibold">Lembrancinhas com a cara de cada um</span></li>
+            <li class="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3"><span class="text-xl">📸</span><span class="font-semibold">Fotos divertidas que rendem histórias</span></li>
+            <li class="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3"><span class="text-xl">⛄</span><span class="font-semibold">Clima leve entre amigos e parentes</span></li>
+            <li class="flex items-center gap-3 rounded-xl bg-white/10 px-4 py-3"><span class="text-xl">✨</span><span class="font-semibold">Memórias afetivas que ficam guardadas!</span></li>
           </ul>
         </div>
       </div>
 
       <div class="mt-10 flex justify-center">
-        <a href="#oferta" class="group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-full border-2 border-emerald-400/60 bg-brand-cta px-6 py-4 text-center font-display text-base font-bold uppercase tracking-wide text-white shadow-cta transition-colors hover:bg-brand-ctaStrong md:text-lg animate-cta-pulse">
-          <span>🎄 Quero meu Kit Natal Mágico</span>
-          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
+        <a href="#oferta" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-2xl px-7 py-4 text-center font-display text-lg font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse md:text-xl">
+          <span>🎄 Quero o Pack Natal em Família</span>
+          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- O QUE TEM DENTRO DO KIT -->
+  <!-- O QUE TEM DENTRO DO PACK -->
   <section class="bg-gradient-ink py-20 text-white">
     <div class="mx-auto w-full max-w-3xl px-5">
-      <h2 class="text-center font-display text-3xl font-bold leading-tight tracking-tight md:text-[2.6rem]">
-        O que você terá acesso dentro do Kit?
+      <h2 class="text-center font-display text-3xl font-extrabold leading-tight tracking-tight md:text-[2.6rem]">
+        Tudo o que você recebe ao entrar hoje:
       </h2>
 
       <div class="mt-12 space-y-8">
         <!-- Card 1 -->
         <article class="rounded-3xl bg-white p-7 text-zinc-900 shadow-plan md:p-9">
-          <h3 class="font-display text-2xl font-bold">🎅 +200 Modelos Editáveis de Natal</h3>
-          <p class="mt-3 leading-relaxed text-zinc-700">Uma coleção completa com mais de 200 modelos de personagens para você personalizar com o rosto de <strong>QUEM QUISER!</strong></p>
-          <p class="mt-4 font-bold text-zinc-900">Você vai encontrar personagens como:</p>
+          <h3 class="font-display text-2xl font-extrabold">🎅 +100 Moldes Editáveis de Natal</h3>
+          <p class="mt-3 leading-relaxed text-zinc-700">Uma seleção caprichada com mais de 100 personagens natalinos prontos para receber o rosto de <strong>QUEM VOCÊ ESCOLHER!</strong></p>
+          <p class="mt-4 font-bold text-zinc-900">Entre os modelos você encontra:</p>
           <ul class="mt-3 grid gap-2.5 sm:grid-cols-2">
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Duendinhos fofos e engraçados.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Papais e Mamães Noéis.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Renas de nariz brilhante.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Bonecos de neve.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Anjinhos e estrelas.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Pinheirinhos decorados.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Quebra-nozes.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Presentes e meias de Natal.</span></li>
-            <li class="flex items-start gap-2.5 sm:col-span-2"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>E muitos outros personagens temáticos exclusivos!</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Duendinhos simpáticos e engraçados.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Papais e Mamães Noéis clássicos.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Renas divertidas.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Bonecos de neve.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Anjinhos e estrelas de Natal.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Árvores de Natal animadas.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Soldadinhos quebra-nozes.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Biscoitos de gengibre e presentes.</span></li>
+            <li class="flex items-start gap-2.5 sm:col-span-2"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>E várias poses temáticas exclusivas para variar à vontade!</span></li>
           </ul>
-          <p class="mt-5 font-bold text-brand-red">Tudo em modelos prontos para editar pelo Canva gratuito!</p>
-          <img src="/assets/natal-modelos.jpg" alt="Grade de modelos do Kit Natal Mágico" width="1200" height="912" loading="lazy" class="mt-6 w-full rounded-2xl border border-zinc-200" />
+          <p class="mt-5 font-extrabold text-brand-red">100% compatível com a versão gratuita do Canva!</p>
+          <img src="./assets/natal-modelos.jpg" alt="Catálogo de moldes do Pack Natal em Família" width="1200" height="912" loading="lazy" class="mt-6 w-full rounded-2xl border border-zinc-200" />
         </article>
 
         <!-- Card 2 -->
         <article class="rounded-3xl bg-white p-7 text-zinc-900 shadow-plan md:p-9">
-          <h3 class="font-display text-2xl font-bold">🎨 Personalização pelo Canva</h3>
-          <p class="mt-3 font-bold text-brand-red">Você NÃO precisa saber editar!</p>
-          <p class="mt-2 leading-relaxed text-zinc-700">Os modelos já vêm preparados com moldura de encaixe rápido. Basta escolher seu personagem favorito, arrastar a foto desejada e ajustar o rosto.</p>
-          <p class="mt-4 font-bold text-zinc-900">Você pode transformar:</p>
+          <h3 class="font-display text-2xl font-extrabold">🎨 Encaixe Rápido pelo Canva</h3>
+          <p class="mt-3 font-extrabold text-brand-red">Zero experiência necessária!</p>
+          <p class="mt-2 leading-relaxed text-zinc-700">Cada molde já vem configurado com moldura inteligente para o rosto. É só abrir no aplicativo do Canva, arrastar a foto da galeria e ajustar o tamanho.</p>
+          <p class="mt-4 font-bold text-zinc-900">Crie figurinhas personalizadas de:</p>
           <ul class="mt-3 grid gap-2.5 sm:grid-cols-2">
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Seus filhos.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Seu marido ou esposa.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Seus pais e avós.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Seus amigos.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Seus colegas de trabalho.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Seus alunos.</span></li>
-            <li class="flex items-start gap-2.5 sm:col-span-2"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>E até aquela pessoa mais séria que nunca entra no clima das brincadeiras!</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Filhos e sobrinhos.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Marido ou esposa.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Pais, tios e avós.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Amigos da turma.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Equipe do trabalho.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Turma da escola.</span></li>
+            <li class="flex items-start gap-2.5 sm:col-span-2"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Até daquele parente sério que ninguém imagina vestido de duende!</span></li>
           </ul>
-          <p class="mt-5 font-bold text-zinc-900">A diversão começa antes mesmo de imprimir!</p>
+          <p class="mt-5 font-bold text-zinc-900">Você já começa a dar risada enquanto monta no celular!</p>
         </article>
 
         <!-- Card 3 -->
         <article class="rounded-3xl bg-white p-7 text-zinc-900 shadow-plan md:p-9">
-          <h3 class="font-display text-2xl font-bold">🖨️ Figurinhas Prontas para Imprimir</h3>
-          <p class="mt-3 leading-relaxed text-zinc-700">Depois de personalizar, é só baixar em alta qualidade e imprimir em casa ou na papelaria!</p>
-          <p class="mt-4 font-bold text-zinc-900">Você pode utilizar suas criações para:</p>
+          <h3 class="font-display text-2xl font-extrabold">🖨️ Arquivos Prontos para Impressão</h3>
+          <p class="mt-3 leading-relaxed text-zinc-700">Finalizou a montagem? Baixe em alta definição e imprima na impressora de casa ou na papelaria mais próxima!</p>
+          <p class="mt-4 font-bold text-zinc-900">Ideias onde usar seus personagens:</p>
           <ul class="mt-4 space-y-2.5">
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Decorar a ceia, a árvore e a festa de Natal.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Criar lembrancinhas e cartões de Natal personalizados.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Montar painéis de Natal na parede ou porta de vidro com a família.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Fazer surpresas divertidas para amigos e amigo secreto.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Enfeitar mesas, doces e embalagens de presentes.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Criar atividades criativas na escola.</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Personalizar espaços no escritório.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Enfeitar a árvore de Natal com os rostos da família.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Montar tags e cartões personalizados para os presentes.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Decorar a parede da sala ou porta de vidro para as fotos da ceia.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Animar a revelação do amigo secreto da família ou empresa.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Fazer toppers para doces, panetones e mesa posta.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Preparar lembrancinhas temáticas para alunos.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md bg-brand-cta text-white"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><span>Deixar a confraternização do escritório muito mais leve.</span></li>
           </ul>
-          <p class="mt-5 font-bold text-brand-red">Tudo do seu jeito, com as pessoas que você escolher!</p>
+          <p class="mt-5 font-extrabold text-brand-red">Tudo com a identidade das pessoas que você ama!</p>
         </article>
 
         <!-- Card 4 Destaque Vermelho -->
         <article class="rounded-3xl bg-gradient-red p-7 text-white shadow-plan md:p-9">
-          <h3 class="font-display text-2xl font-bold">🧡 Uma surpresa que faz todo mundo rir!</h3>
+          <h3 class="font-display text-2xl font-extrabold">🧡 O detalhe que rouba a cena na ceia!</h3>
           <div class="mt-4 space-y-2 text-lg leading-relaxed">
-            <p>Imagine a reação da sua família quando descobrir que cada pessoa virou um personagem de Natal!</p>
-            <p>O pai virou um Papai Noel...</p>
-            <p>A avó apareceu como Mamãe Noel...</p>
-            <p>As crianças viraram duendinhos...</p>
-            <p>E até aquele amigo mais sério virou um boneco de neve!</p>
+            <p>Visualize a cara de surpresa quando cada convidado chegar e se encontrar pendurado na decoração!</p>
+            <p>O avô virou Papai Noel...</p>
+            <p>A tia virou Mamãe Noel...</p>
+            <p>As crianças viraram duendes ajudantes...</p>
+            <p>E até o cunhado sério virou um boneco de neve!</p>
           </div>
-          <p class="mt-5 font-bold">É o tipo de brincadeira simples que rende risadas, fotos e histórias para contar depois!</p>
+          <p class="mt-5 font-bold">É aquela surpresa simples que vira o assunto da noite inteira!</p>
         </article>
       </div>
 
       <div class="mt-10 flex justify-center">
-        <a href="#oferta" class="group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-full border-2 border-emerald-400/60 bg-brand-cta px-6 py-4 text-center font-display text-base font-bold uppercase tracking-wide text-white shadow-cta transition-colors hover:bg-brand-ctaStrong md:text-lg animate-cta-pulse">
-          <span>🎄 Quero meu Kit Natal Mágico</span>
-          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
+        <a href="#oferta" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-2xl px-7 py-4 text-center font-display text-lg font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse md:text-xl">
+          <span>🎄 Quero o Pack Natal em Família</span>
+          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
       </div>
     </div>
@@ -453,36 +466,36 @@
   <!-- 3 PASSOS SIMPLES -->
   <section class="py-20">
     <div class="mx-auto w-full max-w-5xl px-5">
-      <h2 class="text-center font-display text-3xl font-bold leading-tight tracking-tight text-zinc-900 md:text-[2.6rem]">
-        NÃO TEM <span class="text-brand-red">SEGREDO!</span>
+      <h2 class="text-center font-display text-3xl font-extrabold leading-tight tracking-tight text-zinc-900 md:text-[2.6rem]">
+        É MAIS FÁCIL DO QUE <span class="text-brand-red">PARECE!</span>
       </h2>
-      <p class="mt-3 text-center text-lg font-semibold text-zinc-600">Tudo em 3 PASSOS SIMPLES:</p>
+      <p class="mt-3 text-center text-lg font-semibold text-zinc-600">Você monta tudo em 3 passos rápidos:</p>
 
       <div class="mt-10 grid gap-6 md:grid-cols-3">
-        <div class="rounded-3xl border border-zinc-200/80 bg-white p-7 text-center shadow-card">
-          <span class="mx-auto grid size-14 place-items-center rounded-full bg-gradient-red font-display text-2xl font-bold text-white shadow-card">1</span>
-          <h3 class="mt-5 font-display text-lg font-bold text-zinc-900">PASSO 1 — ESCOLHA</h3>
-          <p class="mt-2 text-zinc-600">Acesse o kit e escolha entre os +200 modelos de Natal.</p>
+        <div class="rounded-3xl border border-zinc-200/90 bg-white p-7 text-center shadow-card">
+          <span class="mx-auto grid size-14 place-items-center rounded-2xl bg-gradient-red font-display text-2xl font-extrabold text-white shadow-card">1</span>
+          <h3 class="mt-5 font-display text-lg font-extrabold text-zinc-900">1. ESCOLHA O MOLDE</h3>
+          <p class="mt-2 text-zinc-600">Entre na área de membros e escolha entre os +100 moldes natalinos.</p>
         </div>
-        <div class="rounded-3xl border border-zinc-200/80 bg-white p-7 text-center shadow-card">
-          <span class="mx-auto grid size-14 place-items-center rounded-full bg-gradient-red font-display text-2xl font-bold text-white shadow-card">2</span>
-          <h3 class="mt-5 font-display text-lg font-bold text-zinc-900">PASSO 2 — PERSONALIZE</h3>
-          <p class="mt-2 text-zinc-600">Abra no Canva gratuito e coloque o rosto de quem você quiser no personagem escolhido.</p>
+        <div class="rounded-3xl border border-zinc-200/90 bg-white p-7 text-center shadow-card">
+          <span class="mx-auto grid size-14 place-items-center rounded-2xl bg-gradient-red font-display text-2xl font-extrabold text-white shadow-card">2</span>
+          <h3 class="mt-5 font-display text-lg font-extrabold text-zinc-900">2. ENCAIXE A FOTO</h3>
+          <p class="mt-2 text-zinc-600">Abra no Canva gratuito e coloque a foto de quem você quiser no personagem.</p>
         </div>
-        <div class="rounded-3xl border border-zinc-200/80 bg-white p-7 text-center shadow-card">
-          <span class="mx-auto grid size-14 place-items-center rounded-full bg-gradient-red font-display text-2xl font-bold text-white shadow-card">3</span>
-          <h3 class="mt-5 font-display text-lg font-bold text-zinc-900">PASSO 3 — IMPRIMA E DIVIRTA-SE</h3>
-          <p class="mt-2 text-zinc-600">Baixe sua criação, imprima e surpreenda todo mundo!</p>
+        <div class="rounded-3xl border border-zinc-200/90 bg-white p-7 text-center shadow-card">
+          <span class="mx-auto grid size-14 place-items-center rounded-2xl bg-gradient-red font-display text-2xl font-extrabold text-white shadow-card">3</span>
+          <h3 class="mt-5 font-display text-lg font-extrabold text-zinc-900">3. BAIXE E IMPRIMA</h3>
+          <p class="mt-2 text-zinc-600">Salve o arquivo pronto, imprima e prepare a surpresa de Natal!</p>
         </div>
       </div>
 
-      <p class="mx-auto mt-10 max-w-2xl text-center text-lg text-zinc-700">Sem programas complicados. Sem precisar criar nada do zero. Sem gastar horas editando.</p>
-      <p class="mt-2 text-center text-lg font-bold text-brand-red">Você pode fazer pelo celular ou computador!</p>
+      <p class="mx-auto mt-10 max-w-2xl text-center text-lg text-zinc-700">Sem softwares pesados. Sem precisar recortar nada manualmente. Sem complicação.</p>
+      <p class="mt-2 text-center text-lg font-extrabold text-brand-red">Funciona tanto no celular quanto no computador!</p>
 
       <div class="mt-8 flex justify-center">
-        <a href="#oferta" class="group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-full border-2 border-emerald-400/60 bg-brand-cta px-6 py-4 text-center font-display text-base font-bold uppercase tracking-wide text-white shadow-cta transition-colors hover:bg-brand-ctaStrong md:text-lg animate-cta-pulse">
-          <span>🎄 Quero criar minhas figurinhas</span>
-          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
+        <a href="#oferta" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-2xl px-7 py-4 text-center font-display text-lg font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse md:text-xl">
+          <span>🎄 Quero montar minhas figurinhas</span>
+          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
       </div>
     </div>
@@ -491,147 +504,154 @@
   <!-- GALERIA DE EXEMPLOS -->
   <section class="bg-white py-20">
     <div class="mx-auto w-full max-w-5xl px-5">
-      <h2 class="text-center font-display text-3xl font-bold leading-tight tracking-tight text-zinc-900 md:text-[2.6rem]">
-        VEJA O QUE DÁ PARA CRIAR
+      <h2 class="text-center font-display text-3xl font-extrabold leading-tight tracking-tight text-zinc-900 md:text-[2.6rem]">
+        INSPIRAÇÕES DO QUE VOCÊ PODE FAZER
       </h2>
-      <p class="mt-3 text-center text-zinc-600">Exemplos reais de como as figurinhas ficam depois de personalizadas e impressas.</p>
+      <p class="mt-3 text-center text-zinc-600">Veja como os bonequinhos ficam depois de personalizados e impressos em casa.</p>
 
       <div class="no-scrollbar -mx-5 mt-10 flex snap-x snap-mandatory gap-5 overflow-x-auto px-5 md:mx-0 md:grid md:grid-cols-3 md:overflow-visible md:px-0">
-        <img src="/assets/natal-exemplo1.jpg" alt="Decoração de parede com personagens de Natal personalizados" width="800" height="1008" loading="lazy" class="aspect-[4/5] w-[78%] shrink-0 snap-center rounded-3xl object-cover shadow-plan md:w-full" />
-        <img src="/assets/natal-exemplo2.jpg" alt="Personagens de Natal personalizados impressos e recortados" width="800" height="1008" loading="lazy" class="aspect-[4/5] w-[78%] shrink-0 snap-center rounded-3xl object-cover shadow-plan md:w-full" />
-        <img src="/assets/natal-exemplo3.jpg" alt="Personagens de Natal colados em porta de vidro" width="800" height="1008" loading="lazy" class="aspect-[4/5] w-[78%] shrink-0 snap-center rounded-3xl object-cover shadow-plan md:w-full" />
+        <img src="./assets/natal-exemplo1.jpg" alt="Parede enfeitada com bonequinhos de Natal da família" width="800" height="1008" loading="lazy" class="aspect-[4/5] w-[78%] shrink-0 snap-center rounded-3xl object-cover shadow-plan md:w-full" />
+        <img src="./assets/natal-exemplo2.jpg" alt="Figurinhas natalinas impressas e recortadas na mesa" width="800" height="1008" loading="lazy" class="aspect-[4/5] w-[78%] shrink-0 snap-center rounded-3xl object-cover shadow-plan md:w-full" />
+        <img src="./assets/natal-exemplo3.jpg" alt="Porta de vidro decorada com personagens personalizados" width="800" height="1008" loading="lazy" class="aspect-[4/5] w-[78%] shrink-0 snap-center rounded-3xl object-cover shadow-plan md:w-full" />
       </div>
 
       <div class="mt-10 flex justify-center">
-        <a href="#oferta" class="group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-full border-2 border-emerald-400/60 bg-brand-cta px-6 py-4 text-center font-display text-base font-bold uppercase tracking-wide text-white shadow-cta transition-colors hover:bg-brand-ctaStrong md:text-lg animate-cta-pulse">
-          <span>🎄 Quero meu Kit Natal Mágico</span>
-          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
+        <a href="#oferta" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-2xl px-7 py-4 text-center font-display text-lg font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse md:text-xl">
+          <span>🎄 Quero o Pack Natal em Família</span>
+          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- SEÇÃO DE OFERTA (2 PLANOS COM EFEITO CHAMARIZ) -->
+  <!-- SEÇÃO DE OFERTA -->
   <section id="oferta" class="scroll-mt-12 bg-gradient-red py-20">
     <div class="mx-auto w-full max-w-4xl px-5">
       <div class="flex justify-center">
-        <span id="offer-timer" class="rounded-full bg-brand-deep px-6 py-2 font-display text-xl font-bold tabular-nums text-white shadow-card">25:00</span>
+        <span id="offer-timer" class="rounded-xl bg-brand-deep px-6 py-2 font-display text-2xl font-extrabold tabular-nums text-white shadow-card">25:00</span>
       </div>
 
-      <h2 class="mt-6 text-center font-display text-3xl font-bold leading-snug text-white md:text-4xl">
-        🎄 Escolha seu Kit de Natal!
+      <h2 class="mt-6 text-center font-display text-3xl font-extrabold leading-snug text-white md:text-4xl">
+        🎄 Escolha a melhor opção para o seu Natal!
       </h2>
-      <p class="mt-2 text-center text-sm font-medium text-red-100 md:text-base">
-        Pagamento único • Sem mensalidade • Acesso liberado na hora
+      <p class="mt-2 text-center text-sm font-semibold text-red-100 md:text-base">
+        Acesso vitalício • Pagamento único • Entrega imediata no e-mail
       </p>
 
       <div class="mt-10 grid gap-10 md:grid-cols-2 md:items-stretch md:gap-6">
-        <!-- PLANO 1: KIT BÁSICO -->
-        <div class="flex flex-col rounded-[1.75rem] border-[6px] border-white/30 bg-white p-6 text-zinc-900 shadow-plan md:p-8">
-          <h3 class="text-center font-display text-3xl font-bold uppercase text-zinc-900">Kit Básico</h3>
+        <!-- PLANO 1: PACOTE BÁSICO -->
+        <div class="flex flex-col rounded-[1.75rem] border-[5px] border-white/30 bg-white p-6 text-zinc-900 shadow-plan md:p-8">
+          <h3 class="text-center font-display text-3xl font-extrabold uppercase text-zinc-900">Pacote Básico</h3>
           <ul class="mt-6 space-y-3 text-[0.98rem]">
             <li class="flex gap-2.5">
-              <svg class="mt-0.5 size-5 shrink-0 text-brand-ctaStrong" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
-              <span><strong>20 moldes de Natal</strong></span>
+              <svg class="mt-0.5 size-5 shrink-0 text-brand-cta" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
+              <span><strong>15 moldes de Natal</strong></span>
             </li>
             <li class="flex gap-2.5">
-              <svg class="mt-0.5 size-5 shrink-0 text-brand-ctaStrong" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
-              <span>Personagens para personalizar com fotos</span>
+              <svg class="mt-0.5 size-5 shrink-0 text-brand-cta" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
+              <span>Modelos para encaixar fotos da família</span>
             </li>
             <li class="flex gap-2.5">
-              <svg class="mt-0.5 size-5 shrink-0 text-brand-ctaStrong" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
-              <span>Acesso aos modelos pelo Canva gratuito</span>
+              <svg class="mt-0.5 size-5 shrink-0 text-brand-cta" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
+              <span>Edição pelo Canva gratuito</span>
             </li>
             <li class="flex gap-2.5">
-              <svg class="mt-0.5 size-5 shrink-0 text-brand-ctaStrong" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
-              <span>Arquivos para baixar e imprimir</span>
+              <svg class="mt-0.5 size-5 shrink-0 text-brand-cta" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
+              <span>Arquivos prontos para baixar e imprimir</span>
             </li>
             <li class="flex gap-2.5">
-              <svg class="mt-0.5 size-5 shrink-0 text-brand-ctaStrong" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
-              <span>Acesso imediato</span>
+              <svg class="mt-0.5 size-5 shrink-0 text-brand-cta" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
+              <span>Liberação imediata</span>
             </li>
           </ul>
 
           <div class="mt-auto pt-8 text-center">
             <p class="font-display text-xl font-bold text-brand-red line-through">de R$ 27,00</p>
-            <span class="mt-2 inline-block rounded-full bg-brand-red px-4 py-1.5 font-display text-xs font-bold uppercase text-white">63% de desconto</span>
-            <p class="mt-3 font-display text-5xl font-bold text-brand-cta">R$ 10,00</p>
+            <span class="mt-2 inline-block rounded-lg bg-brand-red px-4 py-1 font-display text-xs font-extrabold uppercase text-white">63% de desconto</span>
+            <p class="mt-3 font-display text-5xl font-extrabold text-brand-cta">R$ 10,00</p>
           </div>
 
           <div class="mt-6 flex justify-center">
-            <a href="#" data-checkout="basico" class="inline-flex min-h-16 w-full items-center justify-center rounded-full border-2 border-emerald-400/60 bg-brand-cta px-6 py-4 text-center font-display text-base font-bold uppercase tracking-wide text-white shadow-cta transition-colors hover:bg-brand-ctaStrong md:text-lg">
-              Quero o kit básico
+            <a href="#" data-checkout="basico" class="btn-3d inline-flex min-h-16 w-full items-center justify-center rounded-2xl px-6 py-4 text-center font-display text-lg font-extrabold uppercase tracking-wide text-white shadow-cta">
+              Escolher pacote básico
             </a>
           </div>
         </div>
 
-        <!-- PLANO 2: KIT COMPLETO (MAIS VENDIDO) -->
-        <div class="relative flex flex-col rounded-[1.75rem] border-[6px] border-amber-300 bg-white p-6 pt-10 text-zinc-900 shadow-plan md:p-8 md:pt-12">
-          <span class="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-brand-cta px-5 py-1.5 font-display text-sm font-bold uppercase tracking-wide text-white shadow-cta">
-            ⭐ Mais vendido
+        <!-- PLANO 2: PACK COMPLETO -->
+        <div class="relative flex flex-col rounded-[1.75rem] border-[5px] border-amber-300 bg-white p-6 pt-10 text-zinc-900 shadow-plan md:p-8 md:pt-12">
+          <span class="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-xl bg-amber-400 px-5 py-1.5 font-display text-sm font-extrabold uppercase tracking-wide text-zinc-950 shadow-md">
+            ⭐ Mais escolhido pelas famílias
           </span>
 
-          <h3 class="text-center font-display text-3xl font-bold uppercase text-zinc-900">Kit Completo</h3>
-          <img src="/assets/natal-kit.jpg" alt="Tudo o que vem no Kit Completo: +200 moldes e 5 bônus de Natal" width="1024" height="912" loading="lazy" class="mt-5 w-full rounded-2xl border border-zinc-100" />
+          <h3 class="text-center font-display text-3xl font-extrabold uppercase text-zinc-900">Pack Completo</h3>
+          <img
+            src="./assets/natal-kit.jpg"
+            alt="Conteúdo completo do Pack Natal em Família: +100 moldes e 5 bônus"
+            width="1024"
+            height="912"
+            loading="eager"
+            class="mt-5 w-full rounded-2xl border border-zinc-100"
+          />
 
           <ul class="mt-6 space-y-3 text-[0.98rem]">
             <li class="flex gap-2.5">
-              <svg class="mt-0.5 size-5 shrink-0 text-brand-ctaStrong" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
-              <span><strong>+200 moldes de Natal editáveis</strong></span>
+              <svg class="mt-0.5 size-5 shrink-0 text-brand-cta" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
+              <span><strong>+100 moldes de Natal editáveis</strong></span>
             </li>
             <li class="flex gap-2.5">
-              <svg class="mt-0.5 size-5 shrink-0 text-brand-ctaStrong" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
-              <span>Personagens para personalizar com fotos</span>
+              <svg class="mt-0.5 size-5 shrink-0 text-brand-cta" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
+              <span>Personagens variados para colocar o rosto</span>
             </li>
             <li class="flex gap-2.5">
-              <svg class="mt-0.5 size-5 shrink-0 text-brand-ctaStrong" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
-              <span>Acesso aos modelos pelo Canva gratuito</span>
+              <svg class="mt-0.5 size-5 shrink-0 text-brand-cta" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
+              <span>Edição fácil pelo Canva gratuito</span>
             </li>
             <li class="flex gap-2.5">
-              <svg class="mt-0.5 size-5 shrink-0 text-brand-ctaStrong" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
+              <svg class="mt-0.5 size-5 shrink-0 text-brand-cta" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
               <span>Arquivos em alta resolução para imprimir</span>
             </li>
 
-            <!-- 5 BÔNUS EXCLUSIVOS -->
+            <!-- 5 BÔNUS -->
             <li class="flex items-center gap-3 rounded-xl border-2 border-brand-goldBorder bg-brand-goldBg px-3.5 py-2.5 font-semibold text-zinc-900">
               <span class="text-xl" aria-hidden="true">🎁</span>
-              <span><span class="mr-1.5 inline-block rounded-full bg-brand-red px-2.5 py-0.5 font-display text-[11px] font-bold uppercase text-white">Bônus 1</span>– 100 Artes de Impressão para Decoração de Natal</span>
+              <span><span class="mr-1.5 inline-block rounded-md bg-brand-red px-2 py-0.5 font-display text-[11px] font-extrabold uppercase text-white">Bônus 1</span>– 100 Artes Prontas para Decorar a Casa</span>
             </li>
             <li class="flex items-center gap-3 rounded-xl border-2 border-brand-goldBorder bg-brand-goldBg px-3.5 py-2.5 font-semibold text-zinc-900">
               <span class="text-xl" aria-hidden="true">🎁</span>
-              <span><span class="mr-1.5 inline-block rounded-full bg-brand-red px-2.5 py-0.5 font-display text-[11px] font-bold uppercase text-white">Bônus 2</span>– 10 Brincadeiras para Animar a Noite</span>
+              <span><span class="mr-1.5 inline-block rounded-md bg-brand-red px-2 py-0.5 font-display text-[11px] font-extrabold uppercase text-white">Bônus 2</span>– 10 Dinâmicas e Brincadeiras para a Noite de Natal</span>
             </li>
             <li class="flex items-center gap-3 rounded-xl border-2 border-brand-goldBorder bg-brand-goldBg px-3.5 py-2.5 font-semibold text-zinc-900">
               <span class="text-xl" aria-hidden="true">🎁</span>
-              <span><span class="mr-1.5 inline-block rounded-full bg-brand-red px-2.5 py-0.5 font-display text-[11px] font-bold uppercase text-white">Bônus 3</span>– Guia Anti-Caos da Ceia</span>
+              <span><span class="mr-1.5 inline-block rounded-md bg-brand-red px-2 py-0.5 font-display text-[11px] font-extrabold uppercase text-white">Bônus 3</span>– Checklist Prático para Organizar a Ceia</span>
             </li>
             <li class="flex items-center gap-3 rounded-xl border-2 border-brand-goldBorder bg-brand-goldBg px-3.5 py-2.5 font-semibold text-zinc-900">
               <span class="text-xl" aria-hidden="true">🎁</span>
-              <span><span class="mr-1.5 inline-block rounded-full bg-brand-red px-2.5 py-0.5 font-display text-[11px] font-bold uppercase text-white">Bônus 4</span>– Bingo de Natal da Família</span>
+              <span><span class="mr-1.5 inline-block rounded-md bg-brand-red px-2 py-0.5 font-display text-[11px] font-extrabold uppercase text-white">Bônus 4</span>– Cartelas de Bingo Natalino para Imprimir</span>
             </li>
             <li class="flex items-center gap-3 rounded-xl border-2 border-brand-goldBorder bg-brand-goldBg px-3.5 py-2.5 font-semibold text-zinc-900">
               <span class="text-xl" aria-hidden="true">🎁</span>
-              <span><span class="mr-1.5 inline-block rounded-full bg-brand-red px-2.5 py-0.5 font-display text-[11px] font-bold uppercase text-white">Bônus 5</span>– Playlist Especial de Natal</span>
+              <span><span class="mr-1.5 inline-block rounded-md bg-brand-red px-2 py-0.5 font-display text-[11px] font-extrabold uppercase text-white">Bônus 5</span>– Seleção Musical Especial de Natal</span>
             </li>
 
             <li class="flex gap-2.5">
-              <svg class="mt-0.5 size-5 shrink-0 text-brand-ctaStrong" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
-              <span>Acesso imediato no e-mail</span>
+              <svg class="mt-0.5 size-5 shrink-0 text-brand-cta" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg>
+              <span>Acesso imediato enviado no e-mail</span>
             </li>
           </ul>
 
           <div class="mt-auto pt-8 text-center">
             <p class="font-display text-xl font-bold text-brand-red line-through">de R$ 79,00</p>
-            <span class="mt-2 inline-block rounded-full bg-brand-red px-4 py-1.5 font-display text-xs font-bold uppercase text-white">66% de desconto</span>
-            <p class="mt-3 font-display text-3xl font-bold uppercase text-brand-ctaStrong md:text-4xl">Somente hoje</p>
-            <p class="font-display text-5xl font-bold text-brand-cta">R$ 27,00</p>
-            <p class="mt-2 text-sm font-semibold text-brand-ctaStrong">Você economiza R$ 52,00.</p>
+            <span class="mt-2 inline-block rounded-lg bg-brand-red px-4 py-1 font-display text-xs font-extrabold uppercase text-white">66% de desconto</span>
+            <p class="mt-3 font-display text-3xl font-extrabold uppercase text-brand-cta md:text-4xl">Somente hoje</p>
+            <p class="font-display text-5xl font-extrabold text-brand-cta">R$ 27,00</p>
+            <p class="mt-2 text-sm font-bold text-brand-ctaHover">Você economiza R$ 52,00 agora.</p>
           </div>
 
           <div class="mt-6 flex justify-center">
-            <a href="#" data-checkout="completo" class="group inline-flex min-h-16 w-full items-center justify-center gap-3 rounded-full border-2 border-emerald-400/60 bg-brand-cta px-6 py-4 text-center font-display text-base font-bold uppercase tracking-wide text-white shadow-cta transition-colors hover:bg-brand-ctaStrong md:text-lg animate-cta-pulse">
-              <span>Quero o kit completo</span>
-              <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
+            <a href="#" data-checkout="completo" class="btn-3d group inline-flex min-h-16 w-full items-center justify-center gap-3 rounded-2xl px-6 py-4 text-center font-display text-lg font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse md:text-xl">
+              <span>Quero o pack completo</span>
+              <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
             </a>
           </div>
         </div>
@@ -639,23 +659,23 @@
     </div>
   </section>
 
-  <!-- GARANTIA DE 7 DIAS -->
+  <!-- GARANTIA INCONDICIONAL -->
   <section class="py-20">
     <div class="mx-auto w-full max-w-2xl px-5">
-      <div class="rounded-3xl border border-zinc-200/80 bg-white p-8 text-center shadow-card md:p-10">
-        <span class="mx-auto grid size-20 place-items-center rounded-full bg-brand-blush text-brand-red">
+      <div class="rounded-3xl border border-zinc-200/90 bg-white p-8 text-center shadow-card md:p-10">
+        <span class="mx-auto grid size-20 place-items-center rounded-2xl bg-brand-blush text-brand-red">
           <svg class="size-11" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path stroke-linecap="round" stroke-linejoin="round" d="m9 12 2 2 4-4"/></svg>
         </span>
-        <h2 class="mt-5 font-display text-3xl font-bold leading-tight tracking-tight text-zinc-900 md:text-[2.6rem]">GARANTIA DE 7 DIAS</h2>
+        <h2 class="mt-5 font-display text-3xl font-extrabold leading-tight tracking-tight text-zinc-900 md:text-[2.6rem]">RISCO ZERO POR 7 DIAS</h2>
         <p class="mt-4 text-lg leading-relaxed text-zinc-600">
-          Sua compra é 100% protegida por uma garantia incondicional de 7 dias. Se você adquirir o kit e não ficar satisfeita, basta solicitar o reembolso dentro do prazo e devolvemos seu dinheiro sem burocracia.
+          Você tem 7 dias inteiros para testar os moldes no seu celular e ver como funciona na prática. Se por qualquer motivo achar que não vale a pena, devolvemos 100% do seu investimento sem perguntas.
         </p>
       </div>
 
       <div class="mt-10 flex justify-center">
-        <a href="#oferta" class="group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-full border-2 border-emerald-400/60 bg-brand-cta px-6 py-4 text-center font-display text-base font-bold uppercase tracking-wide text-white shadow-cta transition-colors hover:bg-brand-ctaStrong md:text-lg animate-cta-pulse">
-          <span>🎄 Quero meu Kit Natal Mágico</span>
-          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
+        <a href="#oferta" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-2xl px-7 py-4 text-center font-display text-lg font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse md:text-xl">
+          <span>🎄 Quero o Pack Natal em Família</span>
+          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
       </div>
     </div>
@@ -664,140 +684,140 @@
   <!-- HISTÓRIA DA CRIADORA -->
   <section class="bg-white py-20">
     <div class="mx-auto grid w-full max-w-5xl items-center gap-10 px-5 md:grid-cols-2">
-      <img src="/assets/criadora-natal.jpg" alt="Camila Andrade mostrando personagens de Natal personalizados com fotos de família" width="912" height="912" loading="lazy" class="w-full rounded-3xl shadow-plan" />
+      <img src="./assets/criadora-natal.jpg" alt="Camila Andrade segurando figurinhas de Natal personalizadas" width="912" height="912" loading="lazy" class="w-full rounded-3xl shadow-plan" />
       <div>
-        <p class="font-display text-sm font-bold uppercase tracking-widest text-brand-red">Conheça a criadora</p>
-        <h2 class="mt-2 font-display text-3xl font-bold text-zinc-900 md:text-4xl">A pessoa por trás da diversão!</h2>
-        <p class="mt-3 font-display text-2xl font-bold text-brand-red">Camila Andrade • Casa em Dia</p>
+        <p class="font-display text-sm font-extrabold uppercase tracking-widest text-brand-red">Quem criou o material</p>
+        <h2 class="mt-2 font-display text-3xl font-extrabold text-zinc-900 md:text-4xl">Feito para deixar sua casa ainda mais alegre!</h2>
+        <p class="mt-3 font-display text-2xl font-extrabold text-brand-red">Camila Andrade • Casa em Dia</p>
         <div class="mt-5 space-y-3 text-base leading-relaxed text-zinc-700">
-          <p>O Natal sempre foi uma oportunidade de criar momentos divertidos com as pessoas que a gente ama. Mas convenhamos... nem todo mundo tem tempo, dinheiro ou criatividade para preparar algo diferente todos os anos.</p>
-          <p>E foi pensando nisso que nasceu a ideia de criar um kit onde qualquer pessoa pudesse transformar amigos, filhos e familiares em personagens engraçados de Natal.</p>
-          <p class="font-bold text-zinc-900">Sem precisar entender de edição.</p>
-          <p class="font-bold text-zinc-900">Sem criar personagens do zero.</p>
-          <p class="font-bold text-zinc-900">E sem gastar uma fortuna com personalizações.</p>
-          <p>Porque, no final, o mais especial não é ter a decoração mais cara... <strong class="text-brand-red">É ver todo mundo rindo, se divertindo e criando memórias juntos!</strong></p>
+          <p>Eu sempre acreditei que os melhores momentos do Natal acontecem quando a família se reúne para dar risada junto. Mas na correria de dezembro, quase ninguém tem tempo ou orçamento sobrando para encomendar decoração personalizada.</p>
+          <p>Foi por isso que organizei esse pack: para qualquer mãe ou anfitriã conseguir colocar o rosto da família inteira em personagens divertidos usando apenas o celular.</p>
+          <p class="font-bold text-zinc-900">Sem depender de designer.</p>
+          <p class="font-bold text-zinc-900">Sem gastar horas recortando fotos.</p>
+          <p class="font-bold text-zinc-900">E gastando centavos para imprimir em casa.</p>
+          <p>Porque o que fica marcado na memória das crianças e dos convidados não é o luxo da festa... <strong class="text-brand-red">É o carinho e a diversão de cada detalhe!</strong></p>
         </div>
       </div>
     </div>
 
     <div class="mt-10 flex justify-center px-5">
-      <a href="#oferta" class="group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-full border-2 border-emerald-400/60 bg-brand-cta px-6 py-4 text-center font-display text-base font-bold uppercase tracking-wide text-white shadow-cta transition-colors hover:bg-brand-ctaStrong md:text-lg animate-cta-pulse">
-        <span>🎄 Quero meu Kit Natal Mágico</span>
-        <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
+      <a href="#oferta" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-2xl px-7 py-4 text-center font-display text-lg font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse md:text-xl">
+        <span>🎄 Quero o Pack Natal em Família</span>
+        <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
       </a>
     </div>
   </section>
 
-  <!-- DÚVIDAS FREQUENTES (ACCORDION INTERATIVO) -->
+  <!-- PERGUNTAS FREQUENTES -->
   <section class="py-20">
     <div class="mx-auto w-full max-w-3xl px-5">
-      <h2 class="text-center font-display text-3xl font-bold leading-tight tracking-tight text-zinc-900 md:text-[2.6rem]">DÚVIDAS FREQUENTES</h2>
+      <h2 class="text-center font-display text-3xl font-extrabold leading-tight tracking-tight text-zinc-900 md:text-[2.6rem]">PERGUNTAS FREQUENTES</h2>
 
       <div id="faq-list" class="mt-10 space-y-3">
         <!-- Item 1 -->
-        <div class="faq-item rounded-2xl border border-zinc-200/80 bg-white px-5 shadow-card">
-          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-semibold text-zinc-900">
-            <span>1. Recebo alguma coisa na minha casa?</span>
+        <div class="faq-item rounded-2xl border border-zinc-200/90 bg-white px-5 shadow-card">
+          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-zinc-900">
+            <span>1. O material chega pelos Correios?</span>
             <svg class="faq-icon size-5 shrink-0 text-zinc-500 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
           </button>
           <div class="faq-content hidden pb-4 text-sm leading-relaxed text-zinc-600">
-            Não. O Kit Natal Mágico™ é 100% digital. Assim que o pagamento é confirmado, você recebe o acesso imediato no seu e-mail para editar no Canva e imprimir quantas vezes quiser.
+            Não. O Pack Natal em Família™ é 100% digital. Assim que o pagamento é aprovado, você recebe o link de acesso imediato no seu e-mail para editar no Canva e imprimir quantas vezes quiser.
           </div>
         </div>
 
         <!-- Item 2 -->
-        <div class="faq-item rounded-2xl border border-zinc-200/80 bg-white px-5 shadow-card">
-          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-semibold text-zinc-900">
-            <span>2. Preciso saber mexer no Canva?</span>
+        <div class="faq-item rounded-2xl border border-zinc-200/90 bg-white px-5 shadow-card">
+          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-zinc-900">
+            <span>2. Nunca usei o Canva, vou conseguir montar?</span>
             <svg class="faq-icon size-5 shrink-0 text-zinc-500 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
           </button>
           <div class="faq-content hidden pb-4 text-sm leading-relaxed text-zinc-600">
-            De jeito nenhum! Os personagens já vêm prontos com uma área de encaixe rápido. Você só precisa abrir o link, arrastar a foto escolhida para o rosto do personagem, baixar e imprimir.
+            Com certeza! Os moldes já vêm com o espaço do rosto pronto para encaixe. Você só abre o modelo no celular ou computador, puxa a foto da galeria e ela já se encaixa no personagem.
           </div>
         </div>
 
         <!-- Item 3 -->
-        <div class="faq-item rounded-2xl border border-zinc-200/80 bg-white px-5 shadow-card">
-          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-semibold text-zinc-900">
-            <span>3. Posso colocar o rosto de qualquer pessoa?</span>
+        <div class="faq-item rounded-2xl border border-zinc-200/90 bg-white px-5 shadow-card">
+          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-zinc-900">
+            <span>3. Dá para colocar o rosto de qualquer pessoa?</span>
             <svg class="faq-icon size-5 shrink-0 text-zinc-500 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
           </button>
           <div class="faq-content hidden pb-4 text-sm leading-relaxed text-zinc-600">
-            Sim! Você pode usar fotos dos filhos, marido, esposa, avós, amigos, colegas de trabalho, alunos e até dos pets da família.
+            Sim! Você pode colocar fotos dos filhos, marido, avós, amigos, colegas do serviço, alunos e até dos bichinhos de estimação da casa.
           </div>
         </div>
 
         <!-- Item 4 -->
-        <div class="faq-item rounded-2xl border border-zinc-200/80 bg-white px-5 shadow-card">
-          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-semibold text-zinc-900">
-            <span>4. Preciso pagar o Canva Pro?</span>
+        <div class="faq-item rounded-2xl border border-zinc-200/90 bg-white px-5 shadow-card">
+          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-zinc-900">
+            <span>4. Precisa assinar o Canva Pro?</span>
             <svg class="faq-icon size-5 shrink-0 text-zinc-500 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
           </button>
           <div class="faq-content hidden pb-4 text-sm leading-relaxed text-zinc-600">
-            Não! Todos os mais de 200 moldes e bônus foram desenvolvidos para funcionar perfeitamente na conta gratuita do Canva, tanto pelo celular quanto pelo computador.
+            Não! Todos os +100 moldes e os 5 bônus abrem normalmente na conta gratuita do Canva, sem nenhum custo extra.
           </div>
         </div>
 
         <!-- Item 5 -->
-        <div class="faq-item rounded-2xl border border-zinc-200/80 bg-white px-5 shadow-card">
-          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-semibold text-zinc-900">
-            <span>5. Posso imprimir as figurinhas?</span>
+        <div class="faq-item rounded-2xl border border-zinc-200/90 bg-white px-5 shadow-card">
+          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-zinc-900">
+            <span>5. Em qual papel posso imprimir?</span>
             <svg class="faq-icon size-5 shrink-0 text-zinc-500 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
           </button>
           <div class="faq-content hidden pb-4 text-sm leading-relaxed text-zinc-600">
-            Sim! Você pode baixar em PDF ou PNG de alta qualidade e imprimir em casa (papel comum, fotográfico ou adesivo) ou em qualquer gráfica rápida.
+            Você pode imprimir em folha sulfite comum, papel fotográfico, papel vergê ou papel adesivo — tanto na impressora doméstica quanto em qualquer gráfica rápida.
           </div>
         </div>
 
         <!-- Item 6 -->
-        <div class="faq-item rounded-2xl border border-zinc-200/80 bg-white px-5 shadow-card">
-          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-semibold text-zinc-900">
-            <span>6. Posso utilizar mais de uma foto?</span>
+        <div class="faq-item rounded-2xl border border-zinc-200/90 bg-white px-5 shadow-card">
+          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-zinc-900">
+            <span>6. Posso fazer para várias pessoas diferentes?</span>
             <svg class="faq-icon size-5 shrink-0 text-zinc-500 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
           </button>
           <div class="faq-content hidden pb-4 text-sm leading-relaxed text-zinc-600">
-            Com certeza. Você pode duplicar os moldes quantas vezes quiser e montar dezenas de personagens diferentes para toda a família, amigos e colegas.
+            Sim! O acesso é livre para você duplicar os modelos quantas vezes quiser e montar bonequinhos para toda a família, amigos e colegas.
           </div>
         </div>
 
         <!-- Item 7 -->
-        <div class="faq-item rounded-2xl border border-zinc-200/80 bg-white px-5 shadow-card">
-          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-semibold text-zinc-900">
-            <span>7. Serve para crianças e adultos?</span>
+        <div class="faq-item rounded-2xl border border-zinc-200/90 bg-white px-5 shadow-card">
+          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-zinc-900">
+            <span>7. Funciona tanto para crianças quanto para adultos?</span>
             <svg class="faq-icon size-5 shrink-0 text-zinc-500 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
           </button>
           <div class="faq-content hidden pb-4 text-sm leading-relaxed text-zinc-600">
-            Sim! A coleção inclui personagens infantis fofos e modelos engraçados que fazem sucesso entre adultos na ceia, confraternizações e amigo secreto.
+            Sim! Os moldes combinam perfeitamente com rostos infantis e adultos, fazendo sucesso desde a decoração das crianças até o amigo secreto da família.
           </div>
         </div>
 
         <!-- Item 8 -->
-        <div class="faq-item rounded-2xl border border-zinc-200/80 bg-white px-5 shadow-card">
-          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-semibold text-zinc-900">
-            <span>8. Quando vou receber meu kit?</span>
+        <div class="faq-item rounded-2xl border border-zinc-200/90 bg-white px-5 shadow-card">
+          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-zinc-900">
+            <span>8. Em quanto tempo recebo o acesso?</span>
             <svg class="faq-icon size-5 shrink-0 text-zinc-500 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
           </button>
           <div class="faq-content hidden pb-4 text-sm leading-relaxed text-zinc-600">
-            No PIX ou Cartão de Crédito o envio é imediato! Em menos de 2 minutos você recebe o link de acesso direto no seu e-mail.
+            Pagando via PIX ou Cartão de Crédito, o acesso é liberado automaticamente em menos de 2 minutos direto no seu e-mail.
           </div>
         </div>
 
         <!-- Item 9 -->
-        <div class="faq-item rounded-2xl border border-zinc-200/80 bg-white px-5 shadow-card">
-          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-semibold text-zinc-900">
-            <span>9. E se eu não gostar?</span>
+        <div class="faq-item rounded-2xl border border-zinc-200/90 bg-white px-5 shadow-card">
+          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-zinc-900">
+            <span>9. Como funciona a garantia de 7 dias?</span>
             <svg class="faq-icon size-5 shrink-0 text-zinc-500 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
           </button>
           <div class="faq-content hidden pb-4 text-sm leading-relaxed text-zinc-600">
-            Você tem 7 dias de garantia incondicional. Se achar que o kit não é para você, basta enviar um e-mail dentro de 7 dias e devolvemos 100% do valor pago.
+            Se por qualquer motivo você não ficar satisfeita com o material, basta solicitar o reembolso em até 7 dias após a compra e devolvemos 100% do valor pago.
           </div>
         </div>
       </div>
 
       <div class="mt-10 flex justify-center">
-        <a href="#oferta" class="group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-full border-2 border-emerald-400/60 bg-brand-cta px-6 py-4 text-center font-display text-base font-bold uppercase tracking-wide text-white shadow-cta transition-colors hover:bg-brand-ctaStrong md:text-lg animate-cta-pulse">
-          <span>🎄 Quero meu Kit Natal Mágico</span>
-          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
+        <a href="#oferta" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-2xl px-7 py-4 text-center font-display text-lg font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse md:text-xl">
+          <span>🎄 Quero o Pack Natal em Família</span>
+          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
       </div>
     </div>
@@ -806,41 +826,62 @@
   <!-- FECHAMENTO FINAL -->
   <section class="relative overflow-hidden bg-gradient-ink py-20 text-white">
     <div class="mx-auto w-full max-w-3xl px-5 text-center">
-      <h2 class="font-display text-3xl font-bold leading-tight tracking-tight md:text-[2.6rem]">
-        TRANSFORME SEU NATAL <span class="text-amber-400">AGORA!</span>
+      <h2 class="font-display text-3xl font-extrabold leading-tight tracking-tight md:text-[2.6rem]">
+        DEIXE ESSE NATAL <span class="text-amber-400">INESQUECÍVEL!</span>
       </h2>
       <div class="mt-6 space-y-3 text-lg leading-relaxed text-zinc-300">
-        <p>Imagine a reação de TODO MUNDO ao se ver transformado em um personagem de Natal!</p>
-        <p>Seus filhos, marido, amigos, parentes e colegas de trabalho podem virar os personagens mais engraçados da festa!</p>
-        <p>São +200 modelos editáveis para você escolher, personalizar e imprimir, sem precisar criar nada do zero!</p>
-        <p class="font-semibold text-white">Comece a preparar uma surpresa inesquecível para este Natal.</p>
+        <p>Imagine a reação de TODO MUNDO ao se ver transformado em um bonequinho de Natal!</p>
+        <p>Seus filhos, marido, pais, amigos e colegas do trabalho reunidos nos personagens mais divertidos da ceia!</p>
+        <p>São +100 moldes prontos no Canva gratuito para você escolher, encaixar a foto e imprimir sem esforço!</p>
+        <p class="font-bold text-white">Garanta agora e comece a preparar a surpresa da sua família hoje mesmo.</p>
       </div>
 
       <div class="mt-8 flex justify-center">
-        <a href="#oferta" class="group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-full border-2 border-emerald-400/60 bg-brand-cta px-6 py-4 text-center font-display text-base font-bold uppercase tracking-wide text-white shadow-cta transition-colors hover:bg-brand-ctaStrong md:text-lg animate-cta-pulse">
-          <span>Quero meu kit de Natal</span>
-          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
+        <a href="#oferta" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-3 rounded-2xl px-7 py-4 text-center font-display text-lg font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse md:text-xl">
+          <span>Quero garantir meu pack agora</span>
+          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
       </div>
-      <p class="mt-5 text-sm text-zinc-400">Acesso imediato • Personalização no Canva gratuito • Garantia de 7 dias</p>
+      <p class="mt-5 text-sm text-zinc-400">Entrega imediata no e-mail • Edição no Canva gratuito • Garantia total de 7 dias</p>
     </div>
   </section>
 
   <!-- RODAPÉ -->
   <footer class="bg-brand-ink py-8 text-center text-xs text-zinc-400">
     <div class="mx-auto max-w-4xl px-5">
-      <p>© 2026 Kit Natal Mágico™ • Casa em Dia. Todos os direitos reservados.</p>
-      <p class="mt-2">Este site não é afiliado ao Facebook, Instagram ou Canva.</p>
+      <p>© 2026 Pack Natal em Família™ • Casa em Dia. Todos os direitos reservados.</p>
+      <p class="mt-2">Este site não possui vínculo com Facebook, Instagram ou Canva.</p>
     </div>
   </footer>
 
-  <!-- SCRIPTS INTERATIVOS + REPASSE AUTOMÁTICO DE UTMS PARA CAKTO -->
+  <!-- SCRIPTS INTERATIVOS + FALLBACK DE IMAGENS + REPASSE AUTOMÁTICO DE UTMS -->
   <script>
-    // 1. CONFIGURAÇÃO DOS LINKS DE CHECKOUT DA CAKTO (COLE SUAS URLS AQUI)
+    // 1. COLE OS DOIS LINKS DE CHECKOUT DA CAKTO AQUI:
     const CHECKOUT_LINKS = {
       basico: 'https://pay.cakto.com.br/SEU_LINK_KIT_BASICO_10',
       completo: 'https://pay.cakto.com.br/SEU_LINK_KIT_COMPLETO_27'
     };
+
+    // Fallback automático de extensão/maiúsculas para imagens locais na Vercel/Linux
+    document.addEventListener('error', function (event) {
+      const target = event.target;
+      if (!target || target.tagName !== 'IMG') return;
+      const src = target.getAttribute('src') || '';
+      if (!src.includes('./assets/')) return;
+
+      const extensions = ['.jpg', '.JPG', '.jpeg', '.JPEG', '.png', '.PNG', '.webp'];
+      const tried = (target.dataset.triedExt || '').split(',').filter(Boolean);
+      const match = src.match(/(\.[a-zA-Z0-9]+)$/);
+      if (!match) return;
+
+      const currentExt = match[1];
+      if (!tried.includes(currentExt)) tried.push(currentExt);
+      const nextExt = extensions.find((ext) => !tried.includes(ext));
+      if (!nextExt) return;
+
+      target.dataset.triedExt = tried.join(',');
+      target.src = src.replace(/(\.[a-zA-Z0-9]+)$/, nextExt);
+    }, true);
 
     // Repassa automaticamente todas as UTMs (utm_source, utm_campaign, utm_content, etc.)
     (function attachUtmsToCheckouts() {
@@ -863,9 +904,9 @@
       });
     })();
 
-    // 2. CONTADOR REGRESSIVO DE 25 MINUTOS SINCRONIZADO
+    // 2. CONTADOR REGRESSIVO DE 25 MINUTOS
     (function startCountdown() {
-      const STORAGE_KEY = 'natal_magico_timer_end';
+      const STORAGE_KEY = 'pack_natal_familia_timer_end';
       const DURATION_MS = 25 * 60 * 1000;
       let endTime = parseInt(sessionStorage.getItem(STORAGE_KEY) || '0', 10);
       if (!endTime || endTime <= Date.now()) {
