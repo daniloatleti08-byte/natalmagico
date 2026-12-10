@@ -68,67 +68,35 @@
   <!-- End Meta Pixel Code -->
 
   <style>
-    html, body {
-      max-width: 100%;
-      overflow-x: clip;
-    }
-    body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: #961218;
-      color: #FFFFFF;
-    }
-    .bg-gradient-red {
-      background: linear-gradient(135deg, #C81D25 0%, #8C1117 100%);
-    }
-    .bg-gradient-hero {
-      background: radial-gradient(circle at top, #D9232C 0%, #A6141B 55%, #8C1117 100%);
-    }
-    .bg-gradient-red-alt {
-      background: linear-gradient(180deg, #8C1117 0%, #730D12 100%);
-    }
-    .bg-gradient-red-deep {
-      background: linear-gradient(180deg, #7A0E14 0%, #5E090E 100%);
-    }
+    html, body { max-width: 100%; overflow-x: clip; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #961218; color: #FFFFFF; }
+    .bg-gradient-red { background: linear-gradient(135deg, #C81D25 0%, #8C1117 100%); }
+    .bg-gradient-hero { background: radial-gradient(circle at top, #D9232C 0%, #A6141B 55%, #8C1117 100%); }
+    .bg-gradient-red-alt { background: linear-gradient(180deg, #8C1117 0%, #730D12 100%); }
+    .bg-gradient-red-deep { background: linear-gradient(180deg, #7A0E14 0%, #5E090E 100%); }
     .btn-3d {
       background: linear-gradient(180deg, #22C55E 0%, #15803D 100%);
       border-bottom: 4px solid #0F5132;
       transition: transform 0.15s ease, filter 0.15s ease, box-shadow 0.15s ease;
     }
-    .btn-3d:hover {
-      filter: brightness(1.05);
-      transform: translateY(-1px);
-    }
-    .btn-3d:active {
-      transform: translateY(2px);
-      border-bottom-width: 2px;
-    }
-    .no-scrollbar::-webkit-scrollbar {
-      display: none;
-    }
-    .no-scrollbar {
-      -ms-overflow-style: none;
-      scrollbar-width: none;
-    }
-    @keyframes ctaBounceSoft {
-      0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.02); }
-    }
-    .animate-cta-pulse {
-      animation: ctaBounceSoft 2.4s ease-in-out infinite;
-    }
-    @keyframes floatSlow {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-9px); }
-    }
-    .animate-float-soft {
-      animation: floatSlow 4.8s ease-in-out infinite;
-    }
-    @keyframes popIn {
-      0% { opacity: 0; transform: scale(0.92); }
-      100% { opacity: 1; transform: scale(1); }
-    }
-    .animate-pop-in {
-      animation: popIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    .btn-3d:hover { filter: brightness(1.05); transform: translateY(-1px); }
+    .btn-3d:active { transform: translateY(2px); border-bottom-width: 2px; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes ctaBounceSoft { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.02); } }
+    .animate-cta-pulse { animation: ctaBounceSoft 2.4s ease-in-out infinite; }
+    @keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-9px); } }
+    .animate-float-soft { animation: floatSlow 4.8s ease-in-out infinite; }
+    .roulette-wheel {
+      background: conic-gradient(
+        #FBBF24 0deg 60deg,
+        #C81D25 60deg 120deg,
+        #15803D 120deg 180deg,
+        #FBBF24 180deg 240deg,
+        #8C1117 240deg 300deg,
+        #16A34A 300deg 360deg
+      );
+      transition: transform 4.2s cubic-bezier(0.15, 0.85, 0.25, 1);
     }
   </style>
 </head>
@@ -182,7 +150,6 @@
               <img src="./assets/natal-exemplo3.jpg" alt="Porta de vidro enfeitada com personagens personalizados" width="896" height="1120" loading="lazy" class="aspect-[4/5] w-full shrink-0 snap-center object-cover" draggable="false" />
             </div>
 
-            <!-- Setas de Navegação -->
             <button type="button" id="carousel-prev" aria-label="Foto anterior" class="absolute left-3 top-1/2 grid size-9 -translate-y-1/2 place-items-center rounded-xl bg-brand-darker/90 text-white shadow-md transition hover:bg-brand-darker">
               <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
             </button>
@@ -190,7 +157,6 @@
               <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
             </button>
 
-            <!-- Indicadores -->
             <div id="carousel-dots" class="absolute inset-x-0 bottom-3 flex justify-center gap-1.5">
               <button type="button" data-slide="0" aria-label="Slide 1" class="h-2 w-6 rounded-md bg-white shadow transition-all"></button>
               <button type="button" data-slide="1" aria-label="Slide 2" class="h-2 w-2 rounded-md bg-white/70 shadow transition-all"></button>
@@ -204,10 +170,10 @@
         </div>
       </div>
 
-      <!-- CTA Principal Hero -->
+      <!-- CTA Principal Hero -> Rola para o de R$ 10 -->
       <div class="mt-8 flex justify-center">
-        <a href="#pack-completo" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
-          <span>🎄 Liberar meus 100 moldes agora</span>
+        <a href="#pacote-basico" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
+          <span>🎄 Liberar meus moldes agora</span>
           <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
       </div>
@@ -230,39 +196,27 @@
 
       <ul class="mt-10 grid gap-4 md:grid-cols-2">
         <li class="flex items-start gap-3.5 rounded-2xl border border-white/20 bg-brand-card p-4 text-[0.95rem] leading-relaxed text-white shadow-card">
-          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300">
-            <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
-          </span>
+          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
           <span>Todo fim de ano a festa acaba seguindo sempre o mesmo roteiro.</span>
         </li>
         <li class="flex items-start gap-3.5 rounded-2xl border border-white/20 bg-brand-card p-4 text-[0.95rem] leading-relaxed text-white shadow-card">
-          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300">
-            <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
-          </span>
+          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
           <span>Você quer preparar uma surpresa criativa, mas falta inspiração na hora.</span>
         </li>
         <li class="flex items-start gap-3.5 rounded-2xl border border-white/20 bg-brand-card p-4 text-[0.95rem] leading-relaxed text-white shadow-card">
-          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300">
-            <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
-          </span>
+          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
           <span>As crianças ficam ansiosas pelo Natal, mas logo enjoam das brincadeiras comuns.</span>
         </li>
         <li class="flex items-start gap-3.5 rounded-2xl border border-white/20 bg-brand-card p-4 text-[0.95rem] leading-relaxed text-white shadow-card">
-          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300">
-            <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
-          </span>
+          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
           <span>Você adoraria arrancar gargalhadas da família com algo feito sob medida.</span>
         </li>
         <li class="flex items-start gap-3.5 rounded-2xl border border-white/20 bg-brand-card p-4 text-[0.95rem] leading-relaxed text-white shadow-card">
-          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300">
-            <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
-          </span>
+          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
           <span>Os enfeites vendidos em loja são genéricos e não têm nenhuma ligação com a família.</span>
         </li>
         <li class="flex items-start gap-3.5 rounded-2xl border border-white/20 bg-brand-card p-4 text-[0.95rem] leading-relaxed text-white shadow-card">
-          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300">
-            <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
-          </span>
+          <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
           <span>E as ideias bonitas da internet costumam dar muito trabalho ou custar caro.</span>
         </li>
       </ul>
@@ -274,27 +228,19 @@
           <p class="mt-4 font-bold text-amber-300">O problema é que você:</p>
           <ul class="mt-3 space-y-3">
             <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3.5 text-[0.95rem] text-white shadow-sm">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300">
-                <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
-              </span>
+              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
               <span>Não sabe desenhar ou montar figurinhas do zero.</span>
             </li>
             <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3.5 text-[0.95rem] text-white shadow-sm">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300">
-                <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
-              </span>
+              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
               <span>Não domina ferramentas complexas de design.</span>
             </li>
             <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3.5 text-[0.95rem] text-white shadow-sm">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300">
-                <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
-              </span>
+              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
               <span>Não quer gastar horas recortando fundo de foto.</span>
             </li>
             <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3.5 text-[0.95rem] text-white shadow-sm">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300">
-                <svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg>
-              </span>
+              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
               <span>Tem a rotina corrida e precisa de algo rápido de fazer.</span>
             </li>
           </ul>
@@ -325,7 +271,7 @@
         Descubra o ATALHO para transformar QUALQUER PESSOA em um personagem de NATAL em 2 minutos!
       </h2>
       <div class="mt-8 flex justify-center">
-        <a href="#pack-completo" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
+        <a href="#pacote-basico" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
           <span>🎄 Quero o Pack Natal em Família</span>
           <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
@@ -350,46 +296,20 @@
       <img src="./assets/natal-antes-depois.jpg" alt="Exemplo de foto real transformada em figurinha de Natal" width="1200" height="800" loading="lazy" class="mt-10 w-full rounded-3xl border-2 border-white/25 shadow-plan" />
 
       <div class="mt-14 grid gap-6 md:grid-cols-2">
-        <!-- Coluna Elimina -->
         <div class="rounded-3xl border border-white/20 bg-brand-card p-7 text-white">
           <h3 class="font-display text-xl font-extrabold text-white">Criado para eliminar de vez:</h3>
           <ul class="mt-5 space-y-2.5">
-            <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3 text-[0.95rem] text-white">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
-              <span>Ceias sem novidades.</span>
-            </li>
-            <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3 text-[0.95rem] text-white">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
-              <span>Bloqueio na hora de inventar algo diferente.</span>
-            </li>
-            <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3 text-[0.95rem] text-white">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
-              <span>Enfeites impessoais de loja.</span>
-            </li>
-            <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3 text-[0.95rem] text-white">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
-              <span>Crianças entediadas esperando a ceia.</span>
-            </li>
-            <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3 text-[0.95rem] text-white">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
-              <span>Horas perdidas tentando editar imagens.</span>
-            </li>
-            <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3 text-[0.95rem] text-white">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
-              <span>Dificuldade com aplicativos complicados.</span>
-            </li>
-            <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3 text-[0.95rem] text-white">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
-              <span>Gastos altos com papelaria personalizada.</span>
-            </li>
-            <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3 text-[0.95rem] text-white">
-              <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span>
-              <span>Falta de ideias para o amigo secreto.</span>
-            </li>
+            <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3 text-[0.95rem] text-white"><span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span><span>Ceias sem novidades.</span></li>
+            <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3 text-[0.95rem] text-white"><span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span><span>Bloqueio na hora de inventar algo diferente.</span></li>
+            <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3 text-[0.95rem] text-white"><span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span><span>Enfeites impessoais de loja.</span></li>
+            <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3 text-[0.95rem] text-white"><span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span><span>Crianças entediadas esperando a ceia.</span></li>
+            <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3 text-[0.95rem] text-white"><span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span><span>Horas perdidas tentando editar imagens.</span></li>
+            <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3 text-[0.95rem] text-white"><span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span><span>Dificuldade com aplicativos complicados.</span></li>
+            <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3 text-[0.95rem] text-white"><span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span><span>Gastos altos com papelaria personalizada.</span></li>
+            <li class="flex items-start gap-3 rounded-xl border border-white/15 bg-brand-darker/80 p-3 text-[0.95rem] text-white"><span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg bg-red-500/35 text-amber-300"><svg class="size-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"/></svg></span><span>Falta de ideias para o amigo secreto.</span></li>
           </ul>
         </div>
 
-        <!-- Coluna Entrega -->
         <div class="rounded-3xl border border-amber-300/35 bg-brand-darker p-7 text-white shadow-plan">
           <h3 class="font-display text-xl font-extrabold text-amber-300">E encher a sua noite de Natal de:</h3>
           <ul class="mt-5 space-y-3">
@@ -406,7 +326,7 @@
       </div>
 
       <div class="mt-10 flex justify-center">
-        <a href="#pack-completo" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
+        <a href="#pacote-basico" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
           <span>🎄 Quero o Pack Natal em Família</span>
           <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
@@ -422,7 +342,6 @@
       </h2>
 
       <div class="mt-12 space-y-8">
-        <!-- Card 1 -->
         <article class="rounded-3xl border border-white/20 bg-brand-card p-7 text-white shadow-plan md:p-9">
           <h3 class="font-display text-2xl font-extrabold text-amber-300">🎅 +100 Moldes Editáveis de Natal</h3>
           <p class="mt-3 leading-relaxed text-white/95">Uma seleção caprichada com mais de 100 personagens natalinos prontos para receber o rosto de <strong>QUEM VOCÊ ESCOLHER!</strong></p>
@@ -442,7 +361,6 @@
           <img src="./assets/natal-modelos.jpg" alt="Catálogo de moldes do Pack Natal em Família" width="1200" height="912" loading="lazy" class="mt-6 w-full rounded-2xl border border-white/20" />
         </article>
 
-        <!-- Card 2 -->
         <article class="rounded-3xl border border-white/20 bg-brand-card p-7 text-white shadow-plan md:p-9">
           <h3 class="font-display text-2xl font-extrabold text-amber-300">🎨 Encaixe Rápido pelo Canva</h3>
           <p class="mt-3 font-extrabold text-white">Zero experiência necessária!</p>
@@ -460,7 +378,6 @@
           <p class="mt-5 font-bold text-amber-300">Você já começa a dar risada enquanto monta no celular!</p>
         </article>
 
-        <!-- Card 3 -->
         <article class="rounded-3xl border border-white/20 bg-brand-card p-7 text-white shadow-plan md:p-9">
           <h3 class="font-display text-2xl font-extrabold text-amber-300">🖨️ Arquivos Prontos para Impressão</h3>
           <p class="mt-3 leading-relaxed text-white/95">Finalizou a montagem? Baixe em alta definição e imprima na impressora de casa ou na papelaria mais próxima!</p>
@@ -477,7 +394,6 @@
           <p class="mt-5 font-extrabold text-amber-300">Tudo com a identidade das pessoas que você ama!</p>
         </article>
 
-        <!-- Card 4 Destaque Vermelho -->
         <article class="rounded-3xl border border-amber-300/40 bg-gradient-red p-7 text-white shadow-plan md:p-9">
           <h3 class="font-display text-2xl font-extrabold text-amber-300">🧡 O detalhe que rouba a cena na ceia!</h3>
           <div class="mt-4 space-y-2 text-lg leading-relaxed text-white">
@@ -492,7 +408,7 @@
       </div>
 
       <div class="mt-10 flex justify-center">
-        <a href="#pack-completo" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
+        <a href="#pacote-basico" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
           <span>🎄 Quero o Pack Natal em Família</span>
           <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
@@ -512,7 +428,7 @@
         <div class="rounded-3xl border border-white/20 bg-brand-card p-7 text-center shadow-card">
           <span class="mx-auto grid size-14 place-items-center rounded-2xl bg-amber-400 font-display text-2xl font-extrabold text-red-950 shadow-card">1</span>
           <h3 class="mt-5 font-display text-lg font-extrabold text-white">1. ESCOLHA O MOLDE</h3>
-          <p class="mt-2 text-white/90">Entre na área de membros e escolha entre os +100 moldes natalinos.</p>
+          <p class="mt-2 text-white/90">Entre na área de membros e escolha entre os moldes natalinos.</p>
         </div>
         <div class="rounded-3xl border border-white/20 bg-brand-card p-7 text-center shadow-card">
           <span class="mx-auto grid size-14 place-items-center rounded-2xl bg-amber-400 font-display text-2xl font-extrabold text-red-950 shadow-card">2</span>
@@ -530,7 +446,7 @@
       <p class="mt-2 text-center text-lg font-extrabold text-amber-300">Funciona tanto no celular quanto no computador!</p>
 
       <div class="mt-8 flex justify-center">
-        <a href="#pack-completo" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
+        <a href="#pacote-basico" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
           <span>🎄 Quero montar minhas figurinhas</span>
           <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
@@ -553,7 +469,7 @@
       </div>
 
       <div class="mt-10 flex justify-center">
-        <a href="#pack-completo" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
+        <a href="#pacote-basico" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
           <span>🎄 Quero o Pack Natal em Família</span>
           <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
@@ -576,8 +492,8 @@
       </p>
 
       <div class="mt-10 grid gap-10 md:grid-cols-2 md:items-stretch md:gap-6">
-        <!-- PLANO 1: PACOTE BÁSICO -->
-        <div class="flex flex-col rounded-[1.75rem] border-[5px] border-white/30 bg-brand-card p-6 text-white shadow-plan md:p-8">
+        <!-- PLANO 1: PACOTE BÁSICO (ÂNCORA PRINCIPAL) -->
+        <div id="pacote-basico" class="scroll-mt-20 flex flex-col rounded-[1.75rem] border-[5px] border-white/30 bg-brand-card p-6 text-white shadow-plan md:p-8">
           <h3 class="text-center font-display text-3xl font-extrabold uppercase text-white">Pacote Básico</h3>
           <ul class="mt-6 space-y-3 text-[0.98rem] text-white">
             <li class="flex gap-2.5">
@@ -609,14 +525,15 @@
           </div>
 
           <div class="mt-6 flex justify-center">
-            <button type="button" id="btn-pacote-basico" class="btn-3d inline-flex min-h-16 w-full cursor-pointer items-center justify-center rounded-2xl px-6 py-4 text-center font-display text-lg font-extrabold uppercase tracking-wide text-white shadow-cta">
-              Escolher pacote básico
-            </button>
+            <a id="btn-pacote-basico" href="https://pay.cakto.com.br/386c9ne" data-checkout="basico" data-plan="Pacote Basico" data-price="10.00" class="btn-3d group inline-flex min-h-16 w-full items-center justify-center gap-2.5 rounded-2xl px-6 py-4 text-center font-display text-lg font-extrabold uppercase tracking-wide text-white shadow-cta">
+              <span>Escolher pacote básico</span>
+              <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
+            </a>
           </div>
         </div>
 
         <!-- PLANO 2: PACK COMPLETO -->
-        <div id="pack-completo" class="relative flex flex-col rounded-[1.75rem] border-[5px] border-amber-300 bg-brand-darker p-6 pt-10 text-white shadow-plan md:p-8 md:pt-12">
+        <div id="pack-completo" class="scroll-mt-20 relative flex flex-col rounded-[1.75rem] border-[5px] border-amber-300 bg-brand-darker p-6 pt-10 text-white shadow-plan md:p-8 md:pt-12">
           <span class="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-xl bg-amber-400 px-4 py-1.5 font-display text-xs font-extrabold uppercase tracking-wide text-red-950 shadow-md sm:px-5 sm:text-sm">
             ⭐ Mais escolhido pelas famílias
           </span>
@@ -649,7 +566,6 @@
               <span>Arquivos em alta resolução para imprimir</span>
             </li>
 
-            <!-- 5 BÔNUS -->
             <li class="flex items-center gap-3 rounded-xl border-2 border-brand-goldBorder bg-brand-goldBg px-3.5 py-2.5 font-semibold text-white">
               <span class="text-xl" aria-hidden="true">🎁</span>
               <span><span class="mr-1.5 inline-block rounded-md bg-amber-400 px-2 py-0.5 font-display text-[11px] font-extrabold uppercase text-red-950">Bônus 1</span>– 100 Artes Prontas para Decorar a Casa</span>
@@ -710,7 +626,7 @@
       </div>
 
       <div class="mt-10 flex justify-center">
-        <a href="#pack-completo" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
+        <a href="#pacote-basico" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
           <span>🎄 Quero o Pack Natal em Família</span>
           <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
@@ -738,7 +654,7 @@
     </div>
 
     <div class="mt-10 flex justify-center px-5">
-      <a href="#pack-completo" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
+      <a href="#pacote-basico" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
         <span>🎄 Quero o Pack Natal em Família</span>
         <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
       </a>
@@ -751,7 +667,6 @@
       <h2 class="text-center font-display text-3xl font-extrabold leading-tight tracking-tight text-white md:text-[2.6rem]">PERGUNTAS FREQUENTES</h2>
 
       <div id="faq-list" class="mt-10 space-y-3">
-        <!-- Item 1 -->
         <div class="faq-item rounded-2xl border border-white/20 bg-brand-card px-5 shadow-card">
           <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-white">
             <span>1. O material chega pelos Correios?</span>
@@ -762,7 +677,6 @@
           </div>
         </div>
 
-        <!-- Item 2 -->
         <div class="faq-item rounded-2xl border border-white/20 bg-brand-card px-5 shadow-card">
           <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-white">
             <span>2. Nunca usei o Canva, vou conseguir montar?</span>
@@ -773,7 +687,6 @@
           </div>
         </div>
 
-        <!-- Item 3 -->
         <div class="faq-item rounded-2xl border border-white/20 bg-brand-card px-5 shadow-card">
           <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-white">
             <span>3. Dá para colocar o rosto de qualquer pessoa?</span>
@@ -784,18 +697,16 @@
           </div>
         </div>
 
-        <!-- Item 4 -->
         <div class="faq-item rounded-2xl border border-white/20 bg-brand-card px-5 shadow-card">
           <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-white">
             <span>4. Precisa assinar o Canva Pro?</span>
             <svg class="faq-icon size-5 shrink-0 text-amber-300 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
           </button>
           <div class="faq-content hidden pb-4 text-sm leading-relaxed text-white/90">
-            Não! Todos os +100 moldes e os 5 bônus abrem normalmente na conta gratuita do Canva, sem nenhum custo extra.
+            Não! Todos os moldes e os 5 bônus abrem normalmente na conta gratuita do Canva, sem nenhum custo extra.
           </div>
         </div>
 
-        <!-- Item 5 -->
         <div class="faq-item rounded-2xl border border-white/20 bg-brand-card px-5 shadow-card">
           <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-white">
             <span>5. Em qual papel posso imprimir?</span>
@@ -806,486 +717,242 @@
           </div>
         </div>
 
-        <!-- Item 6 -->
         <div class="faq-item rounded-2xl border border-white/20 bg-brand-card px-5 shadow-card">
           <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-white">
-            <span>6. Posso fazer para várias pessoas diferentes?</span>
+            <span>6. Por quanto tempo terei acesso?</span>
             <svg class="faq-icon size-5 shrink-0 text-amber-300 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
           </button>
           <div class="faq-content hidden pb-4 text-sm leading-relaxed text-white/90">
-            Sim! O acesso é livre para você duplicar os modelos quantas vezes quiser e montar bonequinhos para toda a família, amigos e colegas.
+            Seu acesso é vitalício. Você pode salvar os moldes na sua conta do Canva e reutilizar neste Natal e nos próximos anos sempre que quiser.
           </div>
         </div>
 
-        <!-- Item 7 -->
         <div class="faq-item rounded-2xl border border-white/20 bg-brand-card px-5 shadow-card">
           <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-white">
-            <span>7. Funciona tanto para crianças quanto para adultos?</span>
+            <span>7. Como funciona a garantia de 7 dias?</span>
             <svg class="faq-icon size-5 shrink-0 text-amber-300 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
           </button>
           <div class="faq-content hidden pb-4 text-sm leading-relaxed text-white/90">
-            Sim! Os moldes combinam perfeitamente com rostos infantis e adultos, fazendo sucesso desde a decoração das crianças até o amigo secreto da família.
-          </div>
-        </div>
-
-        <!-- Item 8 -->
-        <div class="faq-item rounded-2xl border border-white/20 bg-brand-card px-5 shadow-card">
-          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-white">
-            <span>8. Em quanto tempo recebo o acesso?</span>
-            <svg class="faq-icon size-5 shrink-0 text-amber-300 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
-          </button>
-          <div class="faq-content hidden pb-4 text-sm leading-relaxed text-white/90">
-            Pagando via PIX ou Cartão de Crédito, o acesso é liberado automaticamente em menos de 2 minutos direto no seu e-mail.
-          </div>
-        </div>
-
-        <!-- Item 9 -->
-        <div class="faq-item rounded-2xl border border-white/20 bg-brand-card px-5 shadow-card">
-          <button type="button" class="faq-trigger flex w-full items-center justify-between py-4 text-left text-base font-bold text-white">
-            <span>9. Como funciona a garantia de 7 dias?</span>
-            <svg class="faq-icon size-5 shrink-0 text-amber-300 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
-          </button>
-          <div class="faq-content hidden pb-4 text-sm leading-relaxed text-white/90">
-            Se por qualquer motivo você não ficar satisfeita com o material, basta solicitar o reembolso em até 7 dias após a compra e devolvemos 100% do valor pago.
+            Se dentro de 7 dias você não ficar satisfeita com o material por qualquer motivo, basta solicitar o reembolso e devolvemos 100% do seu dinheiro sem burocracia.
           </div>
         </div>
       </div>
 
       <div class="mt-10 flex justify-center">
-        <a href="#pack-completo" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
-          <span>🎄 Quero o Pack Natal em Família</span>
+        <a href="#pacote-basico" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
+          <span>🎄 Quero garantir meus moldes agora</span>
           <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
       </div>
-    </div>
-  </section>
-
-  <!-- FECHAMENTO FINAL -->
-  <section class="relative overflow-hidden border-t border-white/15 bg-gradient-red py-20 text-white">
-    <div class="mx-auto w-full max-w-3xl px-5 text-center">
-      <h2 class="font-display text-3xl font-extrabold leading-tight tracking-tight text-white md:text-[2.6rem]">
-        DEIXE ESSE NATAL <span class="text-amber-300">INESQUECÍVEL!</span>
-      </h2>
-      <div class="mt-6 space-y-3 text-lg leading-relaxed text-white/95">
-        <p>Imagine a reação de TODO MUNDO ao se ver transformado em um bonequinho de Natal!</p>
-        <p>Seus filhos, marido, pais, amigos e colegas do trabalho reunidos nos personagens mais divertidos da ceia!</p>
-        <p>São +100 moldes prontos no Canva gratuito para você escolher, encaixar a foto e imprimir sem esforço!</p>
-        <p class="font-bold text-amber-300">Garanta agora e comece a preparar a surpresa da sua família hoje mesmo.</p>
-      </div>
-
-      <div class="mt-8 flex justify-center">
-        <a href="#pack-completo" class="btn-3d group inline-flex min-h-16 w-full max-w-md items-center justify-center gap-2.5 rounded-2xl px-5 py-4 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta animate-cta-pulse sm:gap-3 sm:px-7 sm:text-lg md:text-xl">
-          <span>Quero garantir meu pack agora</span>
-          <svg class="size-5 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/></svg>
-        </a>
-      </div>
-      <p class="mt-5 text-sm text-white/85">Entrega imediata no e-mail • Edição no Canva gratuito • Garantia total de 7 dias</p>
     </div>
   </section>
 
   <!-- RODAPÉ -->
-  <footer class="border-t border-white/15 bg-brand-darker py-8 text-center text-xs text-white/80">
-    <div class="mx-auto max-w-4xl px-5">
-      <p class="font-bold text-white">© 2026 Pack Natal em Família™ • Casa em Dia. Todos os direitos reservados.</p>
-      <p class="mt-2">Este site não possui vínculo com Facebook, Instagram ou Canva.</p>
+  <footer class="border-t border-white/15 bg-brand-darker py-10 text-center text-xs text-white/75">
+    <div class="mx-auto max-w-4xl space-y-2 px-5">
+      <p class="font-bold text-white">Pack Natal em Família™ • Casa em Dia</p>
+      <p>Todos os direitos reservados. Produto digital com entrega imediata por e-mail.</p>
+      <p class="text-[11px] text-white/55">Este site não é afiliado ao Facebook™ ou à Meta Platforms, Inc.</p>
     </div>
   </footer>
 
-  <!-- MODAL DA ROLETA MÁGICA (DISPARADO AO CLICAR EM "ESCOLHER PACOTE BÁSICO") -->
-  <div id="roleta-modal" class="fixed inset-0 z-50 hidden items-center justify-center overflow-y-auto bg-black/80 p-4 backdrop-blur-sm">
-    <div class="animate-pop-in relative my-auto w-full max-w-md rounded-3xl border-4 border-amber-300 bg-gradient-red p-6 text-center text-white shadow-plan sm:p-7">
+  <!-- MODAL DA ROLETA DE DESCONTO -->
+  <div id="roleta-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm">
+    <div class="relative w-full max-w-md rounded-3xl border-4 border-amber-300 bg-gradient-red-deep p-6 text-center text-white shadow-plan sm:p-7">
+      <button type="button" id="close-roleta" aria-label="Fechar" class="absolute right-3 top-3 grid size-8 place-items-center rounded-full bg-white/15 text-white hover:bg-white/25">✕</button>
 
-      <button id="close-roleta-modal" type="button" aria-label="Fechar" class="absolute right-3 top-3 flex size-8 cursor-pointer items-center justify-center rounded-full bg-white/15 text-sm font-bold text-white hover:bg-white/25">
-        ✕
-      </button>
+      <span class="inline-block rounded-lg bg-amber-400 px-3 py-1 font-display text-xs font-extrabold uppercase text-red-950">🎁 Presente Desbloqueado!</span>
+      <h3 class="mt-2 font-display text-2xl font-extrabold leading-tight text-white sm:text-3xl">
+        Espere! Gire a roleta para liberar o <span class="text-amber-300">Pack Completo</span> com desconto!
+      </h3>
+      <p class="mt-1.5 text-xs text-white/90 sm:text-sm">Você ganhou 1 tentativa gratuita para levar os +100 moldes + 5 bônus pagando quase o valor do básico!</p>
 
-      <!-- Etapa 1: Giro -->
-      <div id="roleta-stage-spin">
-        <span class="mb-2 inline-block rounded-full bg-amber-400 px-3 py-1 font-display text-[11px] font-extrabold uppercase tracking-wider text-red-950">
-          🎁 PRESENTE SURPRESA LIBERADO!
-        </span>
-        <h3 class="font-display text-2xl font-extrabold leading-tight text-white sm:text-3xl">
-          Gire a Roleta Mágica Antes de Finalizar!
-        </h3>
-        <p class="mb-5 mt-1.5 text-xs text-white/95 sm:text-sm">
-          Você ganhou <strong class="text-amber-300">1 giro grátis</strong> para tentar desbloquear um super desconto no <strong class="text-amber-300">Pack Completo + 5 Bônus</strong>!
-        </p>
-
-        <div class="relative mx-auto mb-5 h-[260px] w-[260px] select-none sm:h-[280px] sm:w-[280px]">
-          <div class="absolute -top-3 left-1/2 z-20 -translate-x-1/2 drop-shadow-md">
-            <svg width="34" height="36" viewBox="0 0 34 36" fill="none">
-              <path d="M17 35L2 6C0.8 3.6 2.5 1 5.2 1H28.8C31.5 1 33.2 3.6 32 6L17 35Z" fill="#FBBF24" stroke="#690B10" stroke-width="2.5"/>
-            </svg>
-          </div>
-
-          <canvas id="wheel-canvas" width="560" height="560" class="h-full w-full rounded-full border-4 border-amber-300 shadow-xl"></canvas>
-
-          <button
-            type="button"
-            id="center-spin-trigger"
-            class="absolute left-1/2 top-1/2 flex size-16 -translate-x-1/2 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border-4 border-white bg-amber-400 font-display text-xs font-extrabold text-red-950 shadow-lg transition hover:bg-amber-300 active:scale-95"
-          >
-            GIRAR
-          </button>
+      <!-- Roleta Visual -->
+      <div class="relative mx-auto my-5 size-56 sm:size-60">
+        <!-- Ponteiro -->
+        <div class="absolute -top-3 left-1/2 z-20 -translate-x-1/2 drop-shadow-md">
+          <div class="h-0 w-0 border-x-[14px] border-t-[24px] border-x-transparent border-t-amber-300"></div>
         </div>
 
-        <button
-          type="button"
-          id="btn-spin-wheel"
-          class="animate-cta-pulse w-full cursor-pointer rounded-2xl border-b-4 border-amber-600 bg-amber-400 px-6 py-3.5 font-display text-sm font-extrabold uppercase tracking-wide text-red-950 shadow-lg transition hover:bg-amber-300 sm:text-base"
-        >
-          🎡 Girar roleta mágica agora
+        <!-- Disco -->
+        <div id="roulette-disc" class="roulette-wheel relative size-full rounded-full border-4 border-amber-300 shadow-plan">
+          <span class="absolute left-1/2 top-5 -translate-x-1/2 font-display text-[11px] font-extrabold uppercase text-red-950">SUPER OFF</span>
+          <span class="absolute right-4 top-1/3 rotate-60 font-display text-[11px] font-extrabold uppercase text-white">+5 BÔNUS</span>
+          <span class="absolute bottom-1/3 right-4 rotate-120 font-display text-[11px] font-extrabold uppercase text-white">R$ 19,90</span>
+          <span class="absolute bottom-5 left-1/2 -translate-x-1/2 rotate-180 font-display text-[11px] font-extrabold uppercase text-red-950">66% OFF</span>
+          <span class="absolute bottom-1/3 left-4 -rotate-120 font-display text-[11px] font-extrabold uppercase text-white">COMPLETO</span>
+          <span class="absolute left-4 top-1/3 -rotate-60 font-display text-[11px] font-extrabold uppercase text-white">VIP NATAL</span>
+        </div>
+
+        <!-- Centro -->
+        <button type="button" id="spin-btn" class="absolute left-1/2 top-1/2 z-10 grid size-16 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border-4 border-white bg-amber-400 font-display text-xs font-extrabold uppercase text-red-950 shadow-lg transition hover:scale-105">
+          GIRAR
         </button>
       </div>
 
-      <!-- Etapa 2: Resultado Premiado (Pack Completo com Desconto) -->
-      <div id="roleta-stage-win" class="hidden animate-pop-in">
-        <div class="mb-2 text-4xl">🎉🎄✨</div>
-        <span class="mb-2 inline-block rounded-full bg-emerald-500 px-3 py-1 font-display text-xs font-extrabold uppercase tracking-wider text-white">
-          PARABÉNS! VOCÊ TIROU O PRÊMIO MÁXIMO!
-        </span>
-
-        <h3 class="font-display text-2xl font-extrabold leading-tight text-white sm:text-3xl">
-          Pack Completo + 5 Bônus por Apenas <span class="text-amber-300">R$ 17,00!</span>
-        </h3>
-
-        <p class="mb-4 mt-2 text-xs leading-relaxed text-white/95 sm:text-sm">
-          Por apenas <strong class="text-amber-300">R$ 7,00 a mais</strong> que o Básico, você leva os <strong class="text-white">+100 Moldes Editáveis + Todos os 5 Bônus Exclusivos</strong>!
-        </p>
-
-        <div class="mb-5 rounded-2xl border-2 border-dashed border-amber-300 bg-brand-darker/85 p-4">
-          <span class="block font-display text-xs font-bold text-white/70 line-through">De R$ 79,00 por apenas</span>
-          <p class="font-display text-4xl font-extrabold text-emerald-300 sm:text-5xl">R$ 17,00</p>
-          <span class="mt-1 block text-[11px] font-bold text-amber-300">⏳ Desconto válido somente nesta tela!</span>
-        </div>
-
-        <a
-          id="btn-claim-prize-17"
-          href="https://pay.cakto.com.br/35vpa66"
-          data-checkout="completoDesconto"
-          data-plan="Pack Completo Roleta 17"
-          data-price="17.00"
-          class="btn-3d animate-cta-pulse mb-3 inline-flex min-h-14 w-full items-center justify-center rounded-2xl px-5 py-3.5 text-center font-display text-base font-extrabold uppercase tracking-wide text-white shadow-cta sm:text-lg"
-        >
-          Quero o pack completo por R$ 17 🎁
-        </a>
-
-        <a
-          id="btn-continue-basic-10"
-          href="https://pay.cakto.com.br/386c9ne"
-          data-checkout="basico"
-          data-plan="Pacote Basico"
-          data-price="10.00"
-          class="inline-block text-xs text-white/80 underline transition hover:text-white"
-        >
-          Não obrigado, quero continuar apenas com o Pacote Básico de R$ 10,00
+      <!-- Botão Inicial Girar -->
+      <div id="roleta-step-spin">
+        <button type="button" id="spin-cta-btn" class="btn-3d w-full rounded-2xl px-5 py-3.5 font-display text-lg font-extrabold uppercase text-white shadow-cta">
+          🎡 Girar a roleta agora
+        </button>
+        <a id="roleta-skip-link" href="https://pay.cakto.com.br/386c9ne" data-checkout="basico" data-plan="Pacote Basico" data-price="10.00" class="mt-3 inline-block text-xs font-semibold text-white/75 underline hover:text-white">
+          Não quero girar, continuar só com o Pacote Básico (R$ 10,00)
         </a>
       </div>
 
+      <!-- Resultado Após Girar -->
+      <div id="roleta-step-win" class="hidden space-y-3">
+        <div class="rounded-2xl border border-amber-300/50 bg-brand-darker/90 p-3.5">
+          <p class="font-display text-lg font-extrabold text-amber-300">🎉 PARABÉNS! VOCÊ GANHOU!</p>
+          <p class="mt-1 text-xs text-white/95">Leve o <strong>Pack Completo (+100 Moldes + 5 Bônus)</strong> de <span class="line-through">R$ 27,00</span> por apenas <strong class="text-emerald-300">R$ 19,90</strong>!</p>
+        </div>
+        <a id="roleta-win-link" href="https://pay.cakto.com.br/5be3hd5_1404035" data-checkout="completo-roleta" data-plan="Pack Completo Roleta" data-price="19.90" class="btn-3d block w-full rounded-2xl px-5 py-3.5 font-display text-base font-extrabold uppercase text-white shadow-cta animate-cta-pulse">
+          🎄 Resgatar Pack Completo por R$ 19,90
+        </a>
+        <a id="roleta-basico-link" href="https://pay.cakto.com.br/386c9ne" data-checkout="basico" data-plan="Pacote Basico" data-price="10.00" class="inline-block text-xs font-semibold text-white/75 underline hover:text-white">
+          Prefiro levar apenas o Pacote Básico por R$ 10,00
+        </a>
+      </div>
     </div>
   </div>
 
-  <!-- SCRIPTS INTERATIVOS + FALLBACK DE IMAGENS + REPASSE AUTOMÁTICO DE UTMS + ROLETA -->
+  <!-- SCRIPTS -->
   <script>
-    // 1. LINKS DE CHECKOUT DA CAKTO:
-    const CHECKOUT_LINKS = {
-      basico: 'https://pay.cakto.com.br/386c9ne',
-      completo: 'https://pay.cakto.com.br/5be3hd5_1404035',
-      completoDesconto: 'https://pay.cakto.com.br/35vpa66'
-    };
+    (function () {
+      // 1. Timer regressivo sincronizado (25 minutos)
+      let totalSeconds = 25 * 60;
+      const topTimer = document.getElementById('top-timer');
+      const offerTimer = document.getElementById('offer-timer');
 
-    // Rolagem suave para o topo do card PACK COMPLETO (compensando a barra fixa + selo amarelo)
-    document.querySelectorAll('a[href="#pack-completo"]').forEach((anchor) => {
-      anchor.addEventListener('click', (e) => {
-        const targetCard = document.getElementById('pack-completo');
-        if (targetCard) {
-          e.preventDefault();
-          const topOffset = 76;
-          const targetPosition = targetCard.getBoundingClientRect().top + window.scrollY - topOffset;
-          window.scrollTo({ top: targetPosition, behavior: 'smooth' });
-        }
+      function updateTimers() {
+        const mins = String(Math.floor(totalSeconds / 60)).padStart(2, '0');
+        const secs = String(totalSeconds % 60).padStart(2, '0');
+        const formatted = `${mins}:${secs}`;
+        if (topTimer) topTimer.textContent = formatted;
+        if (offerTimer) offerTimer.textContent = formatted;
+        if (totalSeconds > 0) totalSeconds--;
+      }
+      updateTimers();
+      setInterval(updateTimers, 1000);
+
+      // 2. Carrossel Hero
+      const carousel = document.getElementById('hero-carousel');
+      const prevBtn = document.getElementById('carousel-prev');
+      const nextBtn = document.getElementById('carousel-next');
+      const dots = document.querySelectorAll('#carousel-dots button');
+
+      function goToSlide(index) {
+        if (!carousel) return;
+        const slideWidth = carousel.clientWidth;
+        carousel.scrollTo({ left: slideWidth * index, behavior: 'smooth' });
+      }
+
+      function updateDots() {
+        if (!carousel || !dots.length) return;
+        const idx = Math.round(carousel.scrollLeft / carousel.clientWidth);
+        dots.forEach((dot, i) => {
+          dot.className = i === idx
+            ? 'h-2 w-6 rounded-md bg-white shadow transition-all'
+            : 'h-2 w-2 rounded-md bg-white/70 shadow transition-all';
+        });
+      }
+
+      if (carousel) {
+        carousel.addEventListener('scroll', updateDots, { passive: true });
+        prevBtn?.addEventListener('click', () => {
+          const idx = Math.round(carousel.scrollLeft / carousel.clientWidth);
+          goToSlide(idx <= 0 ? dots.length - 1 : idx - 1);
+        });
+        nextBtn?.addEventListener('click', () => {
+          const idx = Math.round(carousel.scrollLeft / carousel.clientWidth);
+          goToSlide(idx >= dots.length - 1 ? 0 : idx + 1);
+        });
+        dots.forEach((dot) => {
+          dot.addEventListener('click', () => goToSlide(Number(dot.dataset.slide)));
+        });
+      }
+
+      // 3. FAQ Accordion
+      document.querySelectorAll('.faq-trigger').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          const item = trigger.closest('.faq-item');
+          const content = item.querySelector('.faq-content');
+          const icon = item.querySelector('.faq-icon');
+          const isOpen = !content.classList.contains('hidden');
+
+          document.querySelectorAll('.faq-content').forEach((el) => el.classList.add('hidden'));
+          document.querySelectorAll('.faq-icon').forEach((el) => el.classList.remove('rotate-180'));
+
+          if (!isOpen) {
+            content.classList.remove('hidden');
+            icon.classList.add('rotate-180');
+          }
+        });
       });
-    });
 
-    // Fallback automático de extensão/maiúsculas para imagens locais na Vercel/Linux
-    document.addEventListener('error', function (event) {
-      const target = event.target;
-      if (!target || target.tagName !== 'IMG') return;
-      const src = target.getAttribute('src') || '';
-      if (!src.includes('./assets/')) return;
-
-      const extensions = ['.jpg', '.JPG', '.jpeg', '.JPEG', '.png', '.PNG', '.webp'];
-      const tried = (target.dataset.triedExt || '').split(',').filter(Boolean);
-      const match = src.match(/(\.[a-zA-Z0-9]+)$/);
-      if (!match) return;
-
-      const currentExt = match[1];
-      if (!tried.includes(currentExt)) tried.push(currentExt);
-      const nextExt = extensions.find((ext) => !tried.includes(ext));
-      if (!nextExt) return;
-
-      target.dataset.triedExt = tried.join(',');
-      target.src = src.replace(/(\.[a-zA-Z0-9]+)$/, nextExt);
-    }, true);
-
-    // Repassa automaticamente todas as UTMs e dispara InitiateCheckout do Pixel Meta
-    (function attachUtmsToCheckouts() {
-      const currentParams = new URLSearchParams(window.location.search);
-      document.querySelectorAll('a[data-checkout]').forEach((btn) => {
-        const plan = btn.getAttribute('data-checkout');
-        const baseUrl = CHECKOUT_LINKS[plan];
-        if (!baseUrl) return;
-        try {
-          const url = new URL(baseUrl);
-          currentParams.forEach((value, key) => {
-            if (!url.searchParams.has(key)) {
-              url.searchParams.set(key, value);
-            }
+      // 4. Repasse automático de UTMs + Pixel InitiateCheckout
+      const currentSearch = window.location.search;
+      document.querySelectorAll('a[data-checkout]').forEach((link) => {
+        if (currentSearch) {
+          const url = new URL(link.href);
+          const params = new URLSearchParams(currentSearch);
+          params.forEach((val, key) => {
+            if (!url.searchParams.has(key)) url.searchParams.set(key, val);
           });
-          btn.href = url.toString();
-        } catch (e) {
-          btn.href = baseUrl;
+          link.href = url.toString();
         }
 
-        btn.addEventListener('click', () => {
-          const planName = btn.getAttribute('data-plan') || 'Pack Natal em Familia';
-          const planPrice = parseFloat(btn.getAttribute('data-price') || '10.00');
+        link.addEventListener('click', () => {
           if (typeof fbq === 'function') {
             fbq('track', 'InitiateCheckout', {
-              content_name: planName,
-              currency: 'BRL',
-              value: planPrice
+              content_name: link.dataset.plan || 'Pack Natal em Familia',
+              value: parseFloat(link.dataset.price || '10.00'),
+              currency: 'BRL'
             });
           }
         });
       });
-    })();
 
-    // 2. CONTADOR REGRESSIVO DE 25 MINUTOS
-    (function startCountdown() {
-      const STORAGE_KEY = 'pack_natal_familia_timer_end';
-      const DURATION_MS = 25 * 60 * 1000;
-      let endTime = parseInt(sessionStorage.getItem(STORAGE_KEY) || '0', 10);
-      if (!endTime || endTime <= Date.now()) {
-        endTime = Date.now() + DURATION_MS;
-        sessionStorage.setItem(STORAGE_KEY, String(endTime));
-      }
+      // 5. Lógica da Roleta no Pacote Básico (R$ 10,00)
+      const btnBasico = document.getElementById('btn-pacote-basico');
+      const modal = document.getElementById('roleta-modal');
+      const closeRoleta = document.getElementById('close-roleta');
+      const disc = document.getElementById('roulette-disc');
+      const spinBtn = document.getElementById('spin-btn');
+      const spinCtaBtn = document.getElementById('spin-cta-btn');
+      const stepSpin = document.getElementById('roleta-step-spin');
+      const stepWin = document.getElementById('roleta-step-win');
+      let hasSpun = false;
 
-      const topEl = document.getElementById('top-timer');
-      const offerEl = document.getElementById('offer-timer');
-
-      function updateTimer() {
-        let diff = endTime - Date.now();
-        if (diff <= 0) {
-          endTime = Date.now() + DURATION_MS;
-          sessionStorage.setItem(STORAGE_KEY, String(endTime));
-          diff = DURATION_MS;
-        }
-        const mins = String(Math.floor(diff / 60000)).padStart(2, '0');
-        const secs = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
-        const formatted = `${mins}:${secs}`;
-        if (topEl) topEl.textContent = formatted;
-        if (offerEl) offerEl.textContent = formatted;
-      }
-
-      updateTimer();
-      setInterval(updateTimer, 1000);
-    })();
-
-    // 3. CARROSSEL HERO INTERATIVO
-    (function initCarousel() {
-      const track = document.getElementById('hero-carousel');
-      const dots = document.querySelectorAll('#carousel-dots button');
-      const prevBtn = document.getElementById('carousel-prev');
-      const nextBtn = document.getElementById('carousel-next');
-      if (!track || !dots.length) return;
-
-      let activeIndex = 0;
-
-      function goToSlide(index) {
-        const total = dots.length;
-        activeIndex = (index + total) % total;
-        track.scrollTo({ left: track.clientWidth * activeIndex, behavior: 'smooth' });
-        updateDots();
-      }
-
-      function updateDots() {
-        dots.forEach((dot, idx) => {
-          if (idx === activeIndex) {
-            dot.classList.remove('w-2', 'bg-white/70');
-            dot.classList.add('w-6', 'bg-white');
-          } else {
-            dot.classList.remove('w-6', 'bg-white');
-            dot.classList.add('w-2', 'bg-white/70');
+      if (btnBasico && modal) {
+        btnBasico.addEventListener('click', (e) => {
+          if (!hasSpun) {
+            e.preventDefault();
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
           }
         });
       }
 
-      dots.forEach((dot) => {
-        dot.addEventListener('click', () => {
-          goToSlide(parseInt(dot.getAttribute('data-slide'), 10));
-        });
-      });
-
-      if (prevBtn) prevBtn.addEventListener('click', () => goToSlide(activeIndex - 1));
-      if (nextBtn) nextBtn.addEventListener('click', () => goToSlide(activeIndex + 1));
-
-      track.addEventListener('scroll', () => {
-        const idx = Math.round(track.scrollLeft / track.clientWidth);
-        if (idx !== activeIndex && idx >= 0 && idx < dots.length) {
-          activeIndex = idx;
-          updateDots();
-        }
-      }, { passive: true });
-    })();
-
-    // 4. ACCORDION FAQ
-    document.querySelectorAll('.faq-trigger').forEach((trigger) => {
-      trigger.addEventListener('click', () => {
-        const item = trigger.closest('.faq-item');
-        const content = item.querySelector('.faq-content');
-        const icon = item.querySelector('.faq-icon');
-        const isOpen = !content.classList.contains('hidden');
-
-        document.querySelectorAll('.faq-content').forEach((c) => c.classList.add('hidden'));
-        document.querySelectorAll('.faq-icon').forEach((i) => i.classList.remove('rotate-180'));
-
-        if (!isOpen) {
-          content.classList.remove('hidden');
-          icon.classList.add('rotate-180');
-        }
-      });
-    });
-
-    // 5. ROLETA MÁGICA DE DESCONTO AO CLICAR NO PACOTE BÁSICO
-    (function initRoleta() {
-      const modal = document.getElementById('roleta-modal');
-      const btnOpenBasico = document.getElementById('btn-pacote-basico');
-      const btnCloseModal = document.getElementById('close-roleta-modal');
-      const btnSpinWheel = document.getElementById('btn-spin-wheel');
-      const centerSpinTrigger = document.getElementById('center-spin-trigger');
-      const stageSpin = document.getElementById('roleta-stage-spin');
-      const stageWin = document.getElementById('roleta-stage-win');
-      const canvas = document.getElementById('wheel-canvas');
-      if (!modal || !btnOpenBasico || !canvas) return;
-
-      const ctx = canvas.getContext('2d');
-      const segments = [
-        { label: 'COMPLETO R$ 17', color: '#FBBF24', textColor: '#690B10' },
-        { label: '5% DE DESCONTO', color: '#8C1117', textColor: '#FFFFFF' },
-        { label: 'BÔNUS SURPRESA', color: '#15803D', textColor: '#FFFFFF' },
-        { label: 'QUASE LÁ!',      color: '#690B10', textColor: '#FDE68A' },
-        { label: '10% DE DESCONTO',color: '#166534', textColor: '#FFFFFF' },
-        { label: 'GIRE DE NOVO',   color: '#C81D25', textColor: '#FFFFFF' }
-      ];
-
-      const numSlices = segments.length;
-      const sliceAngle = (2 * Math.PI) / numSlices;
-      let currentRotation = 0;
-      let isSpinning = false;
-      let hasSpun = false;
-
-      function drawWheel(rotationAngle) {
-        const cx = canvas.width / 2;
-        const cy = canvas.height / 2;
-        const radius = cx - 8;
-
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-        for (let i = 0; i < numSlices; i++) {
-          const startAngle = rotationAngle + i * sliceAngle;
-          const endAngle = startAngle + sliceAngle;
-
-          ctx.beginPath();
-          ctx.moveTo(cx, cy);
-          ctx.arc(cx, cy, radius, startAngle, endAngle);
-          ctx.closePath();
-          ctx.fillStyle = segments[i].color;
-          ctx.fill();
-          ctx.lineWidth = 4;
-          ctx.strokeStyle = '#FFFFFF';
-          ctx.stroke();
-
-          ctx.save();
-          ctx.translate(cx, cy);
-          ctx.rotate(startAngle + sliceAngle / 2);
-          ctx.textAlign = 'right';
-          ctx.fillStyle = segments[i].textColor;
-          ctx.font = '800 22px "Plus Jakarta Sans", sans-serif';
-          ctx.fillText(segments[i].label, radius - 26, 8);
-          ctx.restore();
-        }
-      }
-
-      drawWheel(currentRotation);
-
-      function openModal() {
-        modal.classList.remove('hidden');
-        modal.classList.add('flex');
-        document.body.style.overflow = 'hidden';
-        if (typeof fbq === 'function') {
-          fbq('trackCustom', 'AbriuRoletaNatal');
-        }
-      }
-
-      function closeModal() {
+      closeRoleta?.addEventListener('click', () => {
         modal.classList.add('hidden');
         modal.classList.remove('flex');
-        document.body.style.overflow = '';
-      }
-
-      btnOpenBasico.addEventListener('click', openModal);
-      btnCloseModal.addEventListener('click', closeModal);
-      modal.addEventListener('click', (e) => {
-        if (e.target === modal) closeModal();
       });
 
       function spinWheel() {
-        if (isSpinning || hasSpun) return;
-        isSpinning = true;
-        btnSpinWheel.disabled = true;
-        btnSpinWheel.textContent = 'GIRANDO A ROLETA... 🍀';
-        btnSpinWheel.classList.remove('animate-cta-pulse');
-
-        const targetSliceCenter = 0.5 * sliceAngle;
-        const rawTarget = -Math.PI / 2 - targetSliceCenter;
-        const normalizedTarget = ((rawTarget % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI);
-        const totalSpins = 6 * 2 * Math.PI;
-        const finalRotation = totalSpins + normalizedTarget;
-
-        const duration = 3800;
-        const startTime = performance.now();
-
-        function animate(now) {
-          const elapsed = now - startTime;
-          const progress = Math.min(elapsed / duration, 1);
-          const easeOut = 1 - Math.pow(1 - progress, 4);
-
-          currentRotation = finalRotation * easeOut;
-          drawWheel(currentRotation);
-
-          if (progress < 1) {
-            requestAnimationFrame(animate);
-          } else {
-            isSpinning = false;
-            hasSpun = true;
-
-            if (typeof fbq === 'function') {
-              fbq('trackCustom', 'GanhouRoleta17');
-            }
-
-            setTimeout(() => {
-              stageSpin.classList.add('hidden');
-              stageWin.classList.remove('hidden');
-            }, 550);
-          }
+        if (hasSpun) return;
+        hasSpun = true;
+        if (disc) {
+          disc.style.transform = 'rotate(1830deg)';
         }
-
-        requestAnimationFrame(animate);
+        setTimeout(() => {
+          stepSpin?.classList.add('hidden');
+          stepWin?.classList.remove('hidden');
+        }, 4300);
       }
 
-      btnSpinWheel.addEventListener('click', spinWheel);
-      centerSpinTrigger.addEventListener('click', spinWheel);
+      spinBtn?.addEventListener('click', spinWheel);
+      spinCtaBtn?.addEventListener('click', spinWheel);
     })();
   </script>
 </body>
